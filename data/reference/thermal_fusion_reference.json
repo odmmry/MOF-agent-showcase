@@ -1,0 +1,57 @@
+{
+  "scope": "Frozen original Mac model replay on existing five Mac feature vectors, no material labels",
+  "feature_reference_sha256": "580d049de8b54014f7894a73fb61c7997339385c3f364ff530c6024348e251d4",
+  "original_metadata_sha256": "70d188adcb3252b739415e080008f94d031cf67c68e1ba510a14e89b73a1c58b",
+  "records": [
+    {
+      "name": "ABAVIJ_clean",
+      "fusion_C": 338.183947805752,
+      "legacy_ANN_C": 333.1490478515625,
+      "components": {
+        "ann_C": 333.14905234052185,
+        "catboost_C": 343.2188432709821,
+        "ann_weight": 0.5
+      }
+    },
+    {
+      "name": "ABEXIQ_clean",
+      "fusion_C": 349.69693936979206,
+      "legacy_ANN_C": 332.60406494140625,
+      "components": {
+        "ann_C": 332.60406885293656,
+        "catboost_C": 366.7898098866476,
+        "ann_weight": 0.5
+      }
+    },
+    {
+      "name": "AMUFIZ_clean",
+      "fusion_C": 336.8203003978376,
+      "legacy_ANN_C": 335.0872802734375,
+      "components": {
+        "ann_C": 335.08727291037144,
+        "catboost_C": 338.5533278853039,
+        "ann_weight": 0.5
+      }
+    },
+    {
+      "name": "mof-5_cellopt",
+      "fusion_C": 364.1450331816045,
+      "legacy_ANN_C": 336.0364074707031,
+      "components": {
+        "ann_C": 336.03640519625117,
+        "catboost_C": 392.25366116695784,
+        "ann_weight": 0.5
+      }
+    },
+    {
+      "name": "zif8",
+      "fusion_C": 315.39469569518894,
+      "legacy_ANN_C": 277.128173828125,
+      "components": {
+        "ann_C": 277.1281778244995,
+        "catboost_C": 353.66121356587837,
+        "ann_weight": 0.5
+      }
+    }
+  ]
+}

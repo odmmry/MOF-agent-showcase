@@ -1,0 +1,69 @@
+{
+  "development_predictions_sha256": "662ed5249f3035b0bd5646c63a678ba78887d7c6ce787fc377a2a1bcc6b00fb5",
+  "legacy_minimum_score": 0.75,
+  "calibration": "Match the legacy development-U selection count in each common evaluation population, excluding cutoff ties",
+  "thresholds": {
+    "all_scored": {
+      "hypothetical_budget": 19,
+      "v5_score_strictly_above": 0.18693611510571917,
+      "scored": {
+        "reported": 154,
+        "hypothetical": 815,
+        "hypothetical_by_source": {
+          "Anderson": 7,
+          "BoydWoo": 212,
+          "GMOF": 120,
+          "ToBaCCo": 3,
+          "hmof": 473
+        }
+      },
+      "legacy_selected": {
+        "reported": 12,
+        "hypothetical": 19,
+        "hypothetical_by_source": {
+          "BoydWoo": 1,
+          "hmof": 18
+        }
+      },
+      "v5_selected": {
+        "reported": 151,
+        "hypothetical": 19,
+        "hypothetical_by_source": {
+          "GMOF": 2,
+          "hmof": 17
+        }
+      }
+    },
+    "common_v5_eligible": {
+      "hypothetical_budget": 19,
+      "v5_score_strictly_above": 0.14085562605752347,
+      "scored": {
+        "reported": 126,
+        "hypothetical": 798,
+        "hypothetical_by_source": {
+          "Anderson": 7,
+          "BoydWoo": 211,
+          "GMOF": 120,
+          "ToBaCCo": 3,
+          "hmof": 457
+        }
+      },
+      "legacy_selected": {
+        "reported": 5,
+        "hypothetical": 19,
+        "hypothetical_by_source": {
+          "BoydWoo": 1,
+          "hmof": 18
+        }
+      },
+      "v5_selected": {
+        "reported": 123,
+        "hypothetical": 19,
+        "hypothetical_by_source": {
+          "GMOF": 2,
+          "hmof": 17
+        }
+      }
+    }
+  }
+}

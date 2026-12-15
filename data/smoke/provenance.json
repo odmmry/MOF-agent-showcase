@@ -1,0 +1,21 @@
+{
+  "repository": "https://github.com/lamalab-org/mofchecker",
+  "revision": "077aa888f78eec374426baefac88378c23503082",
+  "license_file": "MOFCHECKER_LICENSE.txt",
+  "fixtures": [
+    {
+      "file": "mof-5_cellopt.cif",
+      "source_url": "https://raw.githubusercontent.com/lamalab-org/mofchecker/077aa888f78eec374426baefac88378c23503082/tests/test_files/mof-5_cellopt.cif",
+      "sha256": "baf1f9d5bdbd25d9a0b025d9d4615686a7917f565885dfb090b1b0b2c5b096da",
+      "role": "pipeline smoke fixture; no ground-truth label",
+      "preprocessing": "unchanged from mofchecker; pymatgen-generated CIF, not established as raw experimental CIF"
+    },
+    {
+      "file": "zif8.cif",
+      "source_url": "https://raw.githubusercontent.com/lamalab-org/mofchecker/077aa888f78eec374426baefac88378c23503082/tests/test_files/zif8.cif",
+      "sha256": "2d77bf00b2fb90e8f9f4271ca9de27bac4ce006245b960589693dd8b2f7ca93c",
+      "role": "pipeline smoke fixture; no ground-truth label",
+      "preprocessing": "unchanged from mofchecker; pymatgen-generated CIF, not established as raw experimental CIF"
+    }
+  ]
+}

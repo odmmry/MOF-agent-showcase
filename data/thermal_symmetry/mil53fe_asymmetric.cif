@@ -1,0 +1,52 @@
+data_mil53fe_x1_rt_ref_twin2_hklf4
+_chemical_formula_sum              'C8 H4 Fe O5'
+
+_space_group_crystal_system        'monoclinic'
+_space_group_IT_number             15
+_space_group_name_H-M_alt          'I 1 2/a 1'
+_space_group_name_Hall             '-I 2ya'
+loop_
+  _space_group_symop_operation_xyz
+ 'x, y, z'
+ '-x+1/2, y, -z'
+ 'x+1/2, y+1/2, z+1/2'
+ '-x+1, y+1/2, -z+1/2'
+ '-x, -y, -z'
+ 'x-1/2, -y, z'
+ '-x+1/2, -y+1/2, -z+1/2'
+ 'x, -y+1/2, z+1/2'
+
+_cell_length_a                     6.8624(4)
+_cell_length_b                     11.1903(7)
+_cell_length_c                     18.1384(13)
+_cell_angle_alpha                  90
+_cell_angle_beta                   92.258(6)
+_cell_angle_gamma                  90
+_cell_volume                       1391.81(16)
+
+loop_
+  _atom_site_label
+  _atom_site_type_symbol
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_U_iso_or_equiv
+  _atom_site_adp_type
+  _atom_site_occupancy
+  _atom_site_site_symmetry_order
+  _atom_site_calc_flag
+  _atom_site_refinement_flags_posn
+  _atom_site_refinement_flags_adp
+  _atom_site_refinement_flags_occupancy
+  _atom_site_disorder_assembly
+  _atom_site_disorder_group
+ Fe1 Fe 0.500000 0.500000 0.500000 0.0281(4) Uani 1 2 d S . P . .
+ O1 O 0.750000 0.5830(4) 0.500000 0.0371(11) Uani 1 2 d S T P . .
+ O2 O 0.6077(4) 0.3773(3) 0.5717(2) 0.0439(9) Uani 1 1 d . . . . .
+ O3 O 0.9299(4) 0.4002(4) 0.5894(2) 0.0479(10) Uani 1 1 d . . . . .
+ C1 C 0.7658(6) 0.3663(5) 0.6090(3) 0.0363(11) Uani 1 1 d . . . . .
+ C2 C 0.7582(6) 0.3039(5) 0.6820(3) 0.0404(12) Uani 1 1 d . . . . .
+ C3 C 0.9274(7) 0.2786(6) 0.7213(4) 0.0600(18) Uani 1 1 d . . . . .
+ H3 H 1.047236 0.297828 0.702242 0.072 Uiso 1 1 calc R U . . .
+ C4 C 0.9190(7) 0.2244(7) 0.7894(4) 0.0606(18) Uani 1 1 d . . . . .
+ H4 H 1.033767 0.206785 0.816188 0.073 Uiso 1 1 calc R U . . .

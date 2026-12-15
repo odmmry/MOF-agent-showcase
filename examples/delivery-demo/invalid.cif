@@ -1,0 +1,2 @@
+data_intentionally_invalid_demo
+# Deliberately missing cell and atom data. Expected result: grade D, no predictions.

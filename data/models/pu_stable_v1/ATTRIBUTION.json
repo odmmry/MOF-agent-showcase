@@ -1,0 +1,22 @@
+{
+  "title": "QMOF Database",
+  "doi": "10.6084/m9.figshare.13147324.v18",
+  "authors": [
+    {
+      "full_name": "Andrew Rosen",
+      "orcid_id": "0000-0002-0141-7006"
+    }
+  ],
+  "license": {
+    "value": 1,
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "metadata_source": "https://api.figshare.com/v2/articles/13147324/versions/18",
+  "source_archive_sha256": "97d23c0b4f9e5a30888e53dc16222b90443ad7167c3284d2258615d9f44eceef",
+  "attribution": "Rosen et al., Matter 2021 and npj Computational Materials 2022; QMOF",
+  "modifications": "QMOF CIF parsing, original-weight graph descriptors/scores, train-only scaling and 5NN applicability reference; fixed-C1 logistic source classifier fitted by this project",
+  "training_rows": 1811,
+  "source_manifest_sha256": "48f2c6c888401365183c923e8134a1c8bdf347a6fd86ff3a7cf59e20e7cf4051",
+  "scope": "Derived source-discrimination reference only; no experimental synthesis-success labels or probabilities"
+}

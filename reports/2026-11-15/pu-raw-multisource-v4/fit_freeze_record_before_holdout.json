@@ -1,0 +1,12 @@
+{
+  "resources_sha256": {
+    "frozen_fit.json": "6f7183bc0fb198373794648b2464078bda246f4389f5ffc68748a9e5ed59aaa6",
+    "models.json": "5008fefd213f1030ebe99fcc9da0652b8570ff7c61e7495dc106b3c5af229193",
+    "domain.npz": "c9c56058cea0e638f55e8db0e909e9a1865d8833f9190cf7ddaa1fb8f730f4c6",
+    "request.json": "3e2e3a2c82fa3c9db4b783003c422ca245cca27d8606a49f163d00fe8d7ee36c"
+  },
+  "holdout_manifest_sha256": "72b8997696c1e36a335acfa1ca010c1d5f6035dc43d22c10c16e9ff13a862f8a",
+  "primary_aggregation": "float64 checkpoint scalars then five decimals",
+  "fixed_reference_aggregation": "existing float32 checkpoint input convention",
+  "domain_storage": "outputs/pu-raw-v4-fit-reference-corrected/fit/domain.npz"
+}

@@ -1,0 +1,19 @@
+{
+  "profile": "thermal-linux-parity-v1",
+  "scope": "Five fixed CIFs and original ANN implementation/platform sensitivity; not prediction accuracy or all MOFs",
+  "reference": "Mac arm64 Zeo++0.4.7, TF2.15.1, molSimplify2.0.0",
+  "initial_linux_native": "pinned senior repository Linux Zeo++0.3; preserve failures, do not waive gates",
+  "gates": {
+    "candidate_success_fraction": 1.0,
+    "features_per_candidate": 148,
+    "imputed_features": 0,
+    "source_input_hashes_match": true,
+    "common_model_and_training_resource_hashes_match": true,
+    "RAC_max_absolute_difference": 1e-08,
+    "geometry_max_training_standard_deviations": 0.2,
+    "ANN_identical_feature_vector_max_difference_C": 0.001
+  },
+  "raw_CIF_temperature_delta": "Report separately; differences in geometry propagate through the ANN, so this is not the identical-feature implementation gate",
+  "frozen_before_linux_thermal_execution": true,
+  "future_fusion": "Separate fixed-protocol model reconstruction; original ANN and descriptors first"
+}

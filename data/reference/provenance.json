@@ -1,0 +1,88 @@
+{
+  "record": "https://zenodo.org/records/3528250",
+  "doi": "10.5281/zenodo.3528250",
+  "title": "Computation-Ready Experimental Metal-Organic Framework (CoRE MOF) 2019 Dataset",
+  "creators": [
+    {
+      "name": "Yongchul G. Chung",
+      "affiliation": "Pusan National University"
+    },
+    {
+      "name": "Emmanuel Haldoupis",
+      "affiliation": "University of Minnesota Twin Cities"
+    },
+    {
+      "name": "Benjamin J. Bucior",
+      "affiliation": "Northwestern University"
+    },
+    {
+      "name": "Maciej Haranczyk",
+      "affiliation": "IMDEA"
+    },
+    {
+      "name": "Seulchan Lee",
+      "affiliation": "Pusan National University"
+    },
+    {
+      "name": "Konstantinos D. Vogiatzis",
+      "affiliation": "University of Minnesota Twin Cities"
+    },
+    {
+      "name": "Sanliang Ling",
+      "affiliation": "University of Nottingham"
+    },
+    {
+      "name": "Marija Milisavljevic",
+      "affiliation": "Georgia Institute of Technology"
+    },
+    {
+      "name": "Hongda Zhang",
+      "affiliation": "Northwestern University"
+    },
+    {
+      "name": "Jeff S. Camp",
+      "affiliation": "Georgia Institute of Technology"
+    },
+    {
+      "name": "Ben Slater",
+      "affiliation": "University College London"
+    },
+    {
+      "name": "J. Ilja Siepmann",
+      "affiliation": "University of Minnesota Twin Cities"
+    },
+    {
+      "name": "David S. Sholl",
+      "affiliation": "Georgia Institute of Technology"
+    },
+    {
+      "name": "Randall Q. Snurr",
+      "affiliation": "Northwestern University"
+    }
+  ],
+  "license": {
+    "id": "cc-by-4.0"
+  },
+  "archive_url": "https://zenodo.org/api/records/3528250/files/2019-11-01-ASR-public_12020.tar.gz/content",
+  "archive_sha256": "9a15ac96a3c13deba532b0be2d1b9d528580578b6e33f516a8b824e1bf5e2340",
+  "files": [
+    {
+      "file": "ABAVIJ_clean.cif",
+      "archive_member": "structure_10143/ABAVIJ_clean.cif",
+      "sha256": "a9cd1f2e041406355902d36e98f5a3931aea9af5335da8f6cc56221609a39c9d",
+      "preprocessing": "unmodified public ASR CIF"
+    },
+    {
+      "file": "ABEXIQ_clean.cif",
+      "archive_member": "structure_10143/ABEXIQ_clean.cif",
+      "sha256": "dfbbbf56ac31a44e96b858066c8ebec2fdab96c7c1da9b9bbca500e6d74ea4e0",
+      "preprocessing": "unmodified public ASR CIF"
+    },
+    {
+      "file": "AMUFIZ_clean.cif",
+      "archive_member": "structure_10143/AMUFIZ_clean.cif",
+      "sha256": "b85c0328437a57cb658c0668c57941d5a55d0cf4816f0dec37b58231ca3adabb",
+      "preprocessing": "unmodified public ASR CIF"
+    }
+  ]
+}

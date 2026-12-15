@@ -1,0 +1,180 @@
+name: Contracts and Linux scientific runtimes
+
+on:
+  pull_request:
+    paths:
+      - 'mof_agent/**'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'configs/**'
+      - 'environments/**'
+      - 'knowledge/**'
+      - 'data/**'
+      - 'native/**'
+      - 'pyproject.toml'
+      - '.github/workflows/**'
+  push:
+    branches: [main, 'codex/**']
+    paths:
+      - 'mof_agent/**'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'configs/**'
+      - 'environments/**'
+      - 'knowledge/**'
+      - 'data/**'
+      - 'native/**'
+      - 'pyproject.toml'
+      - '.github/workflows/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  linux:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 25
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.9'
+      - name: Install project and CPU scientific dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install torch==2.0.1 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install '.[pu-benchmark]'
+          python -m pip freeze
+      - name: Run contract and scientific-boundary tests
+        run: python -m unittest discover -s tests -v
+      - name: Check shipped knowledge, source rebuilds and portable configuration
+        run: python scripts/check_repository_data.py
+      - name: Check installed entry point outside checkout
+        working-directory: ${{ runner.temp }}
+        run: |
+          python -m mof_agent --help
+          python -m mof_agent init --project-root "$GITHUB_WORKSPACE" --output "$RUNNER_TEMP/mof-offline.json" --offline
+      - name: Fetch pinned original models
+        run: |
+          git init outputs/upstream-source
+          git -C outputs/upstream-source remote add origin https://github.com/ahian-lee/MOF_synth_prediction.git
+          git -C outputs/upstream-source fetch --depth=1 origin 242a68b1137e1026da0f28843df5c8c25bf59ada
+          python scripts/prepare_synth.py --upstream outputs/upstream-source --output outputs/synth-runtime --bag 100
+      - name: Run archived legacy profile and retain noncanonical comparison diagnostics
+        run: |
+          python -m mof_agent.synth --runtime outputs/synth-runtime --cifs data/smoke --output outputs/linux-ci-legacy --graph-policy legacy
+          python scripts/check_synth_fixture_results.py --predictions outputs/linux-ci-legacy/predictions.json --graph-policy legacy --diagnose-only
+      - name: Require strict graph and numerical parity for the supported stable production profile
+        run: |
+          python scripts/prepare_parity_fixtures.py --output outputs/stable-parity-inputs
+          python -m mof_agent.synth --runtime outputs/synth-runtime --cifs outputs/stable-parity-inputs --output outputs/linux-ci-stable --graph-policy stable-v1
+          python scripts/check_synth_fixture_results.py --predictions outputs/linux-ci-stable/predictions.json --graph-policy stable-v1
+      - name: Require qualified stable P/U inference on the 21 exposed DFT fixtures
+        run: |
+          python -m mof_agent.synth --runtime outputs/synth-runtime --pu-reference data/models/pu_stable_v1 --cifs data/pu_stable_smoke --output outputs/linux-ci-stable-pu --graph-policy stable-v1
+          python scripts/check_pu_reference_fixtures.py --predictions outputs/linux-ci-stable-pu/predictions.json
+
+  linux-thermal:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 25
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      TF_CPP_MIN_LOG_LEVEL: '2'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.9'
+      - name: Restore optional MOFChecker in a clean Linux environment
+        run: python scripts/setup_structure_environment.py --output outputs/mofchecker-linux
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.11'
+      - name: Install isolated Linux thermal dependencies
+        run: |
+          python -m pip install torch==2.2.2 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r environments/thermal-linux-x86_64-py311.txt
+          python -m pip install .
+          python -m pip freeze
+          python -c 'import os,sys; open(os.environ["GITHUB_ENV"],"a").write("THERMAL_PYTHON="+sys.executable+"\n")'
+      - name: Prepare pinned ANN and explicit experimental Darwin sampling profile
+        run: |
+          git init outputs/upstream-source
+          git -C outputs/upstream-source remote add origin https://github.com/ahian-lee/MOF_synth_prediction.git
+          git -C outputs/upstream-source fetch --depth=1 origin 242a68b1137e1026da0f28843df5c8c25bf59ada
+          python scripts/prepare_thermal.py --upstream outputs/upstream-source --output outputs/thermal-runtime --random-policy darwin-rand-v1
+          file outputs/thermal-runtime/bin/network
+          file outputs/thermal-runtime/bin/network.native
+          ldd outputs/thermal-runtime/bin/network.native
+          ldd outputs/thermal-runtime/lib/libdarwin_rand.so
+          python scripts/prepare_parity_fixtures.py --output outputs/thermal-parity-inputs
+      - name: Require complete five-CIF descriptors and frozen platform gates
+        run: |
+          set +e
+          python -m mof_agent.thermal --runtime outputs/thermal-runtime --cifs outputs/thermal-parity-inputs --output outputs/linux-ci-thermal
+          thermal_exit_code=$?
+          set -e
+          python scripts/check_thermal_platform.py --runtime outputs/thermal-runtime --predictions outputs/linux-ci-thermal/predictions.json --output outputs/linux-ci-thermal-audit.json
+          test "$thermal_exit_code" -eq 0
+      - name: Restore selected fusion using only published training rows and frozen parameters
+        run: |
+          python scripts/fetch_thermal_data.py --training-only --output outputs/thermal-training
+          python scripts/restore_thermal_enhancement.py --train-csv outputs/thermal-training/models/thermal/train.csv --runtime outputs/thermal-runtime --output outputs/thermal-enhancement-restored
+          python scripts/check_thermal_fusion.py --runtime outputs/thermal-runtime --enhancement outputs/thermal-enhancement-restored --output outputs/linux-ci-fusion-audit.json
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.9'
+      - name: Install separate synthesis and control interpreter
+        run: |
+          python -m pip install torch==2.0.1 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install '.[pu-benchmark]'
+          python scripts/prepare_synth.py --upstream outputs/upstream-source --output outputs/synth-runtime --bag 100
+          python -c 'import os,sys; open(os.environ["GITHUB_ENV"],"a").write("CONTROL_PYTHON="+sys.executable+"\n")'
+      - name: Require actual offline Agent flow outside checkout
+        working-directory: ${{ runner.temp }}
+        run: |
+          python -m mof_agent init --project-root "$GITHUB_WORKSPACE" --output "$GITHUB_WORKSPACE/outputs/linux-agent.local.json" --synth-python "$CONTROL_PYTHON" --thermal-python "$THERMAL_PYTHON" --thermal-enhancement outputs/thermal-enhancement-restored --offline
+          python -m mof_agent doctor --config "$GITHUB_WORKSPACE/outputs/linux-agent.local.json" --no-llm --output "$GITHUB_WORKSPACE/outputs/linux-agent-doctor.json"
+          python -m mof_agent assess --input "$GITHUB_WORKSPACE/data/smoke" --metadata "$GITHUB_WORKSPACE/examples/candidate_metadata.json" --config "$GITHUB_WORKSPACE/outputs/linux-agent.local.json" --output "$GITHUB_WORKSPACE/outputs/linux-agent-positive" --no-llm
+          python "$GITHUB_WORKSPACE/scripts/check_agent_smoke.py" --assessment "$GITHUB_WORKSPACE/outputs/linux-agent-positive/assessment.json" --enhancement "$GITHUB_WORKSPACE/outputs/thermal-enhancement-restored" --random-policy darwin-rand-v1 --expected-order mof-5_cellopt zif8
+      - name: Require invalid input to remain visible while valid science completes
+        run: |
+          python -c 'from pathlib import Path; Path("outputs/invalid.cif").write_text("not a CIF\n")'
+          set +e
+          python -m mof_agent assess --input data/smoke/zif8.cif outputs/invalid.cif --config outputs/linux-agent.local.json --output outputs/linux-agent-mixed --no-llm
+          agent_exit_code=$?
+          set -e
+          test "$agent_exit_code" -eq 2
+          python scripts/check_agent_smoke.py --assessment outputs/linux-agent-mixed/assessment.json --enhancement outputs/thermal-enhancement-restored --random-policy darwin-rand-v1 --expected-invalid 1
+          cmp outputs/invalid.cif outputs/linux-agent-mixed/rejected_inputs/c0002.cif
+          python -S -m mof_agent pack --assessment outputs/linux-agent-mixed --archive outputs/linux-agent-mixed.zip
+          manifest_digest=$(sha256sum outputs/linux-agent-mixed/assessment_manifest.json | cut -d ' ' -f 1)
+          python -S -m mof_agent verify --archive outputs/linux-agent-mixed.zip --expected-manifest-sha256 "$manifest_digest"
+      - name: Recover the published asymmetric iron CIF and verify its phase evidence
+        run: |
+          "$THERMAL_PYTHON" -m scripts.check_thermal_symmetry_retry --prepare outputs/linux-symmetry-inputs
+          python -m mof_agent assess --input outputs/linux-symmetry-inputs --metadata outputs/linux-symmetry-inputs/metadata.json --config outputs/linux-agent.local.json --output outputs/linux-agent-symmetry --no-llm --target-temperature 250
+          python -m scripts.check_thermal_symmetry_retry --check outputs/linux-agent-symmetry
+      - name: Require Linux assessment with all three scientific workers
+        working-directory: ${{ runner.temp }}
+        run: |
+          python -m mof_agent init --project-root "$GITHUB_WORKSPACE" --output "$GITHUB_WORKSPACE/outputs/linux-agent-structure.local.json" --synth-python "$CONTROL_PYTHON" --thermal-python "$THERMAL_PYTHON" --structure-python "$GITHUB_WORKSPACE/outputs/mofchecker-linux/bin/python" --thermal-enhancement outputs/thermal-enhancement-restored --offline
+          python -m mof_agent doctor --config "$GITHUB_WORKSPACE/outputs/linux-agent-structure.local.json" --no-llm --output "$GITHUB_WORKSPACE/outputs/linux-agent-structure-doctor.json"
+          python -m mof_agent assess --input "$GITHUB_WORKSPACE/data/smoke" --metadata "$GITHUB_WORKSPACE/examples/candidate_metadata.json" --config "$GITHUB_WORKSPACE/outputs/linux-agent-structure.local.json" --output "$GITHUB_WORKSPACE/outputs/linux-agent-structure" --no-llm
+          cd "$GITHUB_WORKSPACE"
+          python -m scripts.check_mofchecker_platform --assessment outputs/linux-agent-structure

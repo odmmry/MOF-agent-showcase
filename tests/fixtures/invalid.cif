@@ -1,0 +1,3 @@
+# Intentionally invalid regression fixture; not a MOF structure.
+data_invalid
+_cell_length_a not_a_number

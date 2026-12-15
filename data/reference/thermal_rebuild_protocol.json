@@ -1,0 +1,29 @@
+{
+  "profile": "thermal-rebuild-v1",
+  "source_metadata": "reports/2026-11-09/thermal-improved/metadata.json",
+  "source_metadata_sha256": "70d188adcb3252b739415e080008f94d031cf67c68e1ba510a14e89b73a1c58b",
+  "source_training_csv_sha256": "6ed2fe962ee29654215ec821a19be72e18794d624b54aa7521304718bbba2485",
+  "original_artifact_sha256": "9e015afef793fceaf2cd2e3ff8c0190e110fe20d872d2f980bb16301ddc36234",
+  "reference_sha256": "a56ecc549b7febf1f4062308635a56e966e18836db5c5b5940a6605e125514a8",
+  "training_rows": 2005,
+  "tree_count": 1425,
+  "training_parameters": {
+    "iterations": 1425,
+    "learning_rate": 0.03,
+    "depth": 6,
+    "l2_leaf_reg": 5.0,
+    "loss_function": "RMSE",
+    "thread_count": 4,
+    "random_seed": 20261109,
+    "verbose": false,
+    "allow_writing_files": false
+  },
+  "ann_weight": 0.5,
+  "gates": {
+    "training_vector_catboost_max_abs_difference_C": 0.001,
+    "frozen_vector_fusion_max_abs_difference_C": 0.001,
+    "frozen_vector_legacy_ANN_max_abs_difference_C": 0.001
+  },
+  "scope": "Fixed selected model reconstruction, no reselection or calibration; no validation/test CSV read",
+  "frozen_before_rebuild": true
+}

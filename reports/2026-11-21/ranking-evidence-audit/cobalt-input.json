@@ -1,0 +1,884 @@
+{
+  "source_assessment_sha256": "f41107567ece449337043db8dd922f23f3fc837bdfbc07f000d082316e0ab28e",
+  "candidates": [
+    {
+      "id": "c0002",
+      "display_name": "ZIF-8 对照",
+      "priority": {
+        "grade": "C",
+        "label": "存在风险或缺失信息，需优先核查",
+        "issues": [
+          "synth 工具报告警告",
+          "thermal 工具报告警告",
+          "温度预测或经验区间下界未达到用户目标，需验证"
+        ],
+        "meaning": "Experimental review priority, not a synthesis-success classification",
+        "target_temperature_C": 250.0,
+        "temperature_target": {
+          "relation": "interval_crosses",
+          "domain": "inside"
+        },
+        "ranking_basis": {
+          "synthesis": "stable_CLscore",
+          "thermal": "interval_lower_bound",
+          "peer_ids": [
+            "c0002"
+          ],
+          "reason": "Common predictor and scale within grade/issue-count peers; no mixed-model score comparison",
+          "caveat": "P/U source ranking and legacy cross-domain scores do not rank proven experimental synthesizability"
+        },
+        "rank": 1
+      },
+      "structure": {
+        "status": "success",
+        "ordered": true,
+        "has_atomic_overlap": false,
+        "metals": [
+          "Zn"
+        ],
+        "has_carbon": true,
+        "warnings": [],
+        "overlap_check": "completed"
+      },
+      "metadata_conflicts": false,
+      "structure_checks": {
+        "status": "disabled",
+        "findings": false
+      },
+      "synth": {
+        "status": "success",
+        "CLscore": 0.8331090500950813,
+        "warnings": [
+          "Tool warning present"
+        ],
+        "model_revision": "242a68b1137e1026da0f28843df5c8c25bf59ada",
+        "bag": 100,
+        "training_domain": "inorganic_crystals",
+        "graph_policy": "stable-v1"
+      },
+      "thermal": {
+        "status": "success",
+        "thermal_stability_C": 315.39469569518894,
+        "warnings": [
+          "Tool warning present",
+          "Tool warning present"
+        ],
+        "applicability_domain": {
+          "method": "fifth-neighbor RMS distance in standardized training features",
+          "distance": 0.9242437680354341,
+          "training_leave_one_out_95pct": 0.9385903165935501,
+          "out_of_domain": false,
+          "caveat": "Heuristic applicability flag, not calibrated prediction confidence"
+        },
+        "uncertainty": {
+          "empirical_interval_C": [
+            213.8261328108627,
+            416.9632585795152
+          ],
+          "nominal_coverage": 0.9,
+          "calibration_n": 142,
+          "caveat": "Empirical interval; ANN early stopping used original validation, so no independence guarantee for ANN blends"
+        },
+        "geometry_random_policy": {
+          "name": "platform-native",
+          "experimental": false
+        },
+        "model_revision": "242a68b1137e1026da0f28843df5c8c25bf59ada",
+        "model": "legacy-ann+catboost-v1",
+        "enhancement_provenance": {
+          "artifact_sha256": "9e015afef793fceaf2cd2e3ff8c0190e110fe20d872d2f980bb16301ddc36234",
+          "protocol_sha256": "5ce0235dc9f2eec0bf6d922b76ba5d25b4d0158b313f366d4b2848fdcae5beee",
+          "selection_sha256": "e8519a2cc9494234906b1d49d35ac75c5b6538dff2813909cff1001756ac4c54"
+        }
+      },
+      "rules": [
+        {
+          "id": "literature.activation-separate",
+          "topic": "synthesis",
+          "judgment": "draft"
+        }
+      ],
+      "retrieved_cases": [
+        {
+          "id": "thermal.MASZUD_clean",
+          "record": {
+            "topic": "thermal",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {}
+        },
+        {
+          "id": "thermal.RUXKUS_clean",
+          "record": {
+            "topic": "thermal",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {}
+        },
+        {
+          "id": "thermal.DEYJOI_clean",
+          "record": {
+            "topic": "thermal",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {}
+        },
+        {
+          "id": "thermal.HUYJOA_clean",
+          "record": {
+            "topic": "thermal",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {}
+        },
+        {
+          "id": "thermal.XACHOA_clean",
+          "record": {
+            "topic": "thermal",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {}
+        },
+        {
+          "id": "literature.zif8.park2006",
+          "record": {
+            "topic": "synthesis",
+            "synthesis_outcome": "success",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {
+            "exact_cif_hash": false,
+            "condition_comparison": null
+          }
+        },
+        {
+          "id": "literature.zn_bdc.conditions.xing2019",
+          "record": {
+            "topic": "synthesis",
+            "synthesis_outcome": "unknown",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {
+            "exact_cif_hash": false,
+            "condition_comparison": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "c0001",
+      "display_name": "MOCOF-1 公开 CIF 和条件对照",
+      "priority": {
+        "grade": "D",
+        "label": "结构输入未通过基础检查",
+        "issues": [
+          "CIF 无法解析、无序/重叠，或缺少 MOF 基础组成信息"
+        ],
+        "meaning": "Experimental review priority, not a synthesis-success classification",
+        "target_temperature_C": 250.0,
+        "temperature_target": {
+          "relation": "unavailable",
+          "domain": "unknown"
+        },
+        "ranking_basis": {
+          "synthesis": "none",
+          "thermal": "none",
+          "peer_ids": [
+            "c0001"
+          ],
+          "reason": "Common predictor and scale within grade/issue-count peers; no mixed-model score comparison",
+          "caveat": "P/U source ranking and legacy cross-domain scores do not rank proven experimental synthesizability"
+        },
+        "rank": 2
+      },
+      "structure": {
+        "status": "success",
+        "ordered": false,
+        "has_atomic_overlap": false,
+        "metals": [
+          "Co"
+        ],
+        "has_carbon": true,
+        "warnings": [
+          "Tool warning present"
+        ],
+        "overlap_check": "completed"
+      },
+      "metadata_conflicts": false,
+      "structure_checks": {
+        "status": "disabled",
+        "findings": false
+      },
+      "synth": {
+        "status": "not_run"
+      },
+      "thermal": {
+        "status": "not_run"
+      },
+      "rules": [
+        {
+          "id": "literature.thermal-domain",
+          "topic": "thermal",
+          "judgment": "unknown"
+        }
+      ],
+      "retrieved_cases": [
+        {
+          "id": "darus.mocof1.ke-065",
+          "record": {
+            "topic": "synthesis",
+            "synthesis_outcome": "unknown",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {
+            "exact_cif_hash": false,
+            "condition_comparison": {
+              "fields": {
+                "hold_time_min": {
+                  "candidate": 7200.0,
+                  "case": 7200.0,
+                  "status": "equal",
+                  "absolute_difference": 0.0,
+                  "fixed_scale": 10.0,
+                  "scaled_absolute_difference": 0.0
+                },
+                "linker_amount_mmol": {
+                  "candidate": 0.02689,
+                  "case": 0.02689,
+                  "status": "equal",
+                  "absolute_difference": 0.0,
+                  "fixed_scale": 0.1,
+                  "scaled_absolute_difference": 0.0
+                },
+                "linker_precursor": {
+                  "candidate": "C8H6O2",
+                  "case": "C8H6O2",
+                  "status": "equal",
+                  "comparison_scope": "Literal label only; chemical aliases and mixtures not resolved"
+                },
+                "metal_amount_mmol": {
+                  "candidate": 0.013300000000000001,
+                  "case": 0.013300000000000001,
+                  "status": "equal",
+                  "absolute_difference": 0.0,
+                  "fixed_scale": 0.1,
+                  "scaled_absolute_difference": 0.0
+                },
+                "metal_precursor": {
+                  "candidate": "C120H88N8.Co",
+                  "case": "C120H88N8.Co",
+                  "status": "equal",
+                  "comparison_scope": "Literal label only; chemical aliases and mixtures not resolved"
+                },
+                "modulator": {
+                  "candidate": "p-Nitrophenol",
+                  "case": "p-Nitrophenol",
+                  "status": "equal",
+                  "comparison_scope": "Literal label only; chemical aliases and mixtures not resolved"
+                },
+                "modulator_amount_mmol": {
+                  "candidate": 0.20128000000000001,
+                  "case": 0.20128000000000001,
+                  "status": "equal",
+                  "absolute_difference": 0.0,
+                  "fixed_scale": 0.1,
+                  "scaled_absolute_difference": 0.0
+                },
+                "reaction_vessel": {
+                  "candidate": "Schlenk bomb",
+                  "case": "Schlenk bomb",
+                  "status": "equal",
+                  "comparison_scope": "Literal label only; chemical aliases and mixtures not resolved"
+                },
+                "solvent": {
+                  "candidate": "1,4-dioxane + mesitylene",
+                  "case": "1,4-dioxane + mesitylene",
+                  "status": "equal",
+                  "comparison_scope": "Literal label only; chemical aliases and mixtures not resolved"
+                },
+                "solvent_volume_mL": {
+                  "candidate": 0.667,
+                  "case": 0.667,
+                  "status": "equal",
+                  "absolute_difference": 0.0,
+                  "fixed_scale": 1.0,
+                  "scaled_absolute_difference": 0.0
+                },
+                "temperature_C": {
+                  "candidate": 120.0,
+                  "case": 120.0,
+                  "status": "equal",
+                  "absolute_difference": 0.0,
+                  "fixed_scale": 10.0,
+                  "scaled_absolute_difference": 0.0
+                },
+                "water_amount_mmol": {
+                  "candidate": 2.394,
+                  "case": 2.394,
+                  "status": "equal",
+                  "absolute_difference": 0.0,
+                  "fixed_scale": 1.0,
+                  "scaled_absolute_difference": 0.0
+                }
+              },
+              "compared_fields": [
+                "hold_time_min",
+                "linker_amount_mmol",
+                "linker_precursor",
+                "metal_amount_mmol",
+                "metal_precursor",
+                "modulator",
+                "modulator_amount_mmol",
+                "reaction_vessel",
+                "solvent",
+                "solvent_volume_mL",
+                "temperature_C",
+                "water_amount_mmol"
+              ],
+              "unknown_fields": [],
+              "different_fields": [],
+              "numeric_fields_compared": 7,
+              "categorical_mismatches": 0,
+              "mean_fixed_scale_l1": 0.0,
+              "coverage_fraction": 1.0,
+              "scope": "Descriptive condition distance with fixed physical scales; not synthesis probability, causal effect, expert tolerance or prescription"
+            }
+          }
+        },
+        {
+          "id": "darus.mocof1.ke-064",
+          "record": {
+            "topic": "synthesis",
+            "synthesis_outcome": "unknown",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {
+            "exact_cif_hash": false,
+            "condition_comparison": {
+              "fields": {
+                "hold_time_min": {
+                  "candidate": 7200.0,
+                  "case": 7200.0,
+                  "status": "equal",
+                  "absolute_difference": 0.0,
+                  "fixed_scale": 10.0,
+                  "scaled_absolute_difference": 0.0
+                },
+                "linker_amount_mmol": {
+                  "candidate": 0.02689,
+                  "case": 0.01388,
+                  "status": "different",
+                  "absolute_difference": 0.01301,
+                  "fixed_scale": 0.1,
+                  "scaled_absolute_difference": 0.1301
+                },
+                "linker_precursor": {
+                  "candidate": "C8H6O2",
+                  "case": "C8H6O2",
+                  "status": "equal",
+                  "comparison_scope": "Literal label only; chemical aliases and mixtures not resolved"
+                },
+                "metal_amount_mmol": {
+                  "candidate": 0.013300000000000001,
+                  "case": 0.013300000000000001,
+                  "status": "equal",
+                  "absolute_difference": 0.0,
+                  "fixed_scale": 0.1,
+                  "scaled_absolute_difference": 0.0
+                },
+                "metal_precursor": {
+                  "candidate": "C120H88N8.Co",
+                  "case": "C120H88N8.Co",
+                  "status": "equal",
+                  "comparison_scope": "Literal label only; chemical aliases and mixtures not resolved"
+                },
+                "modulator": {
+                  "candidate": "p-Nitrophenol",
+                  "case": "p-Nitrophenol",
+                  "status": "equal",
+                  "comparison_scope": "Literal label only; chemical aliases and mixtures not resolved"
+                },
+                "modulator_amount_mmol": {
+                  "candidate": 0.20128000000000001,
+                  "case": 0.40831,
+                  "status": "different",
+                  "absolute_difference": 0.20703,
+                  "fixed_scale": 0.1,
+                  "scaled_absolute_difference": 2.0702999999999996
+                },
+                "reaction_vessel": {
+                  "candidate": "Schlenk bomb",
+                  "case": "Schlenk bomb",
+                  "status": "equal",
+                  "comparison_scope": "Literal label only; chemical aliases and mixtures not resolved"
+                },
+                "solvent": {
+                  "candidate": "1,4-dioxane + mesitylene",
+                  "case": "1,4-dioxane + mesitylene",
+                  "status": "equal",
+                  "comparison_scope": "Literal label only; chemical aliases and mixtures not resolved"
+                },
+                "solvent_volume_mL": {
+                  "candidate": 0.667,
+                  "case": 0.667,
+                  "status": "equal",
+                  "absolute_difference": 0.0,
+                  "fixed_scale": 1.0,
+                  "scaled_absolute_difference": 0.0
+                },
+                "temperature_C": {
+                  "candidate": 120.0,
+                  "case": 120.0,
+                  "status": "equal",
+                  "absolute_difference": 0.0,
+                  "fixed_scale": 10.0,
+                  "scaled_absolute_difference": 0.0
+                },
+                "water_amount_mmol": {
+                  "candidate": 2.394,
+                  "case": 2.394,
+                  "status": "equal",
+                  "absolute_difference": 0.0,
+                  "fixed_scale": 1.0,
+                  "scaled_absolute_difference": 0.0
+                }
+              },
+              "compared_fields": [
+                "hold_time_min",
+                "linker_amount_mmol",
+                "linker_precursor",
+                "metal_amount_mmol",
+                "metal_precursor",
+                "modulator",
+                "modulator_amount_mmol",
+                "reaction_vessel",
+                "solvent",
+                "solvent_volume_mL",
+                "temperature_C",
+                "water_amount_mmol"
+              ],
+              "unknown_fields": [],
+              "different_fields": [
+                "linker_amount_mmol",
+                "modulator_amount_mmol"
+              ],
+              "numeric_fields_compared": 7,
+              "categorical_mismatches": 0,
+              "mean_fixed_scale_l1": 0.31434285714285715,
+              "coverage_fraction": 1.0,
+              "scope": "Descriptive condition distance with fixed physical scales; not synthesis probability, causal effect, expert tolerance or prescription"
+            }
+          }
+        },
+        {
+          "id": "darus.mocof1.ke-126",
+          "record": {
+            "topic": "synthesis",
+            "synthesis_outcome": "unknown",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {
+            "exact_cif_hash": false,
+            "condition_comparison": {
+              "fields": {
+                "hold_time_min": {
+                  "candidate": 7200.0,
+                  "case": 14400.0,
+                  "status": "different",
+                  "absolute_difference": 7200.0,
+                  "fixed_scale": 10.0,
+                  "scaled_absolute_difference": 720.0
+                },
+                "linker_amount_mmol": {
+                  "candidate": 0.02689,
+                  "case": 0.026600000000000002,
+                  "status": "different",
+                  "absolute_difference": 0.0002899999999999986,
+                  "fixed_scale": 0.1,
+                  "scaled_absolute_difference": 0.002899999999999986
+                },
+                "linker_precursor": {
+                  "candidate": "C8H6O2",
+                  "case": "C8H6O2",
+                  "status": "equal",
+                  "comparison_scope": "Literal label only; chemical aliases and mixtures not resolved"
+                },
+                "metal_amount_mmol": {
+                  "candidate": 0.013300000000000001,
+                  "case": 0.013300000000000001,
+                  "status": "equal",
+                  "absolute_difference": 0.0,
+                  "fixed_scale": 0.1,
+                  "scaled_absolute_difference": 0.0
+                },
+                "metal_precursor": {
+                  "candidate": "C120H88N8.Co",
+                  "case": "C120H88N8.Co",
+                  "status": "equal",
+                  "comparison_scope": "Literal label only; chemical aliases and mixtures not resolved"
+                },
+                "modulator": {
+                  "candidate": "p-Nitrophenol",
+                  "case": "p-Nitrophenol",
+                  "status": "equal",
+                  "comparison_scope": "Literal label only; chemical aliases and mixtures not resolved"
+                },
+                "modulator_amount_mmol": {
+                  "candidate": 0.20128000000000001,
+                  "case": 0.399,
+                  "status": "different",
+                  "absolute_difference": 0.19772,
+                  "fixed_scale": 0.1,
+                  "scaled_absolute_difference": 1.9772
+                },
+                "reaction_vessel": {
+                  "candidate": "Schlenk bomb",
+                  "case": "Schlenk bomb",
+                  "status": "equal",
+                  "comparison_scope": "Literal label only; chemical aliases and mixtures not resolved"
+                },
+                "solvent": {
+                  "candidate": "1,4-dioxane + mesitylene",
+                  "case": "1,4-dioxane + mesitylene",
+                  "status": "equal",
+                  "comparison_scope": "Literal label only; chemical aliases and mixtures not resolved"
+                },
+                "solvent_volume_mL": {
+                  "candidate": 0.667,
+                  "case": 0.667,
+                  "status": "equal",
+                  "absolute_difference": 0.0,
+                  "fixed_scale": 1.0,
+                  "scaled_absolute_difference": 0.0
+                },
+                "temperature_C": {
+                  "candidate": 120.0,
+                  "case": 120.0,
+                  "status": "equal",
+                  "absolute_difference": 0.0,
+                  "fixed_scale": 10.0,
+                  "scaled_absolute_difference": 0.0
+                },
+                "water_amount_mmol": {
+                  "candidate": 2.394,
+                  "case": 1.197,
+                  "status": "different",
+                  "absolute_difference": 1.197,
+                  "fixed_scale": 1.0,
+                  "scaled_absolute_difference": 1.197
+                }
+              },
+              "compared_fields": [
+                "hold_time_min",
+                "linker_amount_mmol",
+                "linker_precursor",
+                "metal_amount_mmol",
+                "metal_precursor",
+                "modulator",
+                "modulator_amount_mmol",
+                "reaction_vessel",
+                "solvent",
+                "solvent_volume_mL",
+                "temperature_C",
+                "water_amount_mmol"
+              ],
+              "unknown_fields": [],
+              "different_fields": [
+                "hold_time_min",
+                "linker_amount_mmol",
+                "modulator_amount_mmol",
+                "water_amount_mmol"
+              ],
+              "numeric_fields_compared": 7,
+              "categorical_mismatches": 0,
+              "mean_fixed_scale_l1": 103.31101428571426,
+              "coverage_fraction": 1.0,
+              "scope": "Descriptive condition distance with fixed physical scales; not synthesis probability, causal effect, expert tolerance or prescription"
+            }
+          }
+        },
+        {
+          "id": "darus.mocof1.ke-141",
+          "record": {
+            "topic": "synthesis",
+            "synthesis_outcome": "unknown",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {
+            "exact_cif_hash": false,
+            "condition_comparison": {
+              "fields": {
+                "hold_time_min": {
+                  "candidate": 7200.0,
+                  "case": 8640.0,
+                  "status": "different",
+                  "absolute_difference": 1440.0,
+                  "fixed_scale": 10.0,
+                  "scaled_absolute_difference": 144.0
+                },
+                "linker_amount_mmol": {
+                  "candidate": 0.02689,
+                  "case": 0.026600000000000002,
+                  "status": "different",
+                  "absolute_difference": 0.0002899999999999986,
+                  "fixed_scale": 0.1,
+                  "scaled_absolute_difference": 0.002899999999999986
+                },
+                "linker_precursor": {
+                  "candidate": "C8H6O2",
+                  "case": "C8H6O2",
+                  "status": "equal",
+                  "comparison_scope": "Literal label only; chemical aliases and mixtures not resolved"
+                },
+                "metal_amount_mmol": {
+                  "candidate": 0.013300000000000001,
+                  "case": 0.013300000000000001,
+                  "status": "equal",
+                  "absolute_difference": 0.0,
+                  "fixed_scale": 0.1,
+                  "scaled_absolute_difference": 0.0
+                },
+                "metal_precursor": {
+                  "candidate": "C120H88N8.Co",
+                  "case": "C120H88N8.Co",
+                  "status": "equal",
+                  "comparison_scope": "Literal label only; chemical aliases and mixtures not resolved"
+                },
+                "modulator": {
+                  "candidate": "p-Nitrophenol",
+                  "case": "p-Nitrophenol",
+                  "status": "equal",
+                  "comparison_scope": "Literal label only; chemical aliases and mixtures not resolved"
+                },
+                "modulator_amount_mmol": {
+                  "candidate": 0.20128000000000001,
+                  "case": 0.473,
+                  "status": "different",
+                  "absolute_difference": 0.27171999999999996,
+                  "fixed_scale": 0.1,
+                  "scaled_absolute_difference": 2.7171999999999996
+                },
+                "reaction_vessel": {
+                  "candidate": "Schlenk bomb",
+                  "case": "Schlenk bomb",
+                  "status": "equal",
+                  "comparison_scope": "Literal label only; chemical aliases and mixtures not resolved"
+                },
+                "solvent": {
+                  "candidate": "1,4-dioxane + mesitylene",
+                  "case": "1,4-dioxane + o-dichlorobenzene",
+                  "status": "different",
+                  "comparison_scope": "Literal label only; chemical aliases and mixtures not resolved"
+                },
+                "solvent_volume_mL": {
+                  "candidate": 0.667,
+                  "case": 0.667,
+                  "status": "equal",
+                  "absolute_difference": 0.0,
+                  "fixed_scale": 1.0,
+                  "scaled_absolute_difference": 0.0
+                },
+                "temperature_C": {
+                  "candidate": 120.0,
+                  "case": 120.0,
+                  "status": "equal",
+                  "absolute_difference": 0.0,
+                  "fixed_scale": 10.0,
+                  "scaled_absolute_difference": 0.0
+                },
+                "water_amount_mmol": {
+                  "candidate": 2.394,
+                  "case": 1.197,
+                  "status": "different",
+                  "absolute_difference": 1.197,
+                  "fixed_scale": 1.0,
+                  "scaled_absolute_difference": 1.197
+                }
+              },
+              "compared_fields": [
+                "hold_time_min",
+                "linker_amount_mmol",
+                "linker_precursor",
+                "metal_amount_mmol",
+                "metal_precursor",
+                "modulator",
+                "modulator_amount_mmol",
+                "reaction_vessel",
+                "solvent",
+                "solvent_volume_mL",
+                "temperature_C",
+                "water_amount_mmol"
+              ],
+              "unknown_fields": [],
+              "different_fields": [
+                "hold_time_min",
+                "linker_amount_mmol",
+                "modulator_amount_mmol",
+                "solvent",
+                "water_amount_mmol"
+              ],
+              "numeric_fields_compared": 7,
+              "categorical_mismatches": 1,
+              "mean_fixed_scale_l1": 21.131014285714283,
+              "coverage_fraction": 1.0,
+              "scope": "Descriptive condition distance with fixed physical scales; not synthesis probability, causal effect, expert tolerance or prescription"
+            }
+          }
+        },
+        {
+          "id": "darus.mocof1.ke-062",
+          "record": {
+            "topic": "synthesis",
+            "synthesis_outcome": "unknown",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {
+            "exact_cif_hash": false,
+            "condition_comparison": {
+              "fields": {
+                "hold_time_min": {
+                  "candidate": 7200.0,
+                  "case": 7200.0,
+                  "status": "equal",
+                  "absolute_difference": 0.0,
+                  "fixed_scale": 10.0,
+                  "scaled_absolute_difference": 0.0
+                },
+                "linker_amount_mmol": {
+                  "candidate": 0.02689,
+                  "case": 0.028329999999999998,
+                  "status": "different",
+                  "absolute_difference": 0.0014399999999999968,
+                  "fixed_scale": 0.1,
+                  "scaled_absolute_difference": 0.014399999999999968
+                },
+                "linker_precursor": {
+                  "candidate": "C8H6O2",
+                  "case": "C8H6O2",
+                  "status": "equal",
+                  "comparison_scope": "Literal label only; chemical aliases and mixtures not resolved"
+                },
+                "metal_amount_mmol": {
+                  "candidate": 0.013300000000000001,
+                  "case": 0.01271,
+                  "status": "different",
+                  "absolute_difference": 0.0005900000000000002,
+                  "fixed_scale": 0.1,
+                  "scaled_absolute_difference": 0.0059000000000000025
+                },
+                "metal_precursor": {
+                  "candidate": "C120H88N8.Co",
+                  "case": "C120H88N8.Co",
+                  "status": "equal",
+                  "comparison_scope": "Literal label only; chemical aliases and mixtures not resolved"
+                },
+                "modulator": {
+                  "candidate": "p-Nitrophenol",
+                  "case": "p-Nitrophenol",
+                  "status": "equal",
+                  "comparison_scope": "Literal label only; chemical aliases and mixtures not resolved"
+                },
+                "modulator_amount_mmol": {
+                  "candidate": 0.20128000000000001,
+                  "case": 0.40687,
+                  "status": "different",
+                  "absolute_difference": 0.20559,
+                  "fixed_scale": 0.1,
+                  "scaled_absolute_difference": 2.0559
+                },
+                "reaction_vessel": {
+                  "candidate": "Schlenk bomb",
+                  "case": "microwave vial",
+                  "status": "different",
+                  "comparison_scope": "Literal label only; chemical aliases and mixtures not resolved"
+                },
+                "solvent": {
+                  "candidate": "1,4-dioxane + mesitylene",
+                  "case": "EtOH + o-dichlorobenzene",
+                  "status": "different",
+                  "comparison_scope": "Literal label only; chemical aliases and mixtures not resolved"
+                },
+                "solvent_volume_mL": {
+                  "candidate": 0.667,
+                  "case": 0.666,
+                  "status": "different",
+                  "absolute_difference": 0.0010000000000000009,
+                  "fixed_scale": 1.0,
+                  "scaled_absolute_difference": 0.0010000000000000009
+                },
+                "temperature_C": {
+                  "candidate": 120.0,
+                  "case": 120.0,
+                  "status": "equal",
+                  "absolute_difference": 0.0,
+                  "fixed_scale": 10.0,
+                  "scaled_absolute_difference": 0.0
+                },
+                "water_amount_mmol": {
+                  "candidate": 2.394,
+                  "case": 2.394,
+                  "status": "equal",
+                  "absolute_difference": 0.0,
+                  "fixed_scale": 1.0,
+                  "scaled_absolute_difference": 0.0
+                }
+              },
+              "compared_fields": [
+                "hold_time_min",
+                "linker_amount_mmol",
+                "linker_precursor",
+                "metal_amount_mmol",
+                "metal_precursor",
+                "modulator",
+                "modulator_amount_mmol",
+                "reaction_vessel",
+                "solvent",
+                "solvent_volume_mL",
+                "temperature_C",
+                "water_amount_mmol"
+              ],
+              "unknown_fields": [],
+              "different_fields": [
+                "linker_amount_mmol",
+                "metal_amount_mmol",
+                "modulator_amount_mmol",
+                "reaction_vessel",
+                "solvent",
+                "solvent_volume_mL"
+              ],
+              "numeric_fields_compared": 7,
+              "categorical_mismatches": 2,
+              "mean_fixed_scale_l1": 0.29674285714285714,
+              "coverage_fraction": 1.0,
+              "scope": "Descriptive condition distance with fixed physical scales; not synthesis probability, causal effect, expert tolerance or prescription"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+# Keep large machine-generated evidence available without crowding code review.
+# Human conclusions and compact metrics remain visible by default.
+reports/**/predictions.json linguist-generated=true
+reports/**/results.json linguist-generated=true
+reports/**/records.json linguist-generated=true
+reports/**/inventory.json linguist-generated=true
+reports/**/*.svg linguist-generated=true
+
+# Preserve the published bytes used to rebuild the Fe–BDC evidence.
+knowledge/sources/darus-fe-bdc/Fe-terephthalateRaw.csv -text
+data/thermal_symmetry/mil53fe_asymmetric.cif text eol=lf
+knowledge/sources/darus-mocof1/params_from_sciformation.json -text

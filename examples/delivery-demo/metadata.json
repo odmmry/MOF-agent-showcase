@@ -1,0 +1,21 @@
+{
+  "candidates": [
+    {
+      "path": "../../data/pu_stable_smoke/qmof-0001b0d.cif",
+      "id": "reported-QMOF-OPEPAB",
+      "metal_nodes": ["Co", "Zn"],
+      "origin": "QMOF v18 reported-source DFT fixture OPEPAB_FSR; already exposed engineering example"
+    },
+    {
+      "path": "../../data/pu_stable_smoke/qmof-14064a5.cif",
+      "id": "hypothetical-QMOF-BoydWoo",
+      "metal_nodes": ["Al"],
+      "origin": "QMOF v18 hypothetical BoydWoo-source DFT fixture; experimental outcome unknown"
+    },
+    {
+      "path": "invalid.cif",
+      "id": "invalid-input-demo",
+      "origin": "Artificial malformed input to demonstrate rejection; no material or experimental label"
+    }
+  ]
+}

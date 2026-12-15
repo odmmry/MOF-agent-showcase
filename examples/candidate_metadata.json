@@ -1,0 +1,6 @@
+{
+  "candidates": [
+    {"path": "../data/smoke/zif8.cif", "id": "ZIF-8 样例", "metal_nodes": ["Zn"], "linkers": ["2-methylimidazolate"], "topology": "sod", "origin": "public_processed_fixture"},
+    {"path": "../data/smoke/mof-5_cellopt.cif", "id": "MOF-5 样例", "metal_nodes": ["Zn"], "origin": "public_processed_fixture"}
+  ]
+}

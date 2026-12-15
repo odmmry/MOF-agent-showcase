@@ -1,0 +1,72 @@
+[
+  {
+    "name": "synthetic_overcoordinated_carbon",
+    "cif_sha256": "cfbcf2763670255dc200e1ba63329d8e81f69ec88b9670a56e920bcf69b2d359",
+    "status": "success",
+    "checks": {
+      "has_carbon": {
+        "status": "success",
+        "value": true
+      },
+      "has_metal": {
+        "status": "success",
+        "value": true
+      },
+      "has_hydrogen": {
+        "status": "success",
+        "value": true
+      },
+      "has_atomic_overlaps": {
+        "status": "success",
+        "value": false
+      },
+      "has_overcoordinated_c": {
+        "status": "success",
+        "value": true
+      },
+      "has_overcoordinated_n": {
+        "status": "success",
+        "value": false
+      },
+      "has_overcoordinated_h": {
+        "status": "success",
+        "value": false
+      },
+      "has_undercoordinated_c": {
+        "status": "success",
+        "value": false
+      },
+      "has_undercoordinated_n": {
+        "status": "success",
+        "value": false
+      },
+      "has_lone_molecule": {
+        "status": "success",
+        "value": true
+      },
+      "has_3d_connected_graph": {
+        "status": "success",
+        "value": false
+      }
+    },
+    "scope": "Pinned coordination/connectivity heuristics; not topology identification or experimental synthesis proof",
+    "source_revision": "077aa888f78eec374426baefac88378c23503082",
+    "version": "0.9.7.dev0",
+    "source": {
+      "type": "software",
+      "reference": "MOFChecker",
+      "url": "https://github.com/lamalab-org/mofchecker/tree/077aa888f78eec374426baefac88378c23503082"
+    },
+    "sites": 7,
+    "warnings": [
+      "with_local_env_strategy is deprecated; use from_local_env_strategy in pymatgen.analysis.graphs instead.\nDeprecated on 2024-03-29, to be removed on 2025-03-20."
+    ],
+    "completed_checks": 11,
+    "expected_checks": 11,
+    "findings": [
+      "碳可能过配位",
+      "检测到孤立原子或分子，需核对客体/溶剂"
+    ],
+    "elapsed_seconds": 2.003314875
+  }
+]

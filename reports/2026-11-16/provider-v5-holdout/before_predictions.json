@@ -1,0 +1,23 @@
+{
+  "inputs_sha256": {
+    "outputs/pu-raw-provider-v5/holdout/manifest.json": "5811c0d13df22cfcbca985f7304378917bc1bbf097300832505109ad5df38820",
+    "outputs/pu-provider-v5-holdout-run/cache/features.json": "d36219ad9554cfcb2797c080c453d7073d972cc05775c764b312cc6973884d3d",
+    "outputs/pu-provider-v5-holdout-run/cache/legacy_predictions.json": "03c0354a9bf8f0fc19ef54b21231ce1d6fed4e811ef01dc3864bbb2a9a338128"
+  },
+  "fit_freeze_sha256": "ded07f199b390af497f47e4a53a10bde0f647caf94ec8a1da39997cdff670eb1",
+  "program_sha256": {
+    "scripts/benchmark_pu_provider.py": "c5a96e6f55a5e1259a55f91a110f2fbe856a2e068e04ced7df4f0b09ef1bfa06",
+    "scripts/cache_pu_provider.py": "67aa7622b291bfd9226c91202b6c72079d84b887995450bdb9e2e96b4c57713c",
+    "scripts/provider_pu_methods.py": "2a554a4cfd3bcaf4aa11ea85112d969b579b4ef6aa727448838df61f65d94128",
+    "scripts/benchmark_pu_raw_multisource.py": "f2435b357ebe6377df4898a735d8cceb60370d8cdc19aa6d71192135c1890225",
+    "scripts/benchmark_mof_pu.py": "592fb5a163a5a9b477bf0c4114cae70da8f1e68d515eec98b190e54cf5fcec0e",
+    "scripts/calibrate_pu_raw_domain.py": "7a6c01601e4333dc266b107f86660213d94f5e9709b44be364c47aa8183cbbf9",
+    "mof_agent/pu_features.py": "21d751ba3031ca94779fb8cec8fc07d95935da78b25722f6039a2ea6d168bc77",
+    "mof_agent/pu_reference.py": "fbdbc3838f3d2e649a22014876311418685387ba1f33e2e05dd2624a15034cb6",
+    "mof_agent/pu_migration.py": "5616c0078301c21abd0d525a6eb714283c316b83dabf341c8ab78b8dee0c57eb",
+    "mof_agent/structure.py": "910e0b36d234e81b3db1cfb34716a29e687dd4098c348d2c66b01e2aa006cb8d",
+    "mof_agent/neighbors.py": "f3985e19324d2a9fe81d5d999ea8a3db64e5a52856d975e67e88d941d73527dc",
+    "mof_agent/synth.py": "6ccc18ce13689d26b929d14282041bdcac9b97b96d9ca424c00a565e450510ea",
+    "scripts/cache_pu_features.py": "f2eee61604117b604c53c0bdfce802f72a79558f6911cb29c728b2429ddb5e86"
+  }
+}

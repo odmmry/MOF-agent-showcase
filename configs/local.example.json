@@ -1,0 +1,37 @@
+{
+  "project_root": "..",
+  "synth": {
+    "python": ".venv/bin/python",
+    "runtime": "outputs/synth-runtime",
+    "bag": 100,
+    "graph_policy": "stable-v1"
+  },
+  "thermal": {
+    "python": ".venv-thermal/bin/python",
+    "runtime": "outputs/thermal-runtime",
+    "enhancement": "outputs/thermal-enhancement"
+  },
+  "knowledge_database": "outputs/knowledge.sqlite",
+  "knowledge_seeds": [
+    "knowledge/thermal_training_cases.jsonl",
+    "knowledge/literature_rules.jsonl",
+    "knowledge/literature_synthesis_cases.jsonl",
+    "knowledge/actmof_measured_cases.jsonl",
+    "knowledge/actmof_campaign_cases.jsonl",
+    "knowledge/darus_fe_bdc_cases.jsonl",
+    "knowledge/darus_mocof1_cases.jsonl"
+  ],
+  "worker_timeout_seconds": 1800,
+  "llm": {
+    "mode": "required",
+    "response_format": "json_schema",
+    "timeout_seconds": 120,
+    "max_completion_tokens": 4096
+  },
+  "structure_checks": {
+    "enabled": false,
+    "python": "outputs/mofchecker-conda/bin/python",
+    "max_sites": 2000,
+    "candidate_timeout_seconds": 180
+  }
+}

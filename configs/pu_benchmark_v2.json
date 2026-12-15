@@ -1,0 +1,31 @@
+{
+  "protocol_version": "qmof-matched-pu-v2",
+  "task": "matched-DFT reported experimental versus hypothetical MOF source (P/U); never true synthesis success/failure",
+  "primary_metric": "P_vs_U_source_ROC_AUC_on_common_successful_candidates",
+  "selection": "maximum validation source ROC-AUC, then lower complexity; save selection before evaluating untouched V2 test",
+  "secondary_metrics": ["P_vs_U_average_precision", "positive_recall_at_validation_U_selection_budget", "heldout_U_selection_rate", "coverage"],
+  "unlabeled_selection_budget": 0.1,
+  "seed": 20261110,
+  "baseline": "original 100-checkpoint inorganic PU-CGCNN, no retuning",
+  "features": "pooled-cgcnn-v1 plus original CLscore and ensemble spread (270 dimensions); no names, source flags, QMOF outcome flags or checker labels",
+  "include_legacy_features": true,
+  "legacy_feature_decimal_places": 5,
+  "logistic_C": [0.1, 1.0],
+  "catboost_depths": [4, 6, 8],
+  "catboost_iterations": 600,
+  "catboost_learning_rate": 0.05,
+  "catboost_l2_leaf_reg": 3,
+  "pu_bags": 5,
+  "pu_sampling": "all training P; sample training U with replacement to equal P; U contamination unknown",
+  "legacy_blend_weights": [0.0, 0.25, 0.5, 1.0],
+  "bootstrap": "2000 paired resamples of heldout annotation/CSD groups; skip one-class resamples and report count",
+  "scope_limits": [
+    "P/U source labels are not true success/failure labels and scores are not calibrated experimental probabilities",
+    "Training inputs share QMOF DFT relaxation; unrelaxed inputs are an unvalidated extrapolation",
+    "Exact annotated linker-set/CSD groups do not prove individual scaffold, topology or DOI independence",
+    "V1 external diagnostic records, annotated linker sets and exposed CSD families excluded from every V2 split",
+    "Original pretrained inorganic-model training overlap remains incompletely auditable",
+    "Report common-metal subgroups, coverage and positive recall including abstentions",
+    "Do not select another model on the V2 test results after evaluation"
+  ]
+}

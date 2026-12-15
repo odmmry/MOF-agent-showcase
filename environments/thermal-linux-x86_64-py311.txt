@@ -1,0 +1,19 @@
+# Candidate core Linux thermal dependencies; runtime validation is recorded separately.
+numpy==1.26.4
+pandas==3.0.6
+pymatgen==2024.5.1
+monty==2026.10.21
+networkx==3.6.1
+scipy==1.17.1
+scikit-learn==1.9.1
+tensorflow==2.15.1
+keras==2.15.0
+h5py==3.16.0
+openbabel-wheel==3.1.1.23
+molSimplify==2.0.0
+pydentate==1.1.4
+catboost==1.2.8
+zstandard==0.25.0
+jsonschema==4.23.0
+# Install the official CPU build before this file; pydentate requires torch>=2.1.
+torch==2.2.2

@@ -1,0 +1,27 @@
+{
+  "type": "function",
+  "function": {
+    "name": "mof_assess",
+    "description": "Assess local MOF CIF candidates using structure checks, PU-CGCNN, thermal prediction, cited evidence/rules, LLM explanation and transparent ranking. Returns assessment JSON and a report; scores do not certify experimental synthesis.",
+    "strict": true,
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "inputs": {"type": "array", "items": {"type": "string"}},
+        "config_path": {"type": "string"},
+        "output": {"type": "string"},
+        "metadata_path": {
+          "type": ["string", "null"],
+          "description": "Optional candidate metadata JSON. A candidate may declare thermal_variant with a local CIF path, source and description for a separate thermal prediction."
+        },
+        "no_llm": {"type": "boolean"},
+        "target_temperature_C": {
+          "type": ["number", "null"],
+          "description": "Optional requested minimum thermal decomposition temperature in degrees Celsius. Null skips the comparison."
+        }
+      },
+      "required": ["inputs", "config_path", "output", "metadata_path", "no_llm", "target_temperature_C"],
+      "additionalProperties": false
+    }
+  }
+}

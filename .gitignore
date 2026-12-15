@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+.venv-*/
+venv/
+env/
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Generated runs and model artifacts
+outputs/
+runs/
+checkpoints/
+logs/
+tmp/
+*.log
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+configs/local.json
+configs/*.local.json
+*.egg-info/
+build/
+dist/

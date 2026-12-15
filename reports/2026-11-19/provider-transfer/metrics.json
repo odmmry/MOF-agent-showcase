@@ -1,0 +1,728 @@
+{
+  "Anderson": {
+    "counts": {
+      "train": {
+        "0": 3519,
+        "1": 583
+      },
+      "calibration_U": 706,
+      "test_drawn": {
+        "1": 497,
+        "0": 47
+      },
+      "test_scored": {
+        "1": 154,
+        "0": 26
+      }
+    },
+    "arms": {
+      "graph_plus_legacy": {
+        "source_auc": 0.9755244755244756,
+        "cutoff": 0.01350288258938012,
+        "validation_budget": {
+          "BoydWoo": {
+            "validation_U": 195,
+            "own_cutoff": 0.0012532687796398077,
+            "own_selected": 19,
+            "global_selected": 1,
+            "empirical_global_fraction": 0.005128205128205128,
+            "statistical_guarantee": false
+          },
+          "GMOF": {
+            "validation_U": 104,
+            "own_cutoff": 0.006547695849446894,
+            "own_selected": 10,
+            "global_selected": 6,
+            "empirical_global_fraction": 0.057692307692307696,
+            "statistical_guarantee": false
+          },
+          "ToBaCCo": {
+            "validation_U": 2,
+            "own_cutoff": 0.0008558343068429191,
+            "own_selected": 0,
+            "global_selected": 0,
+            "empirical_global_fraction": 0.0,
+            "statistical_guarantee": false
+          },
+          "hmof": {
+            "validation_U": 405,
+            "own_cutoff": 0.01350288258938012,
+            "own_selected": 40,
+            "global_selected": 40,
+            "empirical_global_fraction": 0.09876543209876543,
+            "statistical_guarantee": false
+          }
+        },
+        "domain_cutoff": 0.8490926924640511,
+        "operation": {
+          "P": {
+            "drawn": 497,
+            "scored": 154,
+            "domain": 125,
+            "selected": 152,
+            "selected_and_domain": 123,
+            "domain_fraction": 0.2515090543259557,
+            "selected_and_domain_fraction": 0.24748490945674045
+          },
+          "U": {
+            "drawn": 47,
+            "scored": 26,
+            "domain": 7,
+            "selected": 19,
+            "selected_and_domain": 1,
+            "domain_fraction": 0.14893617021276595,
+            "selected_and_domain_fraction": 0.02127659574468085
+          }
+        }
+      },
+      "graph_only": {
+        "source_auc": 0.9767732267732268,
+        "cutoff": 0.019195214616319605,
+        "validation_budget": {
+          "BoydWoo": {
+            "validation_U": 195,
+            "own_cutoff": 0.0022469779996481735,
+            "own_selected": 19,
+            "global_selected": 1,
+            "empirical_global_fraction": 0.005128205128205128,
+            "statistical_guarantee": false
+          },
+          "GMOF": {
+            "validation_U": 104,
+            "own_cutoff": 0.016993681884564456,
+            "own_selected": 10,
+            "global_selected": 8,
+            "empirical_global_fraction": 0.07692307692307693,
+            "statistical_guarantee": false
+          },
+          "ToBaCCo": {
+            "validation_U": 2,
+            "own_cutoff": 0.001184622273027498,
+            "own_selected": 0,
+            "global_selected": 0,
+            "empirical_global_fraction": 0.0,
+            "statistical_guarantee": false
+          },
+          "hmof": {
+            "validation_U": 405,
+            "own_cutoff": 0.019195214616319605,
+            "own_selected": 40,
+            "global_selected": 40,
+            "empirical_global_fraction": 0.09876543209876543,
+            "statistical_guarantee": false
+          }
+        },
+        "domain_cutoff": 0.846313251724594,
+        "operation": {
+          "P": {
+            "drawn": 497,
+            "scored": 154,
+            "domain": 125,
+            "selected": 152,
+            "selected_and_domain": 123,
+            "domain_fraction": 0.2515090543259557,
+            "selected_and_domain_fraction": 0.24748490945674045
+          },
+          "U": {
+            "drawn": 47,
+            "scored": 26,
+            "domain": 7,
+            "selected": 20,
+            "selected_and_domain": 2,
+            "domain_fraction": 0.14893617021276595,
+            "selected_and_domain_fraction": 0.0425531914893617
+          }
+        }
+      }
+    },
+    "status": "scored"
+  },
+  "BoydWoo": {
+    "counts": {
+      "train": {
+        "0": 1845,
+        "1": 509
+      },
+      "calibration_U": 382,
+      "test_drawn": {
+        "1": 497,
+        "0": 1106
+      },
+      "test_scored": {
+        "1": 154,
+        "0": 1106
+      }
+    },
+    "arms": {
+      "graph_plus_legacy": {
+        "source_auc": 0.9887273666658839,
+        "cutoff": 0.02526540028985649,
+        "validation_budget": {
+          "Anderson": {
+            "validation_U": 7,
+            "own_cutoff": 0.024269089754767322,
+            "own_selected": 0,
+            "global_selected": 0,
+            "empirical_global_fraction": 0.0,
+            "statistical_guarantee": false
+          },
+          "GMOF": {
+            "validation_U": 90,
+            "own_cutoff": 0.02526540028985649,
+            "own_selected": 8,
+            "global_selected": 8,
+            "empirical_global_fraction": 0.08888888888888889,
+            "statistical_guarantee": false
+          },
+          "ToBaCCo": {
+            "validation_U": 2,
+            "own_cutoff": 0.0018255352781302088,
+            "own_selected": 0,
+            "global_selected": 0,
+            "empirical_global_fraction": 0.0,
+            "statistical_guarantee": false
+          },
+          "hmof": {
+            "validation_U": 283,
+            "own_cutoff": 0.012424518216519336,
+            "own_selected": 28,
+            "global_selected": 19,
+            "empirical_global_fraction": 0.06713780918727916,
+            "statistical_guarantee": false
+          }
+        },
+        "domain_cutoff": 1.0448432358175197,
+        "operation": {
+          "P": {
+            "drawn": 497,
+            "scored": 154,
+            "domain": 138,
+            "selected": 152,
+            "selected_and_domain": 136,
+            "domain_fraction": 0.2776659959758551,
+            "selected_and_domain_fraction": 0.27364185110663986
+          },
+          "U": {
+            "drawn": 1106,
+            "scored": 1106,
+            "domain": 1013,
+            "selected": 24,
+            "selected_and_domain": 19,
+            "domain_fraction": 0.9159132007233273,
+            "selected_and_domain_fraction": 0.017179023508137433
+          }
+        }
+      },
+      "graph_only": {
+        "source_auc": 0.9897783048777624,
+        "cutoff": 0.051737989989768834,
+        "validation_budget": {
+          "Anderson": {
+            "validation_U": 7,
+            "own_cutoff": 0.051737989989768834,
+            "own_selected": 0,
+            "global_selected": 0,
+            "empirical_global_fraction": 0.0,
+            "statistical_guarantee": false
+          },
+          "GMOF": {
+            "validation_U": 90,
+            "own_cutoff": 0.026861135635251398,
+            "own_selected": 8,
+            "global_selected": 6,
+            "empirical_global_fraction": 0.06666666666666667,
+            "statistical_guarantee": false
+          },
+          "ToBaCCo": {
+            "validation_U": 2,
+            "own_cutoff": 0.0012877538407298557,
+            "own_selected": 0,
+            "global_selected": 0,
+            "empirical_global_fraction": 0.0,
+            "statistical_guarantee": false
+          },
+          "hmof": {
+            "validation_U": 283,
+            "own_cutoff": 0.013475301904933531,
+            "own_selected": 28,
+            "global_selected": 16,
+            "empirical_global_fraction": 0.05653710247349823,
+            "statistical_guarantee": false
+          }
+        },
+        "domain_cutoff": 1.041052129214652,
+        "operation": {
+          "P": {
+            "drawn": 497,
+            "scored": 154,
+            "domain": 138,
+            "selected": 152,
+            "selected_and_domain": 136,
+            "domain_fraction": 0.2776659959758551,
+            "selected_and_domain_fraction": 0.27364185110663986
+          },
+          "U": {
+            "drawn": 1106,
+            "scored": 1106,
+            "domain": 1012,
+            "selected": 14,
+            "selected_and_domain": 11,
+            "domain_fraction": 0.9150090415913201,
+            "selected_and_domain_fraction": 0.009945750452079566
+          }
+        }
+      }
+    },
+    "status": "scored"
+  },
+  "GMOF": {
+    "counts": {
+      "train": {
+        "0": 2361,
+        "1": 540
+      },
+      "calibration_U": 594,
+      "test_drawn": {
+        "1": 497,
+        "0": 778
+      },
+      "test_scored": {
+        "1": 154,
+        "0": 778
+      }
+    },
+    "arms": {
+      "graph_plus_legacy": {
+        "source_auc": 0.9586101559109271,
+        "cutoff": 0.03393417288168583,
+        "validation_budget": {
+          "Anderson": {
+            "validation_U": 7,
+            "own_cutoff": 0.027814780879719173,
+            "own_selected": 0,
+            "global_selected": 0,
+            "empirical_global_fraction": 0.0,
+            "statistical_guarantee": false
+          },
+          "BoydWoo": {
+            "validation_U": 188,
+            "own_cutoff": 0.002451745442105451,
+            "own_selected": 18,
+            "global_selected": 1,
+            "empirical_global_fraction": 0.005319148936170213,
+            "statistical_guarantee": false
+          },
+          "ToBaCCo": {
+            "validation_U": 2,
+            "own_cutoff": 0.00040420316700718364,
+            "own_selected": 0,
+            "global_selected": 0,
+            "empirical_global_fraction": 0.0,
+            "statistical_guarantee": false
+          },
+          "hmof": {
+            "validation_U": 397,
+            "own_cutoff": 0.03393417288168583,
+            "own_selected": 39,
+            "global_selected": 39,
+            "empirical_global_fraction": 0.0982367758186398,
+            "statistical_guarantee": false
+          }
+        },
+        "domain_cutoff": 1.000122798471924,
+        "operation": {
+          "P": {
+            "drawn": 497,
+            "scored": 154,
+            "domain": 134,
+            "selected": 151,
+            "selected_and_domain": 131,
+            "domain_fraction": 0.26961770623742454,
+            "selected_and_domain_fraction": 0.2635814889336016
+          },
+          "U": {
+            "drawn": 778,
+            "scored": 778,
+            "domain": 771,
+            "selected": 503,
+            "selected_and_domain": 496,
+            "domain_fraction": 0.9910025706940874,
+            "selected_and_domain_fraction": 0.6375321336760925
+          }
+        }
+      },
+      "graph_only": {
+        "source_auc": 0.9625162754982806,
+        "cutoff": 0.13089872331754698,
+        "validation_budget": {
+          "Anderson": {
+            "validation_U": 7,
+            "own_cutoff": 0.13089872331754698,
+            "own_selected": 0,
+            "global_selected": 0,
+            "empirical_global_fraction": 0.0,
+            "statistical_guarantee": false
+          },
+          "BoydWoo": {
+            "validation_U": 188,
+            "own_cutoff": 0.0029599887524808027,
+            "own_selected": 18,
+            "global_selected": 1,
+            "empirical_global_fraction": 0.005319148936170213,
+            "statistical_guarantee": false
+          },
+          "ToBaCCo": {
+            "validation_U": 2,
+            "own_cutoff": 0.0006207235175764315,
+            "own_selected": 0,
+            "global_selected": 0,
+            "empirical_global_fraction": 0.0,
+            "statistical_guarantee": false
+          },
+          "hmof": {
+            "validation_U": 397,
+            "own_cutoff": 0.04554001350223475,
+            "own_selected": 39,
+            "global_selected": 26,
+            "empirical_global_fraction": 0.0654911838790932,
+            "statistical_guarantee": false
+          }
+        },
+        "domain_cutoff": 1.0005998348950174,
+        "operation": {
+          "P": {
+            "drawn": 497,
+            "scored": 154,
+            "domain": 134,
+            "selected": 150,
+            "selected_and_domain": 130,
+            "domain_fraction": 0.26961770623742454,
+            "selected_and_domain_fraction": 0.26156941649899396
+          },
+          "U": {
+            "drawn": 778,
+            "scored": 778,
+            "domain": 771,
+            "selected": 389,
+            "selected_and_domain": 382,
+            "domain_fraction": 0.9910025706940874,
+            "selected_and_domain_fraction": 0.4910025706940874
+          }
+        }
+      }
+    },
+    "status": "scored"
+  },
+  "Haranczyk_MOF5": {
+    "counts": {
+      "train": {
+        "0": 3571,
+        "1": 586
+      },
+      "calibration_U": 713,
+      "test_drawn": {
+        "1": 497,
+        "0": 39
+      },
+      "test_scored": {
+        "1": 154
+      }
+    },
+    "arms": {},
+    "status": "no_scored_U"
+  },
+  "Haranczyk_MOF74": {
+    "counts": {
+      "train": {
+        "0": 3571,
+        "1": 586
+      },
+      "calibration_U": 713,
+      "test_drawn": {
+        "1": 497,
+        "0": 32
+      },
+      "test_scored": {
+        "1": 154
+      }
+    },
+    "arms": {},
+    "status": "no_scored_U"
+  },
+  "ToBaCCo": {
+    "counts": {
+      "train": {
+        "0": 3527,
+        "1": 563
+      },
+      "calibration_U": 711,
+      "test_drawn": {
+        "1": 497,
+        "0": 38
+      },
+      "test_scored": {
+        "1": 154,
+        "0": 38
+      }
+    },
+    "arms": {
+      "graph_plus_legacy": {
+        "source_auc": 0.9835953520164048,
+        "cutoff": 0.019019288151473298,
+        "validation_budget": {
+          "Anderson": {
+            "validation_U": 7,
+            "own_cutoff": 0.008628270135920784,
+            "own_selected": 0,
+            "global_selected": 0,
+            "empirical_global_fraction": 0.0,
+            "statistical_guarantee": false
+          },
+          "BoydWoo": {
+            "validation_U": 195,
+            "own_cutoff": 0.0021467264315010413,
+            "own_selected": 19,
+            "global_selected": 1,
+            "empirical_global_fraction": 0.005128205128205128,
+            "statistical_guarantee": false
+          },
+          "GMOF": {
+            "validation_U": 104,
+            "own_cutoff": 0.012568492035858747,
+            "own_selected": 10,
+            "global_selected": 6,
+            "empirical_global_fraction": 0.057692307692307696,
+            "statistical_guarantee": false
+          },
+          "hmof": {
+            "validation_U": 405,
+            "own_cutoff": 0.019019288151473298,
+            "own_selected": 40,
+            "global_selected": 40,
+            "empirical_global_fraction": 0.09876543209876543,
+            "statistical_guarantee": false
+          }
+        },
+        "domain_cutoff": 0.8382353235038866,
+        "operation": {
+          "P": {
+            "drawn": 497,
+            "scored": 154,
+            "domain": 125,
+            "selected": 152,
+            "selected_and_domain": 123,
+            "domain_fraction": 0.2515090543259557,
+            "selected_and_domain_fraction": 0.24748490945674045
+          },
+          "U": {
+            "drawn": 38,
+            "scored": 38,
+            "domain": 25,
+            "selected": 29,
+            "selected_and_domain": 17,
+            "domain_fraction": 0.6578947368421053,
+            "selected_and_domain_fraction": 0.4473684210526316
+          }
+        }
+      },
+      "graph_only": {
+        "source_auc": 0.9844497607655502,
+        "cutoff": 0.017344222322411416,
+        "validation_budget": {
+          "Anderson": {
+            "validation_U": 7,
+            "own_cutoff": 0.006319170640240744,
+            "own_selected": 0,
+            "global_selected": 0,
+            "empirical_global_fraction": 0.0,
+            "statistical_guarantee": false
+          },
+          "BoydWoo": {
+            "validation_U": 195,
+            "own_cutoff": 0.0016772013718997778,
+            "own_selected": 19,
+            "global_selected": 1,
+            "empirical_global_fraction": 0.005128205128205128,
+            "statistical_guarantee": false
+          },
+          "GMOF": {
+            "validation_U": 104,
+            "own_cutoff": 0.012289645120120271,
+            "own_selected": 10,
+            "global_selected": 6,
+            "empirical_global_fraction": 0.057692307692307696,
+            "statistical_guarantee": false
+          },
+          "hmof": {
+            "validation_U": 405,
+            "own_cutoff": 0.017344222322411416,
+            "own_selected": 40,
+            "global_selected": 40,
+            "empirical_global_fraction": 0.09876543209876543,
+            "statistical_guarantee": false
+          }
+        },
+        "domain_cutoff": 0.8378347372115444,
+        "operation": {
+          "P": {
+            "drawn": 497,
+            "scored": 154,
+            "domain": 125,
+            "selected": 152,
+            "selected_and_domain": 123,
+            "domain_fraction": 0.2515090543259557,
+            "selected_and_domain_fraction": 0.24748490945674045
+          },
+          "U": {
+            "drawn": 38,
+            "scored": 38,
+            "domain": 25,
+            "selected": 24,
+            "selected_and_domain": 13,
+            "domain_fraction": 0.6578947368421053,
+            "selected_and_domain_fraction": 0.34210526315789475
+          }
+        }
+      }
+    },
+    "status": "scored"
+  },
+  "hmof": {
+    "counts": {
+      "train": {
+        "1": 498,
+        "0": 1151
+      },
+      "calibration_U": 255,
+      "test_drawn": {
+        "1": 497,
+        "0": 2438
+      },
+      "test_scored": {
+        "1": 154,
+        "0": 2438
+      }
+    },
+    "arms": {
+      "graph_plus_legacy": {
+        "source_auc": 0.9741298488222196,
+        "cutoff": 0.023969494175464186,
+        "validation_budget": {
+          "Anderson": {
+            "validation_U": 7,
+            "own_cutoff": 0.023969494175464186,
+            "own_selected": 0,
+            "global_selected": 0,
+            "empirical_global_fraction": 0.0,
+            "statistical_guarantee": false
+          },
+          "BoydWoo": {
+            "validation_U": 151,
+            "own_cutoff": 0.0015964901848530926,
+            "own_selected": 15,
+            "global_selected": 1,
+            "empirical_global_fraction": 0.006622516556291391,
+            "statistical_guarantee": false
+          },
+          "GMOF": {
+            "validation_U": 95,
+            "own_cutoff": 0.012128139819669459,
+            "own_selected": 9,
+            "global_selected": 9,
+            "empirical_global_fraction": 0.09473684210526316,
+            "statistical_guarantee": false
+          },
+          "ToBaCCo": {
+            "validation_U": 2,
+            "own_cutoff": 0.0006224022821071653,
+            "own_selected": 0,
+            "global_selected": 0,
+            "empirical_global_fraction": 0.0,
+            "statistical_guarantee": false
+          }
+        },
+        "domain_cutoff": 1.0857611946939636,
+        "operation": {
+          "P": {
+            "drawn": 497,
+            "scored": 154,
+            "domain": 139,
+            "selected": 152,
+            "selected_and_domain": 137,
+            "domain_fraction": 0.2796780684104628,
+            "selected_and_domain_fraction": 0.27565392354124746
+          },
+          "U": {
+            "drawn": 2438,
+            "scored": 2438,
+            "domain": 2311,
+            "selected": 722,
+            "selected_and_domain": 652,
+            "domain_fraction": 0.9479081214109926,
+            "selected_and_domain_fraction": 0.2674323215750615
+          }
+        }
+      },
+      "graph_only": {
+        "source_auc": 0.9735358980641999,
+        "cutoff": 0.02208968073095709,
+        "validation_budget": {
+          "Anderson": {
+            "validation_U": 7,
+            "own_cutoff": 0.02208968073095709,
+            "own_selected": 0,
+            "global_selected": 0,
+            "empirical_global_fraction": 0.0,
+            "statistical_guarantee": false
+          },
+          "BoydWoo": {
+            "validation_U": 151,
+            "own_cutoff": 0.0016218468740858232,
+            "own_selected": 15,
+            "global_selected": 1,
+            "empirical_global_fraction": 0.006622516556291391,
+            "statistical_guarantee": false
+          },
+          "GMOF": {
+            "validation_U": 95,
+            "own_cutoff": 0.02090257126075723,
+            "own_selected": 9,
+            "global_selected": 9,
+            "empirical_global_fraction": 0.09473684210526316,
+            "statistical_guarantee": false
+          },
+          "ToBaCCo": {
+            "validation_U": 2,
+            "own_cutoff": 0.0005977889054201051,
+            "own_selected": 0,
+            "global_selected": 0,
+            "empirical_global_fraction": 0.0,
+            "statistical_guarantee": false
+          }
+        },
+        "domain_cutoff": 1.0827598421234585,
+        "operation": {
+          "P": {
+            "drawn": 497,
+            "scored": 154,
+            "domain": 139,
+            "selected": 152,
+            "selected_and_domain": 137,
+            "domain_fraction": 0.2796780684104628,
+            "selected_and_domain_fraction": 0.27565392354124746
+          },
+          "U": {
+            "drawn": 2438,
+            "scored": 2438,
+            "domain": 2311,
+            "selected": 762,
+            "selected_and_domain": 691,
+            "domain_fraction": 0.9479081214109926,
+            "selected_and_domain_fraction": 0.2834290401968827
+          }
+        }
+      }
+    },
+    "status": "scored"
+  }
+}

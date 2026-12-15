@@ -1,0 +1,6581 @@
+[
+  {
+    "id": "qmof-0001b0d",
+    "group_id": "d4c2bf357a51fb207a4eed918678c9a81d7343ac1d895a43aab0eec995169fa2",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Co",
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6255402565002441,
+    "new_PU_reference": 0.9999872239774589
+  },
+  {
+    "id": "qmof-0009829",
+    "group_id": "38528ab29d2e5ee5a7ab5690d20e4326d31a0beec51275f9bd22401d4a9903af",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5781055688858032,
+    "new_PU_reference": 2.7295823767184074e-07
+  },
+  {
+    "id": "qmof-006f9b7",
+    "group_id": "4185b36281b13eaab7a4be4f44abe3bf8f10e10e5356f60026cd664308b3f32a",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4305431842803955,
+    "new_PU_reference": 0.01266431567618506
+  },
+  {
+    "id": "qmof-00980e4",
+    "group_id": "2c1b313eb4809a5204ddbeaeff8ee2818f4247c89e6bcfc1c628544f805b7584",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.46537867188453674,
+    "new_PU_reference": 3.146383530756104e-08
+  },
+  {
+    "id": "qmof-00ff964",
+    "group_id": "f4d29237f8a3544e5d7ad95ebefa36bbb5a35bd6cfbc57175c0f9ee149a4e0bb",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6334483623504639,
+    "new_PU_reference": 0.7503408404786819
+  },
+  {
+    "id": "qmof-0166122",
+    "group_id": "64613fa2cf100c916b8af01fa622d0e7bbfae63699ebff1cbf46330d6b816998",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.18546903133392334,
+    "new_PU_reference": 2.8741349624585778e-05
+  },
+  {
+    "id": "qmof-0280eec",
+    "group_id": "7a1746eb33fe1303481287bbeb22e75a7caf25be6a8e29a2d09cb5e7c213a6b6",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ag"
+    ],
+    "legacy_CLscore": 0.6764193177223206,
+    "new_PU_reference": 0.9798904228781201
+  },
+  {
+    "id": "qmof-02b1fc1",
+    "group_id": "c5d3b4eefedba3d80203d8fd9eaa8082150a3885bf94da84aab8d11e82e1a749",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.802712619304657,
+    "new_PU_reference": 0.9999998959217937
+  },
+  {
+    "id": "qmof-02fc147",
+    "group_id": "15268b9b2a3cf6deedf317950a18c9d7c6d7e3c9e0a8fb6bd4aab55a015944bf",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Bi"
+    ],
+    "legacy_CLscore": 0.47498780488967896,
+    "new_PU_reference": 0.9999390683473696
+  },
+  {
+    "id": "qmof-031e1d8",
+    "group_id": "ecc5be6cf6a8f292083d186715bc456e21fdac2bc3abe7c8b1fc5e9cfe64ccb9",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zr"
+    ],
+    "legacy_CLscore": 0.41078582406044006,
+    "new_PU_reference": 0.0008555798040558195
+  },
+  {
+    "id": "qmof-033f4ac",
+    "group_id": "eb085ab753bbc6be90a4ea529d448a785557901f3dcbfaf2c38c3efaf52c5dd0",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.47119197249412537,
+    "new_PU_reference": 8.741126161123815e-05
+  },
+  {
+    "id": "qmof-035e8fd",
+    "group_id": "1d4cf9385ced99f9cf115986ff91e00bce36c9beb057d5833afa6783bd503a6b",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5183717608451843,
+    "new_PU_reference": 0.00024953145700376967
+  },
+  {
+    "id": "qmof-0360d63",
+    "group_id": "bc657bc3f9c43d907b923966e8b58a963feadd290e5d50fc39f6f208a2a85ea0",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5041236877441406,
+    "new_PU_reference": 8.847045641259836e-05
+  },
+  {
+    "id": "qmof-03f205a",
+    "group_id": "980e0220ac5255e107628b2fb5fb8f8f9510dae13d3883e01af51a39c8b29e92",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.4996238052845001,
+    "new_PU_reference": 0.0002609498422881664
+  },
+  {
+    "id": "qmof-043da85",
+    "group_id": "95e84b2702c928ae7e98e966d5435ef5f5d6623135aa8f3b3b54ef765cc61399",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Na",
+      "Zn"
+    ],
+    "legacy_CLscore": 0.8529000878334045,
+    "new_PU_reference": 0.9999751785823523
+  },
+  {
+    "id": "qmof-04e23fc",
+    "group_id": "333d0bda15bbc71e83d8619efa333f15e281b248618766a253295df8df194890",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5782414078712463,
+    "new_PU_reference": 0.00019499622336340531
+  },
+  {
+    "id": "qmof-04f3a5d",
+    "group_id": "7ef09972b496e08a877eb6998fce294d49337523666eadd2055037c498e668a9",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4112567603588104,
+    "new_PU_reference": 0.0016722966119490006
+  },
+  {
+    "id": "qmof-0567912",
+    "group_id": "09428fa6b613d3e2abf51bd36ead815072128925cec410344b1e3a0bdfbba401",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Co"
+    ],
+    "legacy_CLscore": 0.8241738677024841,
+    "new_PU_reference": 0.999999998596836
+  },
+  {
+    "id": "qmof-05d5e8e",
+    "group_id": "dd2699856318bd24e5ad83f213ef1a94f8fb2dce1dc39c5c001ff9826a484bd7",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5800734162330627,
+    "new_PU_reference": 0.9972412769054513
+  },
+  {
+    "id": "qmof-06d1650",
+    "group_id": "aabff90b0ce126e8f9bbee696001ef32b2c9716dba264f3c241c55836eaa747c",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.2709250748157501,
+    "new_PU_reference": 1.2677394621628736e-07
+  },
+  {
+    "id": "qmof-06e412e",
+    "group_id": "a0f2d8b2237c53b562a57d3c8915dc11255183bf08d569552f7b96f60fa8edc4",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.32957664132118225,
+    "new_PU_reference": 1.9054859336590312e-07
+  },
+  {
+    "id": "qmof-0751ed8",
+    "group_id": "c6addedda1634a478c7aed7e553476f3592b0c13a56fdd2373c644749b7ed834",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4219159185886383,
+    "new_PU_reference": 0.010044615798112168
+  },
+  {
+    "id": "qmof-076fd13",
+    "group_id": "fa1952bffd213c6fcffdc1c5653d50855f8c969126c25b44b93c9815347c5909",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.718855082988739,
+    "new_PU_reference": 0.999929233565009
+  },
+  {
+    "id": "qmof-07a0248",
+    "group_id": "30f639a77508af783f3658350e58940c716b399d1223d3363e5f5a9e86855d10",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.3566848635673523,
+    "new_PU_reference": 1.0636668910421824e-05
+  },
+  {
+    "id": "qmof-080c4cf",
+    "group_id": "df491497399bc72de2699743fe5b4b1d54346c9d0afe1f95298046e7d418035a",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.15156833827495575,
+    "new_PU_reference": 7.282080551354151e-06
+  },
+  {
+    "id": "qmof-0842c6d",
+    "group_id": "4ae66b9cfec459f1eabb4563601fed6d682cc2e43f52eb399b60a1247448ccbf",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Co"
+    ],
+    "legacy_CLscore": 0.45580562949180603,
+    "new_PU_reference": 0.9999998251168208
+  },
+  {
+    "id": "qmof-0894f45",
+    "group_id": "39efde8836214f03c67202f59359585a0529e21af967f5b3a2c53699b9bf8ca9",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5647432804107666,
+    "new_PU_reference": 0.00927894634527564
+  },
+  {
+    "id": "qmof-08ad999",
+    "group_id": "679848f3be93430a2ac1624b133ad14291f5872c860c98a5ae00785ed9ee29b0",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.5732349157333374,
+    "new_PU_reference": 0.3584717156112197
+  },
+  {
+    "id": "qmof-08da5c1",
+    "group_id": "7acb97d7a94953570e9d35729d16453e16235fb5248cad8b409b3d255dc5118c",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.5541041493415833,
+    "new_PU_reference": 0.9999830615506949
+  },
+  {
+    "id": "qmof-098601a",
+    "group_id": "3033b6293d80520e84402a6cad91b40125f2a1d1a291030df4f7bd013b804ad9",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ag"
+    ],
+    "legacy_CLscore": 0.6845750212669373,
+    "new_PU_reference": 0.9997221333054767
+  },
+  {
+    "id": "qmof-09ba5e4",
+    "group_id": "83f4377c45b63de8e96fbbe00dd6985b9723d4af76c5e9599fa36194e0838ea2",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5436267852783203,
+    "new_PU_reference": 0.08914000865693063
+  },
+  {
+    "id": "qmof-0a0bcfa",
+    "group_id": "4495d68fc7ff907e6785714f8f250e6173c89d617273162e33b0cdeaec571a7d",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.3001471757888794,
+    "new_PU_reference": 5.087029541791276e-05
+  },
+  {
+    "id": "qmof-0afaf89",
+    "group_id": "6fc76d9b3b0f657ca92556713ef3f553ef28a51983e7acd4e73f97dca9c04eb9",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5282595157623291,
+    "new_PU_reference": 2.2521698372314717e-05
+  },
+  {
+    "id": "qmof-0b0dbff",
+    "group_id": "6974bb698a248e9aaff28a5857c5f0000db302677384b362606d29b1ae562cb1",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.5855579972267151,
+    "new_PU_reference": 0.9999881785261424
+  },
+  {
+    "id": "qmof-0b59814",
+    "group_id": "5e99a2d30ae2c68a177bf34959ba2a70c690416327279498226e22754be4fd42",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "U"
+    ],
+    "legacy_CLscore": 0.6604240536689758,
+    "new_PU_reference": 0.9999993650971616
+  },
+  {
+    "id": "qmof-0c405dc",
+    "group_id": "a61c672cc21e149a3ee0be34b9f52631b436b11487ffbde2e9ca3494316e0e79",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.491251677274704,
+    "new_PU_reference": 1.363652529146852e-10
+  },
+  {
+    "id": "qmof-0c88519",
+    "group_id": "51accfbac84ee5691fb0aa1dcf2534c9c01deadb2af3b04a0df95d966ddf5318",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Yb"
+    ],
+    "legacy_CLscore": 0.5998522043228149,
+    "new_PU_reference": 0.999988743066601
+  },
+  {
+    "id": "qmof-0c8b198",
+    "group_id": "0c49e108135f76d2ee84a07aa68f22f647f33afa56d58edbe5f32ee0d8f91c3e",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6810252666473389,
+    "new_PU_reference": 0.013161915975707386
+  },
+  {
+    "id": "qmof-0cced71",
+    "group_id": "f11e201e1b2100c97b11a8ae93c074c0ec92530401793f0e6a88895cd6868f56",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.37863877415657043,
+    "new_PU_reference": 0.0005331166172445986
+  },
+  {
+    "id": "qmof-0cfa193",
+    "group_id": "48caf33564fb6dc0ab0773d935de41244f0f52a2ddc2b7e0419bba47c9ae472f",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5055330395698547,
+    "new_PU_reference": 0.003119284447380232
+  },
+  {
+    "id": "qmof-0d463af",
+    "group_id": "50ce674a8f4e797a8922f049f88c43618629db658dfca6d5cc89862275cb0cad",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Mn"
+    ],
+    "legacy_CLscore": 0.6604372262954712,
+    "new_PU_reference": 0.9993553926261698
+  },
+  {
+    "id": "qmof-0e578b6",
+    "group_id": "9bbee4166c3986cbd9d96029f7ae1a4bc532797061ad9a2ca8383bafc0e432f6",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.4674263000488281,
+    "new_PU_reference": 2.0382274987419094e-07
+  },
+  {
+    "id": "qmof-0e91fcd",
+    "group_id": "7fbb41f17530c5d88a5cbeea20638881efe9d7246f5b684fd9ba6afb66de3a52",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.8571010828018188,
+    "new_PU_reference": 0.9999999754036687
+  },
+  {
+    "id": "qmof-0eaf3ad",
+    "group_id": "9e145b91132ea470494306f468f1f2d56473fe3a81eca497811620595ab18a53",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.38286539912223816,
+    "new_PU_reference": 0.0019030142183788707
+  },
+  {
+    "id": "qmof-0eda30d",
+    "group_id": "717ce0106111201b72ad1a5cb737575ff5ec476fa801cc17993492547afd8e3b",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.510585606098175,
+    "new_PU_reference": 0.005131108699848147
+  },
+  {
+    "id": "qmof-0ee4bf6",
+    "group_id": "a2fad78359e3a7d2b8a1b8a7832218da1bf88f947efb30910467b8e3d9e93144",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.43413206934928894,
+    "new_PU_reference": 0.001208361376281773
+  },
+  {
+    "id": "qmof-0f56a20",
+    "group_id": "c8dd7c4ef2cb4781afc38440d98a17308154d805decbc8c311fea68a602c6cc0",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ag"
+    ],
+    "legacy_CLscore": 0.7709541916847229,
+    "new_PU_reference": 0.999985531002548
+  },
+  {
+    "id": "qmof-0f66924",
+    "group_id": "efbc794a950da27e787d6ba19a87a32141963ae3b11be8a2b64552b879664f33",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ag"
+    ],
+    "legacy_CLscore": 0.5492583513259888,
+    "new_PU_reference": 0.9999984289802964
+  },
+  {
+    "id": "qmof-0f9e66f",
+    "group_id": "47b325abc16ea79c6bb7b00007b63641d1a1fac9ca4276443497946c64f3d909",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5083274841308594,
+    "new_PU_reference": 0.01169993977057109
+  },
+  {
+    "id": "qmof-1068e1a",
+    "group_id": "99ac4514c43c01f1afdbd6588006dd0f6c9bfbf6357909e828b737686a5a1cad",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6601223945617676,
+    "new_PU_reference": 0.9983791454463957
+  },
+  {
+    "id": "qmof-108b274",
+    "group_id": "28e3ab95537e16cdef5779a7abc066cc581f30669f4a75569bc91cb28b5d3f9a",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.5865613222122192,
+    "new_PU_reference": 0.999984050134731
+  },
+  {
+    "id": "qmof-10c6410",
+    "group_id": "9df6cc745bb5c48161bba771b7c029a9b1351639cf90aa643f947cf9b1769ed9",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Mo"
+    ],
+    "legacy_CLscore": 0.5390880703926086,
+    "new_PU_reference": 0.9999922863471586
+  },
+  {
+    "id": "qmof-10f4743",
+    "group_id": "003bbe434e9d577cdc1c0335a22fd5878b287d5f1fab5c588bf2c51295c92037",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.5947995185852051,
+    "new_PU_reference": 0.9999967711250202
+  },
+  {
+    "id": "qmof-1192393",
+    "group_id": "a5ee4c5ebf70d1f223a9b330acc5bd530481ed0724792ca0d04dbb25344a3bb3",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ag"
+    ],
+    "legacy_CLscore": 0.6364651322364807,
+    "new_PU_reference": 0.9999283917493078
+  },
+  {
+    "id": "qmof-11a42ea",
+    "group_id": "dc822529d869a486fc9d3db8c4f6077f809ae99e7036a9603ac5915aa2ec23e6",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4311429560184479,
+    "new_PU_reference": 0.0031042042705521746
+  },
+  {
+    "id": "qmof-12c09c4",
+    "group_id": "a1b5f4816149f3acccdb2db2c9f75e8e2002a224cc098f79f57723dc14372807",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.7174329161643982,
+    "new_PU_reference": 0.9905430861218771
+  },
+  {
+    "id": "qmof-12e1518",
+    "group_id": "9c328a635b08a1b88cb5d0e4aa43b6c29ad261703f192de077bb92173445b6e8",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.3464789092540741,
+    "new_PU_reference": 1.774382077045148e-06
+  },
+  {
+    "id": "qmof-1401390",
+    "group_id": "f4720192f28f92b16c9e0ed3ec127d096015afe346edb48e311b1b57ede8e171",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5097638964653015,
+    "new_PU_reference": 1.8848952148228595e-05
+  },
+  {
+    "id": "qmof-14064a5",
+    "group_id": "24f8bacf0377eea107a2fc1d3929237eceeae12e6bd1924977c9220fe23c1e4e",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.4651819169521332,
+    "new_PU_reference": 1.0479983240727381e-07
+  },
+  {
+    "id": "qmof-14ba95c",
+    "group_id": "33507c985076cdc310f036a1257fdb98a7d32cb4c97cf840aca89e13be5ce40e",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5348227024078369,
+    "new_PU_reference": 0.10517691195620206
+  },
+  {
+    "id": "qmof-14f9393",
+    "group_id": "77c7b74e11d6f589fe23ba266af6631ad99a88fe0dd2edc8e4c86a03ff9b4c5c",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5753933191299438,
+    "new_PU_reference": 0.00014401596576022496
+  },
+  {
+    "id": "qmof-1580705",
+    "group_id": "ae2ab23d3eb156f5ab0d1ee20fe1f5ee750b5eb008631887d044d8faffd3faea",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.3177626132965088,
+    "new_PU_reference": 0.9899147457697318
+  },
+  {
+    "id": "qmof-158f8fd",
+    "group_id": "688168d3781668dbf9fea995b203703dd597547a9e331ebce570b12212a7bf4c",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.567939281463623,
+    "new_PU_reference": 0.015320344560577386
+  },
+  {
+    "id": "qmof-16dfff2",
+    "group_id": "c490e564d80677a653e3febdc6a2572fba71166739547faaea9642271277548b",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Na"
+    ],
+    "legacy_CLscore": 0.7959515452384949,
+    "new_PU_reference": 0.9999998082152578
+  },
+  {
+    "id": "qmof-16e1e21",
+    "group_id": "0c97d002a7d555460e4be7146a54dbbd767b0f21ab20278ef9020f394cd23dd3",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ni"
+    ],
+    "legacy_CLscore": 0.6902813911437988,
+    "new_PU_reference": 0.9999986771659113
+  },
+  {
+    "id": "qmof-16e256a",
+    "group_id": "2b2e58ef1e09d5050a38dde43c2bf45c8f41a82766de8e8905ea4e392fed9666",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Bi"
+    ],
+    "legacy_CLscore": 0.8313218951225281,
+    "new_PU_reference": 0.9990062470015028
+  },
+  {
+    "id": "qmof-17d2618",
+    "group_id": "bace765159a38f0f34f0d052696dcedea5b2df0f90ccc3414e3976d014ffd3b1",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.39734339714050293,
+    "new_PU_reference": 0.0014011792760142275
+  },
+  {
+    "id": "qmof-17fd0ce",
+    "group_id": "f2431c2b5941eb2f3373f75248286d0965b2d5b1138d5acedf36bf3e712edf5e",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.7304096817970276,
+    "new_PU_reference": 0.9999999998990718
+  },
+  {
+    "id": "qmof-1830dec",
+    "group_id": "10d13d81e6a03028d16497eeb9f2c1163f66d84de5842a4aaad671f592e1b5e6",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6624668836593628,
+    "new_PU_reference": 0.9507964761992952
+  },
+  {
+    "id": "qmof-185a494",
+    "group_id": "71f038cb9a833c3fcc9be4abfa740f8e78f47f1bb6471a67eab658e7c77a0ac6",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.7438763976097107,
+    "new_PU_reference": 0.9998487075747621
+  },
+  {
+    "id": "qmof-18b34f3",
+    "group_id": "05f4a4466ef5989271f8aa28ea8f1c0ebe611a6573627de3e0c09c8430645733",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5598233938217163,
+    "new_PU_reference": 0.003126211159799486
+  },
+  {
+    "id": "qmof-18e2d2f",
+    "group_id": "3a633258b033e1a19cd0e40afa1c347a786ea3c26e25115097b438b49dec71db",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zr"
+    ],
+    "legacy_CLscore": 0.3100399672985077,
+    "new_PU_reference": 6.48552426521618e-08
+  },
+  {
+    "id": "qmof-1916139",
+    "group_id": "4d0e63f90992e82fb7f373aa6d0a61fb16d0b992bd53069487120b17da704efb",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.509421169757843,
+    "new_PU_reference": 0.00019406717617102072
+  },
+  {
+    "id": "qmof-1925626",
+    "group_id": "d11655ab057aa1341f0dc9df432bed1a6494961fe8d97189d703a3b26be7fdf7",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5738856792449951,
+    "new_PU_reference": 0.9791037359676238
+  },
+  {
+    "id": "qmof-19945d1",
+    "group_id": "d62e600ce0a892a400b4cba55420f1c4603db29aa9e7ce383dfa9f463a154d6f",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zr"
+    ],
+    "legacy_CLscore": 0.5371512174606323,
+    "new_PU_reference": 0.002266465066381735
+  },
+  {
+    "id": "qmof-19a68cb",
+    "group_id": "68f90ab9ef0710ff892de0eccf661f640304dde1a46d15c549a012a4f9e5d298",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6916022300720215,
+    "new_PU_reference": 0.9996460324214015
+  },
+  {
+    "id": "qmof-1b1031a",
+    "group_id": "2b581ef9fef2faa1126d0c0f13ca732f1b7b95aa87ab7ae27b1f694ece4472b8",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Sn"
+    ],
+    "legacy_CLscore": 0.9416670799255371,
+    "new_PU_reference": 0.9999993829947454
+  },
+  {
+    "id": "qmof-1b6b7d3",
+    "group_id": "85bcb61f49541c9f57c1751fd23ad6b88c9134482819b317d0631081b60ef659",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5396366715431213,
+    "new_PU_reference": 5.240798945644393e-06
+  },
+  {
+    "id": "qmof-1d27ba2",
+    "group_id": "2901c9d6052e53c719c5f1cb54aad5ab3fe7f0b1f1fa13cfa176a359af7669fc",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.3737279772758484,
+    "new_PU_reference": 0.006921087928794738
+  },
+  {
+    "id": "qmof-1d78b2e",
+    "group_id": "78e8ac66debf0f6cb3c17939dac787cdc611b81a1f606c8caeb7de346db0f87e",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.512037456035614,
+    "new_PU_reference": 1.0905092221367004e-05
+  },
+  {
+    "id": "qmof-1d78da0",
+    "group_id": "d93f55d467a42c4807c1e00761dffca6f65cc4c77794e410502dfed9da47f6fb",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Co"
+    ],
+    "legacy_CLscore": 0.6148383021354675,
+    "new_PU_reference": 0.99997915374384
+  },
+  {
+    "id": "qmof-1db32bd",
+    "group_id": "766f3c8554db9566198214c37f7fdc01df60e7f164f39d59fde140a7fe2449d3",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Hg"
+    ],
+    "legacy_CLscore": 0.649838924407959,
+    "new_PU_reference": 0.9999998616291357
+  },
+  {
+    "id": "qmof-1dbc0cf",
+    "group_id": "cd946541a3cd40136f83bf0ec1c1566fcc8a9e0aba596926d1b499bb5f1b7ad6",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.7501434087753296,
+    "new_PU_reference": 0.9998035283266118
+  },
+  {
+    "id": "qmof-1e0b61c",
+    "group_id": "4f2bd49ff6a386c6564c661cac23bb15942f093d3f6d79cc5899507f6e96ddc0",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zr"
+    ],
+    "legacy_CLscore": 0.3874611556529999,
+    "new_PU_reference": 0.0003752531687056546
+  },
+  {
+    "id": "qmof-1e2a4e1",
+    "group_id": "4ca96bbb09cfa6befa1c606bff661175f95364b64a58e4edb7a53822dc2c1bf3",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.6722738742828369,
+    "new_PU_reference": 0.9998701797498829
+  },
+  {
+    "id": "qmof-1f248c3",
+    "group_id": "71266aa54775e6e8f44a6f00108021dcebcf24c19e30b087f7a86dd8c50b6444",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.612542986869812,
+    "new_PU_reference": 0.1540551413322867
+  },
+  {
+    "id": "qmof-1fa8bff",
+    "group_id": "00c0237cd9d94ae43fb458498b2d0e719c79fba498d4b91842bcdec78e4c8fbd",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ca",
+      "Cu"
+    ],
+    "legacy_CLscore": 0.7612866163253784,
+    "new_PU_reference": 0.9999986520727132
+  },
+  {
+    "id": "qmof-1ff5688",
+    "group_id": "4a553959b111cf762fb7824fcf50d10cba0360be25ed36ab5d3c00e2cc410fa4",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.29676949977874756,
+    "new_PU_reference": 0.0009020863420105592
+  },
+  {
+    "id": "qmof-21029e1",
+    "group_id": "c2701d422d0182c292edace842e56ebf3c90585ffcc20aac3830ae90327c860f",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4651825428009033,
+    "new_PU_reference": 0.00014120335325279337
+  },
+  {
+    "id": "qmof-214a25c",
+    "group_id": "bc551b343f65071eda7deaff5ded8445fd3267f9e49a33e805dd421d9738c6ed",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.41191887855529785,
+    "new_PU_reference": 0.0038626572489608942
+  },
+  {
+    "id": "qmof-2239292",
+    "group_id": "c690990714138d37bd0c1fa29af65850d169ca9325c05f252b2d2d8e58b5647c",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zr"
+    ],
+    "legacy_CLscore": 0.27347540855407715,
+    "new_PU_reference": 4.937857506801975e-08
+  },
+  {
+    "id": "qmof-236db9d",
+    "group_id": "f4720192f28f92b16c9e0ed3ec127d096015afe346edb48e311b1b57ede8e171",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5560064315795898,
+    "new_PU_reference": 2.9501759906635234e-05
+  },
+  {
+    "id": "qmof-2446a3a",
+    "group_id": "ccac6631a189e9aba65e2e7f92373d9abab5f08ca7a80b4eb19b0be8b262ca60",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5073578357696533,
+    "new_PU_reference": 0.0002938254053582799
+  },
+  {
+    "id": "qmof-24c1355",
+    "group_id": "6b1fda5c1c620d89ba5e19b33218fa270180fc84795cff3d901b4fda8841e9fa",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.8222397565841675,
+    "new_PU_reference": 0.999999950711161
+  },
+  {
+    "id": "qmof-25da5b8",
+    "group_id": "4681fcaf34e7339ee4da5066108a1d759eebdac063e9698df04e9a4673ffd9a4",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6273101568222046,
+    "new_PU_reference": 0.04403619060123764
+  },
+  {
+    "id": "qmof-25e0d36",
+    "group_id": "e912c504baa4d86638ad27aae8f99cb96de6904bbb5b74961981612f12bb022f",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5417087078094482,
+    "new_PU_reference": 0.013138112309026256
+  },
+  {
+    "id": "qmof-2622a28",
+    "group_id": "2004dc7217bf14ed7d2f74a036f438470437624c1bdc489ad83afc4101f9c052",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Mn"
+    ],
+    "legacy_CLscore": 0.5882823467254639,
+    "new_PU_reference": 0.9994813126252284
+  },
+  {
+    "id": "qmof-2636c37",
+    "group_id": "4094e9a970b0ac7f1de47e0a9cb21cfe6e22f32b344ac2d71fb610f97291ea73",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5558841824531555,
+    "new_PU_reference": 0.0001425008395554544
+  },
+  {
+    "id": "qmof-26c23d6",
+    "group_id": "d1f442ed82b549a912818fb80dbefc98c0ca24da291a092e0c639b9a6e1fb3e9",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5801222920417786,
+    "new_PU_reference": 0.05408414163666356
+  },
+  {
+    "id": "qmof-26c54ef",
+    "group_id": "988fff42962decaf53189ecbd79b471a53f7df264912cf0963de3e4c807ae643",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Co"
+    ],
+    "legacy_CLscore": 0.6945081949234009,
+    "new_PU_reference": 0.9999986626405721
+  },
+  {
+    "id": "qmof-26f4a05",
+    "group_id": "b51983ff2b4a5743827b0a58e948706981d912d98481b36410c9d4fe367e9799",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6532350182533264,
+    "new_PU_reference": 0.9915809394333478
+  },
+  {
+    "id": "qmof-27a6787",
+    "group_id": "d051263fe6550c65f177a19c87216759c1c910dc55d6b9e2f15e11bdba648f56",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.6261271238327026,
+    "new_PU_reference": 0.9992434934693194
+  },
+  {
+    "id": "qmof-283a998",
+    "group_id": "492e11129ed5b8cffadcab627afc6b52aa54803696efc972ad78b1ba11bd25b0",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Na"
+    ],
+    "legacy_CLscore": 0.7487778663635254,
+    "new_PU_reference": 0.9999983302530134
+  },
+  {
+    "id": "qmof-2846d73",
+    "group_id": "e10a55ac37ef4418ec88e11cfb452899477097a126ea5cbed268788088c7c123",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6458866596221924,
+    "new_PU_reference": 0.014470212338199505
+  },
+  {
+    "id": "qmof-28498f0",
+    "group_id": "2e28e8616045d10f4f96c6c786eb7672eed1863b21fa9976aabae83baf413b22",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5683649182319641,
+    "new_PU_reference": 0.0005603168319101752
+  },
+  {
+    "id": "qmof-287570d",
+    "group_id": "2e2bc18902ebf00aca50f48207eec228261f626bffb7ed7ea2e5dc4eba721b07",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu",
+      "W"
+    ],
+    "legacy_CLscore": 0.7360975742340088,
+    "new_PU_reference": 0.9999999514590151
+  },
+  {
+    "id": "qmof-28aae3b",
+    "group_id": "88fd19d23cf9f1ae04a0397bcbd925a076adcee228037e08c2925849921e6290",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.7947635054588318,
+    "new_PU_reference": 0.9999489612301109
+  },
+  {
+    "id": "qmof-29c7dbe",
+    "group_id": "fdfa41ada846a0e808aaaeb55e5c96f1ebe83a611ce84750333143b50ab8bd3c",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5428111553192139,
+    "new_PU_reference": 0.0016358313889310804
+  },
+  {
+    "id": "qmof-2a4c288",
+    "group_id": "f194b09bc8a102597abd5a28b8bb016849ff993d680b32dc8803ca8c115dd4b7",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4916294813156128,
+    "new_PU_reference": 0.0024258909119715876
+  },
+  {
+    "id": "qmof-2acb35b",
+    "group_id": "f4822c7ee37d776da7bb81e6886e9716cec0dfc20eb27c5f3bc1c223b589f4d4",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ag"
+    ],
+    "legacy_CLscore": 0.7398537397384644,
+    "new_PU_reference": 0.9997006487436664
+  },
+  {
+    "id": "qmof-2b4073d",
+    "group_id": "946bf2881f5280df0d8506707a14f68a93987a6a7adc2137b918171d48be29a3",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ca"
+    ],
+    "legacy_CLscore": 0.6752786040306091,
+    "new_PU_reference": 0.9999702074779728
+  },
+  {
+    "id": "qmof-2bd5eb8",
+    "group_id": "116f2321a705b18a2a4b5b38e8f22ba23457fe585651b75e8a3acd9f54c36384",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "K"
+    ],
+    "legacy_CLscore": 0.7459391951560974,
+    "new_PU_reference": 0.9998829762384249
+  },
+  {
+    "id": "qmof-2cc3abc",
+    "group_id": "6019bb34bdcf487859373851677726bb7e33686e694d266dad63467228c51166",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Pb"
+    ],
+    "legacy_CLscore": 0.6210445165634155,
+    "new_PU_reference": 0.9997155761088989
+  },
+  {
+    "id": "qmof-2cf73c1",
+    "group_id": "c1c7c3d20bc089dcfa8997d9eb79a244e8d79e7a7c126b8594a434617eb731f9",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Au",
+      "Pt"
+    ],
+    "legacy_CLscore": 0.6757954955101013,
+    "new_PU_reference": 0.9999984187700804
+  },
+  {
+    "id": "qmof-2de6209",
+    "group_id": "988fff42962decaf53189ecbd79b471a53f7df264912cf0963de3e4c807ae643",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "La"
+    ],
+    "legacy_CLscore": 0.6658535599708557,
+    "new_PU_reference": 0.999994339016877
+  },
+  {
+    "id": "qmof-2e1a19d",
+    "group_id": "87411f12f1362f7e9bf815cb7c0dececfbdceac2880e919ad604e7ad3219f139",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.544176459312439,
+    "new_PU_reference": 5.011985561329922e-05
+  },
+  {
+    "id": "qmof-2e7bf46",
+    "group_id": "575faa4024695c15147496bfbd96fa10c1a2094fc13074e789bb8d82e5a76eae",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.7698783278465271,
+    "new_PU_reference": 0.9999719973842199
+  },
+  {
+    "id": "qmof-2efade9",
+    "group_id": "34f77ffab3d0a924d0dbd77b11a21ddd427a22410ec1345e74cb04f5d09dec3e",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.4507877826690674,
+    "new_PU_reference": 0.026423113345689593
+  },
+  {
+    "id": "qmof-2f13274",
+    "group_id": "4766bc80e453f7c31e979fb11f0b45e1429eeb52960268f2b122157e278c2b9a",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.3225579857826233,
+    "new_PU_reference": 1.316683801889653e-07
+  },
+  {
+    "id": "qmof-2fc7de6",
+    "group_id": "08a7ae174e041b816b652d77f054f2fd37b5158fbc0bcc4a1e53224f37c32fe2",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Hg"
+    ],
+    "legacy_CLscore": 0.6460925340652466,
+    "new_PU_reference": 0.9999305711548109
+  },
+  {
+    "id": "qmof-308beb7",
+    "group_id": "db1ba53d790ed693d6ad79eef8a072a867f1f29f3efa35ef728e1d13be9c2af4",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.5141729116439819,
+    "new_PU_reference": 0.04964989626982814
+  },
+  {
+    "id": "qmof-3195aeb",
+    "group_id": "16a299942b2989c13a2f74fbb1cf6b258f01d0f42ed0fcff9173f2601571a058",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6977217197418213,
+    "new_PU_reference": 0.9789325251432027
+  },
+  {
+    "id": "qmof-31d6986",
+    "group_id": "e03fb58144ce8fc90039c09c7867a35e405b4927de4af4ec1c0439ccdf571069",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.6548483967781067,
+    "new_PU_reference": 0.9999598841281743
+  },
+  {
+    "id": "qmof-3253d86",
+    "group_id": "fe86708c1029f73d1d142e6d8e02bf8d963999e8c15d7e51b89c6764c386b7e4",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zr"
+    ],
+    "legacy_CLscore": 0.4029066562652588,
+    "new_PU_reference": 0.0003465995468125189
+  },
+  {
+    "id": "qmof-32f6fbe",
+    "group_id": "988fff42962decaf53189ecbd79b471a53f7df264912cf0963de3e4c807ae643",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.6850876808166504,
+    "new_PU_reference": 0.9999999939907274
+  },
+  {
+    "id": "qmof-3362f4b",
+    "group_id": "a4180e2705b83dbb2a4c462077e7ef9880ac489a8555d4beaf055f34ec34ae23",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zr"
+    ],
+    "legacy_CLscore": 0.4417194426059723,
+    "new_PU_reference": 0.00010486365568694705
+  },
+  {
+    "id": "qmof-33704d1",
+    "group_id": "b99202eb7db3a36bf57c3beee5f55f4d444dd8c0ce84ed297e8bfc794b0ef3b1",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5580266118049622,
+    "new_PU_reference": 1.3587570813630558e-05
+  },
+  {
+    "id": "qmof-344d33b",
+    "group_id": "3f0f8756238851239a07bf92635c5771489f25c9f5a005b095c28525a8816c2e",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.49828478693962097,
+    "new_PU_reference": 0.0001573362636422702
+  },
+  {
+    "id": "qmof-34956b1",
+    "group_id": "ecfb36fd4e1f7adbe2101fa813405b84f35713d69681c7d469132bc5df96ceb5",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.7094946503639221,
+    "new_PU_reference": 0.9967855941282112
+  },
+  {
+    "id": "qmof-350ecfc",
+    "group_id": "f39fe8e725d403e5e3d39f64ea68279dafcb0289835111dd3c64698330b82473",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5466954708099365,
+    "new_PU_reference": 0.0003942826759174445
+  },
+  {
+    "id": "qmof-35152b7",
+    "group_id": "bc656b5cdc358b499effd8be6e71d01352153620f391508180aab671eee798f3",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.7379079461097717,
+    "new_PU_reference": 0.9999150987717842
+  },
+  {
+    "id": "qmof-357aaf4",
+    "group_id": "000ad932a2b794d27c917f5c4922bdbf87e8288aaa56a4a68aaad8848fa3590f",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.8962684869766235,
+    "new_PU_reference": 0.9999928040197535
+  },
+  {
+    "id": "qmof-357d3b0",
+    "group_id": "4310762bdf068a0556c8177453c6875a9e86abe872abc26e90a2ce40afd0fc7d",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Tb"
+    ],
+    "legacy_CLscore": 0.6855212450027466,
+    "new_PU_reference": 0.9999992223624933
+  },
+  {
+    "id": "qmof-35c8474",
+    "group_id": "507219685a561a034fa253de91b2e342328283c7b0d36c66bf3b1aee756cdd63",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Hg"
+    ],
+    "legacy_CLscore": 0.8914890885353088,
+    "new_PU_reference": 0.9999986739999881
+  },
+  {
+    "id": "qmof-3611f73",
+    "group_id": "5ecb3f12cccd76480e5b475c0ea383b2f14cf3977c49e43ac6c6ff50e120dc74",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.4824315309524536,
+    "new_PU_reference": 1.2511732179061708e-05
+  },
+  {
+    "id": "qmof-361ef97",
+    "group_id": "8d5664da3849ea1b8d1d9b02b1288ed68a3d06bcf0439e620831c8a632bb17ba",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.40369755029678345,
+    "new_PU_reference": 0.004925457353017954
+  },
+  {
+    "id": "qmof-362845f",
+    "group_id": "efbc794a950da27e787d6ba19a87a32141963ae3b11be8a2b64552b879664f33",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Li"
+    ],
+    "legacy_CLscore": 0.6148531436920166,
+    "new_PU_reference": 0.9999958513626889
+  },
+  {
+    "id": "qmof-366b70d",
+    "group_id": "7f5dcbcfae24a796485b2b7d0825de1b850d6d029b76ce8b8c7335d980b13bd8",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ag"
+    ],
+    "legacy_CLscore": 0.6265279650688171,
+    "new_PU_reference": 0.9413881995960869
+  },
+  {
+    "id": "qmof-36f4a70",
+    "group_id": "a4a4b9461f068ac83b6419ce112a6f93a6ae9d644a392e0a014499d25ca8bc23",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6300222277641296,
+    "new_PU_reference": 0.9948228722566301
+  },
+  {
+    "id": "qmof-3862c80",
+    "group_id": "e716f4a13a0f8f8dde48380cb00295fd2199a00f9494a6d00109659b2774ab7c",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4515405595302582,
+    "new_PU_reference": 0.9998835188436385
+  },
+  {
+    "id": "qmof-386ffdd",
+    "group_id": "34f77ffab3d0a924d0dbd77b11a21ddd427a22410ec1345e74cb04f5d09dec3e",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.4663858115673065,
+    "new_PU_reference": 0.032107902217182314
+  },
+  {
+    "id": "qmof-3873aad",
+    "group_id": "7f09b0610a419f9f0c34c9ebdd3a25113e9f5cc64003d630826e6dfe48c1e04a",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.40801364183425903,
+    "new_PU_reference": 0.1718620027330137
+  },
+  {
+    "id": "qmof-39099d2",
+    "group_id": "ac552bd4a8c5df5e493f94d591fa1a2f8e14b2a6606ce8da4c2f957b112a1d96",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.6243032217025757,
+    "new_PU_reference": 1.3066079253302587e-06
+  },
+  {
+    "id": "qmof-39217f4",
+    "group_id": "8749140eb86018790d735081023ae1caa88d723ec0b5826ea5599e5a5b8149cb",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Co"
+    ],
+    "legacy_CLscore": 0.6626914143562317,
+    "new_PU_reference": 0.999990414041931
+  },
+  {
+    "id": "qmof-3993bd4",
+    "group_id": "3e0dabc4892c6e28068a08ee19518265e75736b51e90fbdb47c2f233e065e02b",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4963458776473999,
+    "new_PU_reference": 0.00026924019859492703
+  },
+  {
+    "id": "qmof-39ac50b",
+    "group_id": "9bdf18ab10983009ed1bd338136136b51c126a08be81bf149684f3cdaa279b60",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.28433850407600403,
+    "new_PU_reference": 0.004249690012415524
+  },
+  {
+    "id": "qmof-3a2ce24",
+    "group_id": "ab0ea988a483c3ac19a5dffddde72ae40bc8e59fa12a6d05868dbb9dacd3fd25",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.5723688006401062,
+    "new_PU_reference": 0.9999938323435305
+  },
+  {
+    "id": "qmof-3a44113",
+    "group_id": "8e73207d3aba8bbf568906f6c4ae5256a0423b0f222970ba4077b049bd830608",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4336801767349243,
+    "new_PU_reference": 0.005518921326272099
+  },
+  {
+    "id": "qmof-3a44c4b",
+    "group_id": "3df3b03f30bc7a958ccc9b6d251686fbadd699c00e3aabea3834210f01acea43",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Er"
+    ],
+    "legacy_CLscore": 0.7059265971183777,
+    "new_PU_reference": 0.9999236248308829
+  },
+  {
+    "id": "qmof-3a9ad54",
+    "group_id": "396d54b19e5deb3fc5f57ff68c53f7ea707c3d825169a5d4f3be06c8ba1e5789",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5441009998321533,
+    "new_PU_reference": 6.935539915548005e-05
+  },
+  {
+    "id": "qmof-3a9cbbf",
+    "group_id": "08b6b7a2a25035e6766e86814612513caf7aaa47d2388edc20b2d5c40afc7801",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.6117490530014038,
+    "new_PU_reference": 3.4533336667153036e-06
+  },
+  {
+    "id": "qmof-3aa37a5",
+    "group_id": "4e20486b5f5b54c089d67001e87ebb95256a3d52e3b7bc35e892c81f74cc3a06",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.6858153343200684,
+    "new_PU_reference": 0.9999963616456555
+  },
+  {
+    "id": "qmof-3aef9ac",
+    "group_id": "c4af45182020eddb3fd7a0cb5c3f68cbe606702e441815888176ce2eac110fbe",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4648466408252716,
+    "new_PU_reference": 0.00012481891486157035
+  },
+  {
+    "id": "qmof-3b83143",
+    "group_id": "cc852feb48a7174b58c9d34886662f34972bd8fb0b187fcf6adf153039f8a985",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.8514096736907959,
+    "new_PU_reference": 0.9999999258930968
+  },
+  {
+    "id": "qmof-3c10295",
+    "group_id": "d2c6a4e3f61d32d45ddd5644c0898bdec0b2c5389409b6191ca9a8d80a3ce421",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Pb"
+    ],
+    "legacy_CLscore": 0.7284272909164429,
+    "new_PU_reference": 0.9998587309787081
+  },
+  {
+    "id": "qmof-3cd008c",
+    "group_id": "05907a1653de25eb279b1a82b54d365029ad0662de1236fd4818732d41ccdfda",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5489695072174072,
+    "new_PU_reference": 0.0013433945815335454
+  },
+  {
+    "id": "qmof-3d403e9",
+    "group_id": "46ddca2e70e1cfc97ab707d3a84627c1abb0817cbc74c2b8720b3850803fe181",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6029451489448547,
+    "new_PU_reference": 0.12273623263548838
+  },
+  {
+    "id": "qmof-3d70d00",
+    "group_id": "484a25f04a7fa86be3de57bc366faa1ec6951942fb33e77590c5c2e3405b8981",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.5788601040840149,
+    "new_PU_reference": 0.9999939415211291
+  },
+  {
+    "id": "qmof-3eafdbb",
+    "group_id": "a54614cfe02c0686be553bdb3af0db0af688cc35b82e342528a8e5ffcdff92c8",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.6430704593658447,
+    "new_PU_reference": 0.9995989339012994
+  },
+  {
+    "id": "qmof-4028dc6",
+    "group_id": "7eb9330e90dd02c0d36521f14e1d850410286dde80863d840bcdcd1db455b122",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.45057442784309387,
+    "new_PU_reference": 0.0036105396550683696
+  },
+  {
+    "id": "qmof-40c4e6c",
+    "group_id": "071bc5c7412c7c0bb175ee58722d725491372a1ac907a2610b075b104320428b",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.41028252243995667,
+    "new_PU_reference": 0.004992799376713182
+  },
+  {
+    "id": "qmof-40f5c75",
+    "group_id": "72a25af3154b8dabaf4039cfeeb20e8635a3e8a5bbdb8fa8905b91ca6d91bc3d",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.5593712329864502,
+    "new_PU_reference": 0.9999719241945555
+  },
+  {
+    "id": "qmof-41291dd",
+    "group_id": "cfd92395558ac048248e2c9b2aa3fa059f77168560e1cde0bf26ff16f3c551bd",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Mg"
+    ],
+    "legacy_CLscore": 0.747877836227417,
+    "new_PU_reference": 0.9987692272916334
+  },
+  {
+    "id": "qmof-41c61b0",
+    "group_id": "50ce674a8f4e797a8922f049f88c43618629db658dfca6d5cc89862275cb0cad",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6479402780532837,
+    "new_PU_reference": 0.9980500434332834
+  },
+  {
+    "id": "qmof-423f816",
+    "group_id": "3eba2f7f778898da19d067bea004198eb2d4bdbcc2e50cc3a90fbe1c8aff1dbb",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu",
+      "K"
+    ],
+    "legacy_CLscore": 0.8674497008323669,
+    "new_PU_reference": 0.9999989409526315
+  },
+  {
+    "id": "qmof-42ad75b",
+    "group_id": "d63a9da7c9e9b08b3c348f1f518936b34e3560c8dffc8e786fba669246a2fa0f",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.49183031916618347,
+    "new_PU_reference": 5.111557338303633e-13
+  },
+  {
+    "id": "qmof-4410553",
+    "group_id": "dc831f538342f501cfd47f4d84c327bb372a9a306107e1b101825c895a279e7c",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.4986332952976227,
+    "new_PU_reference": 3.152956809852201e-06
+  },
+  {
+    "id": "qmof-4472105",
+    "group_id": "f0ad2f63665d5dfee3dc2161c5657ed4dbbbdb2b8a5b5a3c6fa5d93c900c0d58",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.70972740650177,
+    "new_PU_reference": 0.999999637790076
+  },
+  {
+    "id": "qmof-44c1049",
+    "group_id": "08a7ae174e041b816b652d77f054f2fd37b5158fbc0bcc4a1e53224f37c32fe2",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.6180762648582458,
+    "new_PU_reference": 0.9999705492447569
+  },
+  {
+    "id": "qmof-44e9836",
+    "group_id": "e9aeb4980209e13a48f988fea8fc68de067354c7570ddc271c616103c7b48fed",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6496298909187317,
+    "new_PU_reference": 0.9999978963620051
+  },
+  {
+    "id": "qmof-4566a23",
+    "group_id": "117e744651d5c67ca13702c3e002c2cfb4538e57fc76bd0cab43675ea349fdff",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.2604637145996094,
+    "new_PU_reference": 4.546708297728051e-06
+  },
+  {
+    "id": "qmof-45d40cb",
+    "group_id": "8afc0db4ad600f7e5f5d3ecbaff224f3dbed2de4f23b05bc32021bb888ae3503",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Er",
+      "Na"
+    ],
+    "legacy_CLscore": 0.7202369570732117,
+    "new_PU_reference": 0.9999996421636189
+  },
+  {
+    "id": "qmof-45e1a1c",
+    "group_id": "7833f568d55b956965d5fd3d2203f5075bca641813a7a98f381953f209a5e812",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.5596897006034851,
+    "new_PU_reference": 0.9999999374883869
+  },
+  {
+    "id": "qmof-46c0e50",
+    "group_id": "db14896364663a118a09cd1e2f1392ce6e5cdc669a473f2c8289d6c09eefb59e",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6052899360656738,
+    "new_PU_reference": 0.06164716893796655
+  },
+  {
+    "id": "qmof-46fd92a",
+    "group_id": "21d6d0a0ad564450171ffc42c34911ae40f85b7a226de0a929a2eb296cf02c3f",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6096915602684021,
+    "new_PU_reference": 0.9999946155438272
+  },
+  {
+    "id": "qmof-472da64",
+    "group_id": "5c95d0d3781dce9f8a2e5bd513bbc6752ff5a7aa312863f95b8fe67d97894477",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Co"
+    ],
+    "legacy_CLscore": 0.6663177609443665,
+    "new_PU_reference": 0.9998474529485866
+  },
+  {
+    "id": "qmof-49593d6",
+    "group_id": "ffd8ea0152269757347b5abd4323d5fb960902b45e4c6128d8f342a2a74010a7",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.46271803975105286,
+    "new_PU_reference": 0.026519224833418755
+  },
+  {
+    "id": "qmof-49e03d8",
+    "group_id": "e35c92ec943cdec3a5acb4808011df5569453d903a585e2ac90579be48b5ee2b",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6478961110115051,
+    "new_PU_reference": 0.03647884602692186
+  },
+  {
+    "id": "qmof-4a30927",
+    "group_id": "deae298bf8b5ebaa688fa37361426848951b663b6063b3b05fdc89eacbb001d5",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.2529892325401306,
+    "new_PU_reference": 3.860751048071398e-07
+  },
+  {
+    "id": "qmof-4aab35a",
+    "group_id": "d6a236bdcdbc203f14f6ad977e0b60cc1fb48c737295381cdd21804f181d71ec",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.46933048963546753,
+    "new_PU_reference": 0.03346269557142121
+  },
+  {
+    "id": "qmof-4afff6e",
+    "group_id": "9eb1776f4394c86bdad638144b3ff17c95166b66a54a7078dd63eb34c4a13f81",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zr"
+    ],
+    "legacy_CLscore": 0.3756526708602905,
+    "new_PU_reference": 8.777747492074636e-07
+  },
+  {
+    "id": "qmof-4d13769",
+    "group_id": "67fcee59171387e2e81d4eb672b7be4403540e2128691d73f58a47f2c73ce54b",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5042499303817749,
+    "new_PU_reference": 5.604406697712106e-07
+  },
+  {
+    "id": "qmof-4d5bb8c",
+    "group_id": "24e75ea0a798e36102cf8ee48c7084a555e6b3fa43f0edbf5328710055412029",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.47864270210266113,
+    "new_PU_reference": 0.3003656504199966
+  },
+  {
+    "id": "qmof-4e3b58f",
+    "group_id": "a51594c9a49008fb366d8ab978d55ffb057451510705f12003c7746b4f8c2170",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.3488906919956207,
+    "new_PU_reference": 9.996654125151694e-08
+  },
+  {
+    "id": "qmof-4e93a90",
+    "group_id": "97bc414f01fdeceb2e5779f178887225d094616d994d427a07362505ae52ea87",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Mn"
+    ],
+    "legacy_CLscore": 0.6479015946388245,
+    "new_PU_reference": 0.9997021182531695
+  },
+  {
+    "id": "qmof-4e9433e",
+    "group_id": "24fcf40adf384df56ae5d06309c435be086935e3e3546a70ad40a98e8b644383",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.5696709752082825,
+    "new_PU_reference": 0.9999770297988565
+  },
+  {
+    "id": "qmof-4ea4482",
+    "group_id": "79140fe4b895df3282a795da0bbc62b9bae31e05848017f59486da76566c3105",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Co"
+    ],
+    "legacy_CLscore": 0.6709412336349487,
+    "new_PU_reference": 0.9999435823990737
+  },
+  {
+    "id": "qmof-5018ab0",
+    "group_id": "3f349ac82ef6470680c804c37078680fffd8143c41a95047430ae35d3bdea4c5",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5528960227966309,
+    "new_PU_reference": 0.00012716038866529108
+  },
+  {
+    "id": "qmof-50671ea",
+    "group_id": "15539c2010092c565754cf681119377a759061e66ba66a59eae7127ad297935e",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Tb"
+    ],
+    "legacy_CLscore": 0.8550863862037659,
+    "new_PU_reference": 1.0
+  },
+  {
+    "id": "qmof-508fdd0",
+    "group_id": "b0b6e56fde0a3224fa9d7213083e00dde52963da2aee878d6aed572fc250547b",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5303730964660645,
+    "new_PU_reference": 0.0010480984758410444
+  },
+  {
+    "id": "qmof-513e1bb",
+    "group_id": "34709af532448661a2cafdd34620d95567c353a092458dc261c0bd94b3a0e527",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.6269785761833191,
+    "new_PU_reference": 1.606576271662592e-06
+  },
+  {
+    "id": "qmof-51a5518",
+    "group_id": "b8b88405b23094ba081de9a12292a3032e97db343d1d6e56436c01f35655b210",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4879820644855499,
+    "new_PU_reference": 1.1600394276609613e-06
+  },
+  {
+    "id": "qmof-525ab7b",
+    "group_id": "2ec3063614affd98a4bc0d7d72473342cdef5882b93d9d3a72a49855cf38034e",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.49676990509033203,
+    "new_PU_reference": 1.6737817526105768e-05
+  },
+  {
+    "id": "qmof-525deda",
+    "group_id": "7ca541c3ff6c8a71232e6d374f26c2ee3fe14a334ce916905ea2e074b235a771",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.7018121480941772,
+    "new_PU_reference": 0.9955004489878141
+  },
+  {
+    "id": "qmof-535286a",
+    "group_id": "59c19653007237b61f29231a1ff96f62f32623f6fe76fb5d1e77f331922acbd1",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.15133830904960632,
+    "new_PU_reference": 2.8625596454233123e-06
+  },
+  {
+    "id": "qmof-5361c4e",
+    "group_id": "50ce674a8f4e797a8922f049f88c43618629db658dfca6d5cc89862275cb0cad",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Sn"
+    ],
+    "legacy_CLscore": 0.5536540746688843,
+    "new_PU_reference": 0.9999953999152269
+  },
+  {
+    "id": "qmof-53f9751",
+    "group_id": "394034b2d1fd470c020cc66b77c08d1dc22e5a4633498f8f177439b35c6d5cbf",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "K"
+    ],
+    "legacy_CLscore": 0.6842682361602783,
+    "new_PU_reference": 0.9999956242726913
+  },
+  {
+    "id": "qmof-545f7ee",
+    "group_id": "ab0ea988a483c3ac19a5dffddde72ae40bc8e59fa12a6d05868dbb9dacd3fd25",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4937117099761963,
+    "new_PU_reference": 0.010335577468257532
+  },
+  {
+    "id": "qmof-5517ab7",
+    "group_id": "6e23e32f5658985912015fe2fb91beb73247f65fd5b81f598ac48d3c80a566eb",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Sm"
+    ],
+    "legacy_CLscore": 0.869765043258667,
+    "new_PU_reference": 0.9999996675650634
+  },
+  {
+    "id": "qmof-55781e8",
+    "group_id": "2d6cd76599678794284b9f52a38ebded26be65c4415a5ec10c276b962aecca8a",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6900982856750488,
+    "new_PU_reference": 0.9343482579064851
+  },
+  {
+    "id": "qmof-55822fa",
+    "group_id": "ef3e06137db947041de3a6d643aa2c4845dafb17b9162482b2518ba1c1938216",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5606921911239624,
+    "new_PU_reference": 0.0008333937406632395
+  },
+  {
+    "id": "qmof-56775e8",
+    "group_id": "e4278db57211190b34351e37c8f51744c8e204c47d9d274324d131d380a4f34e",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.5945819020271301,
+    "new_PU_reference": 0.9999922224920763
+  },
+  {
+    "id": "qmof-56dbe2b",
+    "group_id": "7b8ec10123e7bb546fd79a28bb96356b9581d6fb6389f0a685bd1036750704ab",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5378860235214233,
+    "new_PU_reference": 7.938699522517831e-05
+  },
+  {
+    "id": "qmof-56e3289",
+    "group_id": "9a35243f8531dee0a28ddd4242e4112752a92c46beda8a89bdeee3b2efff57e9",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd",
+      "Cu"
+    ],
+    "legacy_CLscore": 0.6373745799064636,
+    "new_PU_reference": 0.9999999723684735
+  },
+  {
+    "id": "qmof-5817741",
+    "group_id": "f53bb526a92d697aa67ba3063ed6390e84d887ed7d7d263f192d23a2ede5728d",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Mn"
+    ],
+    "legacy_CLscore": 0.5304209589958191,
+    "new_PU_reference": 0.8697771845246672
+  },
+  {
+    "id": "qmof-5843876",
+    "group_id": "3bb9f36342ff1de38401845a2c11480f938825893a366ad2574f6779032ba5a9",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Mn"
+    ],
+    "legacy_CLscore": 0.6163473725318909,
+    "new_PU_reference": 0.9996489372628927
+  },
+  {
+    "id": "qmof-58c470b",
+    "group_id": "bbf8895e19d88bffcdf920196514820e4924cac2a2bb00960f8bdd1a26b57af4",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zr"
+    ],
+    "legacy_CLscore": 0.584102213382721,
+    "new_PU_reference": 0.0020068160476276395
+  },
+  {
+    "id": "qmof-592c9e4",
+    "group_id": "e706d539208a7853d46ed3c13b623007bdec0e282dc2b9579e382041c541c47f",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.7057350277900696,
+    "new_PU_reference": 0.9994675724920372
+  },
+  {
+    "id": "qmof-5a70274",
+    "group_id": "3bbfdd0f6ed9b96a072d2c2ad9a2f6c459c907613a35edf8e28850646b725322",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.542034387588501,
+    "new_PU_reference": 0.0003058502678016954
+  },
+  {
+    "id": "qmof-5a8c101",
+    "group_id": "af282034845a7747c5ab324d3706b5cc63da5172e63788952839f7cfb07b4b8c",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5197435021400452,
+    "new_PU_reference": 4.1463652694609974e-05
+  },
+  {
+    "id": "qmof-5bce2a7",
+    "group_id": "eb55905ecc97ff307cb3731e9913b07a711d5077b1d624831a838d327e9eb492",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.43736106157302856,
+    "new_PU_reference": 0.0010097394511946432
+  },
+  {
+    "id": "qmof-5bf0c2a",
+    "group_id": "394034b2d1fd470c020cc66b77c08d1dc22e5a4633498f8f177439b35c6d5cbf",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.6058935523033142,
+    "new_PU_reference": 0.9999998441385632
+  },
+  {
+    "id": "qmof-5cbf12d",
+    "group_id": "5837f9b243742b897c61fdef5a59dc28cba94de4233ef806634042c319c3cfb3",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.6865447163581848,
+    "new_PU_reference": 0.9989992920092289
+  },
+  {
+    "id": "qmof-5d39206",
+    "group_id": "955db0db2dfe8ca406f1fb5f266a99498aae3f633b6f0e9f9b2732120e4949e9",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4668198525905609,
+    "new_PU_reference": 0.0028040599031867626
+  },
+  {
+    "id": "qmof-5ded542",
+    "group_id": "d82b37c03438d1dc023542fca48aeca8c5789c76787ede9df58e414ecab69729",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Sm"
+    ],
+    "legacy_CLscore": 0.732633650302887,
+    "new_PU_reference": 0.9999992160091631
+  },
+  {
+    "id": "qmof-5e18154",
+    "group_id": "8c4b7ac4b2b29e301c11d8f72fcd48ccc69de282c3aad28b12ffd944ceb3db85",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.23821422457695007,
+    "new_PU_reference": 7.5052877962285855e-06
+  },
+  {
+    "id": "qmof-5f2ccdc",
+    "group_id": "1d3b9f8da6913b83b0086d75cd9dc06811e88ea2e1dae5961bedb00001dcc99b",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "In"
+    ],
+    "legacy_CLscore": 0.6010401248931885,
+    "new_PU_reference": 0.9599996205523665
+  },
+  {
+    "id": "qmof-5f3eef5",
+    "group_id": "60e21af56a2e912fd9579e4bd18870c28449b9275494addb743f705b93290f64",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Mn"
+    ],
+    "legacy_CLscore": 0.565699577331543,
+    "new_PU_reference": 0.9992390679006128
+  },
+  {
+    "id": "qmof-5fcce5a",
+    "group_id": "97bc414f01fdeceb2e5779f178887225d094616d994d427a07362505ae52ea87",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu",
+      "Mn"
+    ],
+    "legacy_CLscore": 0.651049017906189,
+    "new_PU_reference": 0.99991093550691
+  },
+  {
+    "id": "qmof-5fe665d",
+    "group_id": "d3e7a13444d80c9405757e5bcf41a2355c8de5efffa387ae9f8570da2bc0f4dd",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.8125064373016357,
+    "new_PU_reference": 0.9999999998174953
+  },
+  {
+    "id": "qmof-601b6ce",
+    "group_id": "b397d24437c6a1b2134dffd3df488c4486b1594fd034a405544e30d28ec4cae3",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.34687069058418274,
+    "new_PU_reference": 0.0001037763577662337
+  },
+  {
+    "id": "qmof-608a1d6",
+    "group_id": "ac109a53977f3f7164d1cf384295171f1fea931a0bb45d8e039635ded9045ee0",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.524021327495575,
+    "new_PU_reference": 0.9965978337123587
+  },
+  {
+    "id": "qmof-6097b60",
+    "group_id": "6c775416bb0b3d4702c05f04f77e77fa20bf2a82503d05fe28196e5634d3cdad",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5520492792129517,
+    "new_PU_reference": 0.00828258965697401
+  },
+  {
+    "id": "qmof-60a69f9",
+    "group_id": "9320eecb227cbe49dab94b7bf10ccfc748098ce56c69b8097cf49bf2ac19736d",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5701271295547485,
+    "new_PU_reference": 0.00015494221941585472
+  },
+  {
+    "id": "qmof-60cb60d",
+    "group_id": "dab830fcb4b585cb68e6f6e01a35b19c3216d3a9413b51f301d39e356c02579e",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zr"
+    ],
+    "legacy_CLscore": 0.5294550061225891,
+    "new_PU_reference": 0.00013611850576295632
+  },
+  {
+    "id": "qmof-60eddc5",
+    "group_id": "af4d97b45763fc649468de832e7d275f1bba0ffc3f553884cc624e5275aa91c3",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.4268820881843567,
+    "new_PU_reference": 0.00019221781627658293
+  },
+  {
+    "id": "qmof-621adc5",
+    "group_id": "410a085c2877dfcf6ffde1bc1a50b38429b5fef9a2a199b831c92ea5d9749ce2",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Co"
+    ],
+    "legacy_CLscore": 0.6494720578193665,
+    "new_PU_reference": 0.9999937068931501
+  },
+  {
+    "id": "qmof-626d837",
+    "group_id": "17ee3b089eee2a5ace3150fb716c931aff4b496cd4b83afbd2daf1ddcca17c48",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.37049466371536255,
+    "new_PU_reference": 0.00013280202719667924
+  },
+  {
+    "id": "qmof-628ac43",
+    "group_id": "195bd5e59d8f91861d876d0523a7017b0ad814bd0383fac4886ec45082068612",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4909803867340088,
+    "new_PU_reference": 0.01567006082820559
+  },
+  {
+    "id": "qmof-6323f10",
+    "group_id": "a4d33d4c43133dacc4bccf0dc3fb720b99236f965f751db971e594362d03e794",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.6414182186126709,
+    "new_PU_reference": 0.015846100278094858
+  },
+  {
+    "id": "qmof-634042f",
+    "group_id": "65f0126c93b9f6447e889b88b67e595ef76a3ccff66100bff48ee616ba8eba47",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zr"
+    ],
+    "legacy_CLscore": 0.5237069129943848,
+    "new_PU_reference": 0.0005377369439386817
+  },
+  {
+    "id": "qmof-64004a0",
+    "group_id": "a4bf1500516a8f0b5b8df56e17cc657ebd0aadb459452e7d687c7e4815294176",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.6912079453468323,
+    "new_PU_reference": 0.9998145308356894
+  },
+  {
+    "id": "qmof-6460ca3",
+    "group_id": "ff22b369cada86a177bef72089a240c54920639b1b8225908dcb35679126cf96",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.898576021194458,
+    "new_PU_reference": 0.999999732889585
+  },
+  {
+    "id": "qmof-648f65b",
+    "group_id": "6c254b328e9e9d2f764e888c74d171e3c7290df5ff2f43616f77aeebe825e079",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.45931705832481384,
+    "new_PU_reference": 0.0297130693006135
+  },
+  {
+    "id": "qmof-649e944",
+    "group_id": "2da9e92698cb3b247eff222ad8cfa707f2b8d3945575c86342243ea6004358c7",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.546266496181488,
+    "new_PU_reference": 0.00035868783321740843
+  },
+  {
+    "id": "qmof-651fd87",
+    "group_id": "1d573c51b183bad46623a21e41428c42546ebb1b9e357ebbb42e70b77a758160",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5050943493843079,
+    "new_PU_reference": 0.000103754466454677
+  },
+  {
+    "id": "qmof-65cd6af",
+    "group_id": "25f309ec9bdb12fd0b6d7926dc1fa2d0b7e35d3c7664cd31b31cff0aa9f4c8e9",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Fe"
+    ],
+    "legacy_CLscore": 0.40989381074905396,
+    "new_PU_reference": 0.9999997275954497
+  },
+  {
+    "id": "qmof-667784d",
+    "group_id": "ce410f0bc3e5af7ce5b40330d94be75eed304c9b2e38a3eb522bdeff2bec9f48",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4078200161457062,
+    "new_PU_reference": 0.005203699013078157
+  },
+  {
+    "id": "qmof-669b945",
+    "group_id": "645b192953f6d2035c649a0c7d68091e4367d6479e185899352c496c21cb1fa1",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Hg"
+    ],
+    "legacy_CLscore": 0.878990113735199,
+    "new_PU_reference": 0.9998955607378589
+  },
+  {
+    "id": "qmof-66f177a",
+    "group_id": "9893f716a3e30a16b8c0bdd3d91c2e7afa0a4d1d33cca1aa6d6f1794867f63bb",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zr"
+    ],
+    "legacy_CLscore": 0.28734737634658813,
+    "new_PU_reference": 8.779183718917509e-06
+  },
+  {
+    "id": "qmof-67a28c5",
+    "group_id": "06c9550a629540c879f9c496a9ab0df08f861d341ce3d126c1032538163d91df",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.6186217069625854,
+    "new_PU_reference": 0.999991191508703
+  },
+  {
+    "id": "qmof-67dc5d7",
+    "group_id": "3a385377dd6b08145f59da57c57a067f8bba4e22245d09b3cb7d7bc1a49e0b1f",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.445719450712204,
+    "new_PU_reference": 0.00073371304623482
+  },
+  {
+    "id": "qmof-67f79ac",
+    "group_id": "229d059c489bafab50125a38efa1e170a37aca8f990dd37551defb3e1e6cb2c8",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.48417341709136963,
+    "new_PU_reference": 0.0005008889364771901
+  },
+  {
+    "id": "qmof-6876edb",
+    "group_id": "54848ecdd316f659afa18f6650ff727eba86daa40024dd9734c9ff5a45acadfa",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5576261281967163,
+    "new_PU_reference": 0.0001717745867964977
+  },
+  {
+    "id": "qmof-68a1a29",
+    "group_id": "f3fde177eab5996dfc863425ccd858b4c26ba2133a4fff837aad838310dc7ea1",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5439011454582214,
+    "new_PU_reference": 0.43733351091125794
+  },
+  {
+    "id": "qmof-68e2724",
+    "group_id": "99b7f41562dda04c4c23572b0c7d9a41a0d0a46b1bbc926ca64bd75fbdd6fe05",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.6770635843276978,
+    "new_PU_reference": 0.9999999996758586
+  },
+  {
+    "id": "qmof-6941c22",
+    "group_id": "f7dc6fcf2d2fda759d574a0ffd22ce922c4133f0864374c66a140859a0750980",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ag"
+    ],
+    "legacy_CLscore": 0.631877064704895,
+    "new_PU_reference": 0.9998362717412477
+  },
+  {
+    "id": "qmof-6a44e73",
+    "group_id": "4ca96bbb09cfa6befa1c606bff661175f95364b64a58e4edb7a53822dc2c1bf3",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Mg"
+    ],
+    "legacy_CLscore": 0.8083492517471313,
+    "new_PU_reference": 0.9997515035759994
+  },
+  {
+    "id": "qmof-6a62f82",
+    "group_id": "231033257f32a6246e91e0767d33f53974895807cf1873db7ba08930c4b13cb1",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.4811832010746002,
+    "new_PU_reference": 0.057566713030854186
+  },
+  {
+    "id": "qmof-6ae77da",
+    "group_id": "7afa2140f45e471024b8cb5e9453e69d51022adfd696426a17b9f30f910e5cd7",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.6875416040420532,
+    "new_PU_reference": 0.9998942246345885
+  },
+  {
+    "id": "qmof-6b21d44",
+    "group_id": "4af9ca01e36264ef3d87b3f2f51216462ed3c7e496c272c1020f09e721063865",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.631148099899292,
+    "new_PU_reference": 0.9999725746270187
+  },
+  {
+    "id": "qmof-6b5664e",
+    "group_id": "efbc794a950da27e787d6ba19a87a32141963ae3b11be8a2b64552b879664f33",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Dy"
+    ],
+    "legacy_CLscore": 0.6003428101539612,
+    "new_PU_reference": 0.9998221890647926
+  },
+  {
+    "id": "qmof-6d43fc9",
+    "group_id": "d956554adabd29f56529769e4e7d06fe2dd894c1118757c8bebffd1fd6f74fc4",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.6895980834960938,
+    "new_PU_reference": 0.9999995136424119
+  },
+  {
+    "id": "qmof-6d5bf51",
+    "group_id": "d8b074e49b032619405211c6db2fd2d33994378d18fccfa325af927acf6178fb",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4683895409107208,
+    "new_PU_reference": 0.2380914569426078
+  },
+  {
+    "id": "qmof-6dd300b",
+    "group_id": "cc7ba27bb1180e4ee9b5c5a83d36d2de4658b2bfdb033834f70f2238aaad6756",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.8639336228370667,
+    "new_PU_reference": 0.9999962353224838
+  },
+  {
+    "id": "qmof-6df6052",
+    "group_id": "0ef11238e51ae502bf040e1a5782a76e4f62493802e493539f9a4036e6d2ce83",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.41539520025253296,
+    "new_PU_reference": 2.1478126119392128e-05
+  },
+  {
+    "id": "qmof-6e83af2",
+    "group_id": "d527bf06c8638a693e2ef11199448f3676367f34210e10dbeb58a99f7d835644",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Na"
+    ],
+    "legacy_CLscore": 0.6253061294555664,
+    "new_PU_reference": 0.9937553141490431
+  },
+  {
+    "id": "qmof-6f5eeb5",
+    "group_id": "cf1ac99417484e196ac74b19ff6e15c5187446c2590d6060704ecaf40a927263",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ni"
+    ],
+    "legacy_CLscore": 0.678697407245636,
+    "new_PU_reference": 0.999931773572799
+  },
+  {
+    "id": "qmof-6f5fabe",
+    "group_id": "5fa9786cccaa04e1932147f12189e02a8386439fa28b167b013feb0c70c08ca9",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5369679927825928,
+    "new_PU_reference": 0.006561133173907477
+  },
+  {
+    "id": "qmof-6fc5c1b",
+    "group_id": "394034b2d1fd470c020cc66b77c08d1dc22e5a4633498f8f177439b35c6d5cbf",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.7541361451148987,
+    "new_PU_reference": 0.99982793756817
+  },
+  {
+    "id": "qmof-705b6ab",
+    "group_id": "0a9e9bdf1bb6fa66136dfbf7c09cfe15ea9871fa26ea41acc458717a7772e3dc",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.3453821539878845,
+    "new_PU_reference": 8.731151827962503e-05
+  },
+  {
+    "id": "qmof-70ee8af",
+    "group_id": "6079310d87a1af9b9e1778f76fdf9cce5a7ff91b93f879816b29be560daab36a",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.6767052412033081,
+    "new_PU_reference": 0.0005166889931240251
+  },
+  {
+    "id": "qmof-70f59fa",
+    "group_id": "94811e1c745bc7384388d821f9aebf127dbe624f00ed17a41541ad7f8c066f29",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ag",
+      "Fe"
+    ],
+    "legacy_CLscore": 0.67375648021698,
+    "new_PU_reference": 0.9999972054243403
+  },
+  {
+    "id": "qmof-717573d",
+    "group_id": "afc383e63a732872c338d74a46a53886c9ce6a6b987cf9f2a0bd9c1cdaeb7fd5",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.861379861831665,
+    "new_PU_reference": 0.9999968139086146
+  },
+  {
+    "id": "qmof-72626ed",
+    "group_id": "557dca65a7c8115aaac7e6fe018acd14fe04ab6528a82eedc8c8262c66ee4063",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.4611990451812744,
+    "new_PU_reference": 0.026505402716161534
+  },
+  {
+    "id": "qmof-72750b2",
+    "group_id": "82f56d1a0ac833aca92a632c1d4a35765fbe9746ad341e49bbbbc0cfb53a9321",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ag"
+    ],
+    "legacy_CLscore": 0.7661324143409729,
+    "new_PU_reference": 0.9999999309722428
+  },
+  {
+    "id": "qmof-740601d",
+    "group_id": "7ab6c4a343c1d6d3fcfe9a957e4580146b9340c98a97f3d5738dd8e9a20679f0",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Na"
+    ],
+    "legacy_CLscore": 0.7746747732162476,
+    "new_PU_reference": 0.9999991177807181
+  },
+  {
+    "id": "qmof-741f030",
+    "group_id": "015e2f404217aad28c803e522d40e7645a723b5defd4cf97cde0163455f5d273",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ca"
+    ],
+    "legacy_CLscore": 0.6634823679924011,
+    "new_PU_reference": 0.9999921149021799
+  },
+  {
+    "id": "qmof-74da432",
+    "group_id": "1307dbaea66f6d68a80f47fda105aeb46fcfce6b441cdcee1a33c139f797bd78",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.625153660774231,
+    "new_PU_reference": 0.9999990635632939
+  },
+  {
+    "id": "qmof-750d788",
+    "group_id": "7f082c7a6160997e9123a20d6b9c2c22e50c62a8cc70d082dd526e3b642447f8",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.673870325088501,
+    "new_PU_reference": 0.9978966835067387
+  },
+  {
+    "id": "qmof-7592d77",
+    "group_id": "d3f03b784a2b66205cc61d1440fc2dadc4b4e59973b7591f9200aafea6d1106b",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Hg"
+    ],
+    "legacy_CLscore": 0.7255795001983643,
+    "new_PU_reference": 0.9999565189937918
+  },
+  {
+    "id": "qmof-75a8e8d",
+    "group_id": "3ede6fbc60a19224dbe99eb136ad3d96f4f674d172133861e3c498e910f6c2de",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6096580624580383,
+    "new_PU_reference": 0.9977053893574415
+  },
+  {
+    "id": "qmof-76b31aa",
+    "group_id": "81e56af46ffab6ec722c69d80a9e0a241fef56b3996c2627a95fa2885fe85ec3",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.3483332097530365,
+    "new_PU_reference": 3.824042465716537e-05
+  },
+  {
+    "id": "qmof-76f9a91",
+    "group_id": "8ce67835df95df9b29ee0921f9fab9c7c579591bdd02b281b3a81627fa54ce93",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.48003363609313965,
+    "new_PU_reference": 0.0022604730958289297
+  },
+  {
+    "id": "qmof-77088c4",
+    "group_id": "1c21cb8cd7be9caa9ea9b0f1a01a67e9e271fa0fc7ab4cc15f5997ce28e1a949",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zr"
+    ],
+    "legacy_CLscore": 0.2544325590133667,
+    "new_PU_reference": 6.203852123712743e-08
+  },
+  {
+    "id": "qmof-7733b97",
+    "group_id": "5be9e0b94587c4f479bb18e4851a4a8254991c85c6b4c9e172f31385016a1306",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.2656828761100769,
+    "new_PU_reference": 8.909261551571106e-06
+  },
+  {
+    "id": "qmof-77a0b3f",
+    "group_id": "359e0aaaf708bbbc3061d7307912efbb828e9419880e8e9442bfa4c0d11d3bac",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.4895150661468506,
+    "new_PU_reference": 0.00022264424452367654
+  },
+  {
+    "id": "qmof-7809ccb",
+    "group_id": "aa931d609d6396c7a4b2179f95aaeda3c212ace3913118e63695e04cf8c573ee",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5428805947303772,
+    "new_PU_reference": 2.215256954160235e-05
+  },
+  {
+    "id": "qmof-78cbecc",
+    "group_id": "3c5726183332b1e46de5362fa4809a0e95108bd7dde272ca03985714fed28136",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5554487705230713,
+    "new_PU_reference": 1.6322441436663614e-05
+  },
+  {
+    "id": "qmof-791f6be",
+    "group_id": "7d049955a6562a32e05a0354cfc2e9a2262651e2a99b8d52f1c3e12560dfcff1",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.5616309642791748,
+    "new_PU_reference": 0.999999998188881
+  },
+  {
+    "id": "qmof-792ff35",
+    "group_id": "6d72575dc3886828c52dfdc768ea10284f7a20f964cb16e8e92b70bda680abae",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu",
+      "Hg"
+    ],
+    "legacy_CLscore": 0.892733097076416,
+    "new_PU_reference": 0.9999993957645849
+  },
+  {
+    "id": "qmof-79684a4",
+    "group_id": "67392b78ffae2e1e939d3c9402ac2d8744060b36a7984d0b311b5db76b4e9d04",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "U"
+    ],
+    "legacy_CLscore": 0.7739089727401733,
+    "new_PU_reference": 0.9999969174522683
+  },
+  {
+    "id": "qmof-7974618",
+    "group_id": "c5b2e309a9b370cbab100b2dd8c47fd1ae880859edb2bb4d5494b87527041b33",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.30301225185394287,
+    "new_PU_reference": 9.860035981210093e-06
+  },
+  {
+    "id": "qmof-7986c05",
+    "group_id": "6f4921dc4b55be159b4829e4a81e1ee8fe7235615f70e84e606aa3b8c81807b3",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5733996033668518,
+    "new_PU_reference": 0.002352271954514116
+  },
+  {
+    "id": "qmof-79f4fee",
+    "group_id": "40304a2adbbb74054df0c4be97badd1389c1ac995f954edd04f9f9605e5b5f6a",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5207105278968811,
+    "new_PU_reference": 0.0011234280163049855
+  },
+  {
+    "id": "qmof-7aeed39",
+    "group_id": "47ef02fdcae8edbf215b4a1e383a2811f5e91e03852d2b117e3385e336430584",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Co"
+    ],
+    "legacy_CLscore": 0.6103723645210266,
+    "new_PU_reference": 0.9998656078796762
+  },
+  {
+    "id": "qmof-7aef2c2",
+    "group_id": "0d14d894fccf57634e539b49eb187716a5a0e87cfe52858a47f6912e1e50dc34",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "V",
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6675731539726257,
+    "new_PU_reference": 0.9974112148142288
+  },
+  {
+    "id": "qmof-7d6a409",
+    "group_id": "bd5626e6673fec41b091700ab5363c898e97ad9f36958a3d92fc60ef253f69e3",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ni"
+    ],
+    "legacy_CLscore": 0.8377829790115356,
+    "new_PU_reference": 0.9999999513548355
+  },
+  {
+    "id": "qmof-7edf2e5",
+    "group_id": "56e5e2e191f2c496810eed6b218e580044dfdd63b837b109e0dc43310ddec514",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5241984724998474,
+    "new_PU_reference": 1.7842470403291277e-05
+  },
+  {
+    "id": "qmof-7f53126",
+    "group_id": "54033f5e89dbe78b69cff3b6f4cfedd215a860f279ac129b5d7a10d7233d8e57",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.41003158688545227,
+    "new_PU_reference": 0.0008813967737515199
+  },
+  {
+    "id": "qmof-7f5ffb4",
+    "group_id": "02d8d20e855a14c9dc31f54f8f6d23b4a6bd43c753ce6a1d70cb3ca89c3bb1fb",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5831301808357239,
+    "new_PU_reference": 0.00039589932834288853
+  },
+  {
+    "id": "qmof-7f6dbc6",
+    "group_id": "5c66a163501a479cba40a1641e4123773521c2ed3a05336bda4053db2338f3b2",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.43049830198287964,
+    "new_PU_reference": 0.0170947072213392
+  },
+  {
+    "id": "qmof-7f8b92b",
+    "group_id": "f94432993d04c70acff985ceba8996cdd1bdbf7bd6f3dfe215660df7293c8835",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5774961709976196,
+    "new_PU_reference": 0.8078024526336918
+  },
+  {
+    "id": "qmof-7f951dc",
+    "group_id": "9c4d1fbc985c8e1acc0686da7494a37d1fe2f0afce71f4d1ea1e801951e7fcbb",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ho"
+    ],
+    "legacy_CLscore": 0.8129997253417969,
+    "new_PU_reference": 0.999989651790363
+  },
+  {
+    "id": "qmof-7ffe660",
+    "group_id": "01adb9f52544b35a2fa4e32c4788802d4e7599655fc361fa2cf60dc1fb6a45c7",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ca"
+    ],
+    "legacy_CLscore": 0.658060610294342,
+    "new_PU_reference": 0.9999963785690202
+  },
+  {
+    "id": "qmof-801065d",
+    "group_id": "47a0188b297340c9308d2874909a870869b3ce8af03492cea9f40cb03a1dc462",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Pb"
+    ],
+    "legacy_CLscore": 0.5939477682113647,
+    "new_PU_reference": 0.9889743703741432
+  },
+  {
+    "id": "qmof-802c05e",
+    "group_id": "8ea9ba46421e89fa2b5dd5665e64b3ece754fc2c91882745943fbe2e5e6d651f",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Tm"
+    ],
+    "legacy_CLscore": 0.749006450176239,
+    "new_PU_reference": 0.9993017188158962
+  },
+  {
+    "id": "qmof-806e25c",
+    "group_id": "afc28f64803eae91598dea618729f9f84e009b0983720b4575ba1f593c5bdc01",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Mg"
+    ],
+    "legacy_CLscore": 0.5540704131126404,
+    "new_PU_reference": 0.01177055807403576
+  },
+  {
+    "id": "qmof-80b8de3",
+    "group_id": "dbf023e5b673c684510dffa9e1ff842289735363730005fe0d372329a447f62d",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Mn"
+    ],
+    "legacy_CLscore": 0.643542468547821,
+    "new_PU_reference": 0.9997543566970235
+  },
+  {
+    "id": "qmof-81072bf",
+    "group_id": "14e74300eb81219de9110b58914bef0b6343d2cc73443e54042049c936462b96",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.41247719526290894,
+    "new_PU_reference": 0.049878369623075305
+  },
+  {
+    "id": "qmof-8126366",
+    "group_id": "39fb6651b89e67227ee43616c5adfe728ea7c0b831a0fb0660ecc429d5970c92",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4813232123851776,
+    "new_PU_reference": 0.08802544806729169
+  },
+  {
+    "id": "qmof-8161acf",
+    "group_id": "a9d8c5079490c719a879f8461fbc6018a0f4a96afa584c12ea6fb4235b0d59de",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.7349390387535095,
+    "new_PU_reference": 0.6530769424609205
+  },
+  {
+    "id": "qmof-81909ba",
+    "group_id": "10923584c826457eecfa283b8a8b85d1131f53e523e5cf727527934a12480b08",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5925707817077637,
+    "new_PU_reference": 0.8775461389329962
+  },
+  {
+    "id": "qmof-81da3e7",
+    "group_id": "ebf24841b3ab63d4f8fa51b8c7fb6793b631f3eddc6ebdd900b69870550983f3",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5040155053138733,
+    "new_PU_reference": 0.03571950212967402
+  },
+  {
+    "id": "qmof-82276a2",
+    "group_id": "8254674b1ed48e68ca740ecd7ffb395a3dbeae487e8292224f2c75c96195c4d7",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.500161349773407,
+    "new_PU_reference": 0.0009530774357189821
+  },
+  {
+    "id": "qmof-82d9500",
+    "group_id": "15802d99b7ba71c6311f229e03740b98303931cb6a7dfffd5cd5ea62da723c07",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Gd",
+      "Na"
+    ],
+    "legacy_CLscore": 0.6941893100738525,
+    "new_PU_reference": 0.9999991782638091
+  },
+  {
+    "id": "qmof-82e3584",
+    "group_id": "58b34e23cb2a9c4c3f8fcfabda22e6fafd53f7a3b880743608b8dfb9cf3542e6",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.7119152545928955,
+    "new_PU_reference": 0.9999914775007571
+  },
+  {
+    "id": "qmof-82f6d0d",
+    "group_id": "02a7faaf6789536e911893554e09bb2bde35b0a9510538c27bc904590c576584",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ag"
+    ],
+    "legacy_CLscore": 0.8882947564125061,
+    "new_PU_reference": 0.8417610336925809
+  },
+  {
+    "id": "qmof-8304c2c",
+    "group_id": "67b79e20baf0a9881ad5075f7fa67079da058ffc32b38dcc1e1420c5da7274e8",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.45732635259628296,
+    "new_PU_reference": 1.3623990610538887e-05
+  },
+  {
+    "id": "qmof-837b3f1",
+    "group_id": "b0be77a98f2f59b61c8bbafc70d7f77e6b002c168a2d204b8945c4b4140fe1d9",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.6643652319908142,
+    "new_PU_reference": 0.9999794062648849
+  },
+  {
+    "id": "qmof-83f42ba",
+    "group_id": "5ba53b6d76306f43cd0fddf1961c5ea74afa7167c3f6302ce64c1700fcf04260",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.6017504334449768,
+    "new_PU_reference": 0.9999937834863242
+  },
+  {
+    "id": "qmof-845e57e",
+    "group_id": "ac109a53977f3f7164d1cf384295171f1fea931a0bb45d8e039635ded9045ee0",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Co"
+    ],
+    "legacy_CLscore": 0.6683508157730103,
+    "new_PU_reference": 0.999998626574881
+  },
+  {
+    "id": "qmof-84ddd74",
+    "group_id": "b62183be44025a5e2cf82351a0601b14ac08de4195f8e64f83aacfa45d647535",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.3788294494152069,
+    "new_PU_reference": 0.001308914783615172
+  },
+  {
+    "id": "qmof-84de20c",
+    "group_id": "c662a82b1d3012616bc6c2376bcade115a9c9746d618353e232f5a0f1b7fa7c7",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4876168370246887,
+    "new_PU_reference": 0.0019261927216364962
+  },
+  {
+    "id": "qmof-8531dca",
+    "group_id": "715d42d422d6a1a34e9f8e9e04fdae659bd5379c6afeab0cca4c5846d5bbebb2",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.31281670928001404,
+    "new_PU_reference": 1.639545707987209e-07
+  },
+  {
+    "id": "qmof-85708e7",
+    "group_id": "0092e75b9c62ba40113829600b01580b64f421c00f72f9505e452d293e60b257",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.4890836477279663,
+    "new_PU_reference": 2.888055755867784e-05
+  },
+  {
+    "id": "qmof-85c997c",
+    "group_id": "8f9de62d0d45dfaad5749d9678d948a2ace22ae222081636ae9d95e028520892",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5498666167259216,
+    "new_PU_reference": 1.0274465646468548e-05
+  },
+  {
+    "id": "qmof-86929da",
+    "group_id": "c6fd038840e604616f3814f7641ee8f9d46e7953435e93e2720318b438dde3ae",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4222034811973572,
+    "new_PU_reference": 6.301124349526358e-05
+  },
+  {
+    "id": "qmof-87bcdf8",
+    "group_id": "ab0ea988a483c3ac19a5dffddde72ae40bc8e59fa12a6d05868dbb9dacd3fd25",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.6244173645973206,
+    "new_PU_reference": 0.9999998186253154
+  },
+  {
+    "id": "qmof-87f5303",
+    "group_id": "be8083f3d3e3c554a5a446e2b907f741ce0b31206c067ad8b905c1d18a4e9ad1",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.3447389304637909,
+    "new_PU_reference": 0.0057782393794688774
+  },
+  {
+    "id": "qmof-8809609",
+    "group_id": "64aba5b6efeab94e6d6250f42b2149ef4075c8ad576e2f3c5d5dfffd4eac7055",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5731295943260193,
+    "new_PU_reference": 0.007271358097519974
+  },
+  {
+    "id": "qmof-8860d10",
+    "group_id": "d75041b480f20ec4018b25272bd31344df470b0671994fc95275034aa5f60b0e",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ag"
+    ],
+    "legacy_CLscore": 0.6854182481765747,
+    "new_PU_reference": 0.9999898275868913
+  },
+  {
+    "id": "qmof-88a2e0d",
+    "group_id": "6c11edec7d9aba131dd7c4d9d96f57672db6ddd1d17b1bd458c8affe4217bb6f",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6284831762313843,
+    "new_PU_reference": 1.4904490262038015e-06
+  },
+  {
+    "id": "qmof-88adb93",
+    "group_id": "6c907d5551496111af0b60116dae876af8792f952745b1d0d961d09980497f32",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5180366039276123,
+    "new_PU_reference": 0.07112774516558523
+  },
+  {
+    "id": "qmof-88aef81",
+    "group_id": "2b5fea6ecf151bb3cfb70fb2bff3e4dd6a1af075e61f7004691d6f61c8f5319c",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.6465968489646912,
+    "new_PU_reference": 0.9999910392327848
+  },
+  {
+    "id": "qmof-8929658",
+    "group_id": "a1a20d7b096c676eda48e9b94797f8a6de207823fd22158fb8dc77f1a34e8840",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Na"
+    ],
+    "legacy_CLscore": 0.7937133312225342,
+    "new_PU_reference": 0.9999910889789575
+  },
+  {
+    "id": "qmof-89836c6",
+    "group_id": "71d9e9d59b4fbacffada5373c762904c952e13d416e32c1f44d9ba058a86766c",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.3804348409175873,
+    "new_PU_reference": 0.0001182074043848727
+  },
+  {
+    "id": "qmof-89b2572",
+    "group_id": "efbc794a950da27e787d6ba19a87a32141963ae3b11be8a2b64552b879664f33",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Pb"
+    ],
+    "legacy_CLscore": 0.5799449682235718,
+    "new_PU_reference": 0.9974358795068627
+  },
+  {
+    "id": "qmof-89ecd19",
+    "group_id": "ab0ea988a483c3ac19a5dffddde72ae40bc8e59fa12a6d05868dbb9dacd3fd25",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.5253865718841553,
+    "new_PU_reference": 0.11930030019960947
+  },
+  {
+    "id": "qmof-8af21c9",
+    "group_id": "bebb52752891bc4ecc919385427bf963a1b301e4b34e435a94cc991d63690210",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu",
+      "W"
+    ],
+    "legacy_CLscore": 0.7898900508880615,
+    "new_PU_reference": 0.9999959298727811
+  },
+  {
+    "id": "qmof-8b3aceb",
+    "group_id": "64994ee6dcc131972c10d9e20c1e96fa0c0b949ee319e2c6eaa49786ed8e0b73",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5580006837844849,
+    "new_PU_reference": 0.0007971461723819999
+  },
+  {
+    "id": "qmof-8b3b2f2",
+    "group_id": "2d6cd76599678794284b9f52a38ebded26be65c4415a5ec10c276b962aecca8a",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.6966632604598999,
+    "new_PU_reference": 0.9999421179840321
+  },
+  {
+    "id": "qmof-8bc3941",
+    "group_id": "4d20d4f04cf1909785af9198cc3dea4ce13c1d16d19a949566b44a28d5dfb119",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.7648288011550903,
+    "new_PU_reference": 0.999931206084706
+  },
+  {
+    "id": "qmof-8bd360f",
+    "group_id": "ccb9cc38efe7d1e75238de84f3a40d544cf2d765d09b4b26dfbc5a49b33e240c",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Fe"
+    ],
+    "legacy_CLscore": 0.7109097838401794,
+    "new_PU_reference": 0.9999969703498645
+  },
+  {
+    "id": "qmof-8bfd99e",
+    "group_id": "a99c291f6e735b6faf6060b67c5b986e41f215787c5ded72432b7a30ee09943d",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.3709336221218109,
+    "new_PU_reference": 0.012440516793055521
+  },
+  {
+    "id": "qmof-8ccac7c",
+    "group_id": "dbc4e97fc630d1ef4788178ec18b3cde609db446bbd27b87d8aa3b9a66f13876",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6669933199882507,
+    "new_PU_reference": 0.9966976760104485
+  },
+  {
+    "id": "qmof-8d254b7",
+    "group_id": "99b7f41562dda04c4c23572b0c7d9a41a0d0a46b1bbc926ca64bd75fbdd6fe05",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.5804453492164612,
+    "new_PU_reference": 0.9999987933727961
+  },
+  {
+    "id": "qmof-8de0c10",
+    "group_id": "6c8e58c08b39fcd42c2aed0feb114e6877fe48ab80a84822b42f71b74af2c452",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.48645710945129395,
+    "new_PU_reference": 0.0030614403266177926
+  },
+  {
+    "id": "qmof-8e45c8d",
+    "group_id": "04ef92703b8b0f3f504a76e7f133458e1ab4848bc2a31766ab23d2c4a4e0de49",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.6186055541038513,
+    "new_PU_reference": 0.00024731653091946337
+  },
+  {
+    "id": "qmof-8e887a1",
+    "group_id": "148cb521852a6f4160d0502c9e8fc391d56338495092e64453e21e0ffb3e6e65",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.6384406685829163,
+    "new_PU_reference": 0.9999998450133736
+  },
+  {
+    "id": "qmof-8ee1311",
+    "group_id": "61f56cf8e0184633a8dcdd648085de143fe903d22a9cb21bae1e12de3ef4c01e",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4563845098018646,
+    "new_PU_reference": 0.0011172230013871867
+  },
+  {
+    "id": "qmof-8f7fc45",
+    "group_id": "ece0936512ceb71dffd68898d51dac2bc91e7159aeb4c8712de1459efe9538d3",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.38412022590637207,
+    "new_PU_reference": 0.12583944167464334
+  },
+  {
+    "id": "qmof-9085c0a",
+    "group_id": "73863ad477c7e8c2b82a1f54c9260ac37caeeaa441004d7bffe00fe1b09dd0f6",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zr"
+    ],
+    "legacy_CLscore": 0.48555466532707214,
+    "new_PU_reference": 0.0003664867278683651
+  },
+  {
+    "id": "qmof-917b27a",
+    "group_id": "d8bcacaffd60a35a1f29f6734872889505b87bbec54d2516fec22d4f3b3d820d",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.47618985176086426,
+    "new_PU_reference": 9.21859929150578e-05
+  },
+  {
+    "id": "qmof-918c8d1",
+    "group_id": "48556b7f624784974d7366ed59859408ec12592dab2a507c872edcad70d88728",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.6445895433425903,
+    "new_PU_reference": 0.9999329676677386
+  },
+  {
+    "id": "qmof-919c532",
+    "group_id": "cb57cfbd9929ea1d1b7da298833bb2d49c3ba9ed7ed9a0421628adcbdfa8b9cd",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4624694883823395,
+    "new_PU_reference": 0.005194405248886642
+  },
+  {
+    "id": "qmof-91c9eea",
+    "group_id": "82bb8a27ba741f6d6b59c6c19712222e9cb3731ac71576c8ce977fff4f68b52e",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4281700849533081,
+    "new_PU_reference": 0.00024337449522212923
+  },
+  {
+    "id": "qmof-9203389",
+    "group_id": "c8a6c7fb2194f41f43e3cc23a9ebd80794bb7a46ac8e7e58ddda3458acdfd17d",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.29039323329925537,
+    "new_PU_reference": 2.4452317609665014e-05
+  },
+  {
+    "id": "qmof-920a29d",
+    "group_id": "d04d4c3aa47fba04f7fccafab9c49d02c815a494ce83954b113bf13c0bf1c284",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.6793138384819031,
+    "new_PU_reference": 0.9999821006898704
+  },
+  {
+    "id": "qmof-922a0bb",
+    "group_id": "a8823d15da3883e6f49ddd93685c1e2d9438c212d35cacf2aa0b4cbeccced6f5",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6377084851264954,
+    "new_PU_reference": 0.0020502758932578217
+  },
+  {
+    "id": "qmof-92d0491",
+    "group_id": "904b7e0e8ab4e97b3123a71626dfd4754c3d4d05fb26f47f98d891206717edfd",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Mg"
+    ],
+    "legacy_CLscore": 0.5475221872329712,
+    "new_PU_reference": 0.002897038531170219
+  },
+  {
+    "id": "qmof-92e7fb5",
+    "group_id": "a09cc7bbed46cb1c9b8f600271dd9178bb69da409951671760532ebfe8d980ef",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.511132001876831,
+    "new_PU_reference": 0.040070813547348635
+  },
+  {
+    "id": "qmof-9350ae6",
+    "group_id": "49208a3b53c5824ed364a5d4e877380d9716b0d7ae4d6c4ec8786f6a2d3ac848",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5859845876693726,
+    "new_PU_reference": 0.9867058529104961
+  },
+  {
+    "id": "qmof-937be3d",
+    "group_id": "edf07d768b3a161e9550e6458e72413d5a97f1cddea2ca01ea94de9d6a7010b4",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ni"
+    ],
+    "legacy_CLscore": 0.7432578802108765,
+    "new_PU_reference": 0.9999474959656103
+  },
+  {
+    "id": "qmof-93ecc7d",
+    "group_id": "7576b4c61343710f88537a1b3195f1288683a1effbc054a876fc9c4e746dca7d",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5691680312156677,
+    "new_PU_reference": 1.0927382415136902e-07
+  },
+  {
+    "id": "qmof-949bca4",
+    "group_id": "f8535cf3478c5877dd506e4af825fd70e8d7ff39b1a77f20f52fdede7db8e664",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Mn"
+    ],
+    "legacy_CLscore": 0.723916232585907,
+    "new_PU_reference": 0.9999545451225822
+  },
+  {
+    "id": "qmof-95229d9",
+    "group_id": "1e536a668c706b7829daf8aa36cccce9c2a57de6c00242ec2319f283d235cdd9",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ru"
+    ],
+    "legacy_CLscore": 0.6540489196777344,
+    "new_PU_reference": 0.9992708872572438
+  },
+  {
+    "id": "qmof-955fe88",
+    "group_id": "9da25ddbdaba42f5557ba143fb6c55f7dd21b4b527b587f68520bf6ab0fdbe85",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.4419429302215576,
+    "new_PU_reference": 0.013959012869326376
+  },
+  {
+    "id": "qmof-95ca2a6",
+    "group_id": "6cfa67e5eb039419b7ab3fdb64b07f15d6c1495ca035029a3b37af3b0a62c0cd",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6697363257408142,
+    "new_PU_reference": 0.31717652228887394
+  },
+  {
+    "id": "qmof-9685c13",
+    "group_id": "bd5626e6673fec41b091700ab5363c898e97ad9f36958a3d92fc60ef253f69e3",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.9100504517555237,
+    "new_PU_reference": 0.9899316039353833
+  },
+  {
+    "id": "qmof-96c06cd",
+    "group_id": "5837f9b243742b897c61fdef5a59dc28cba94de4233ef806634042c319c3cfb3",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Mn"
+    ],
+    "legacy_CLscore": 0.5995830297470093,
+    "new_PU_reference": 0.999212954989437
+  },
+  {
+    "id": "qmof-984892e",
+    "group_id": "1d3b9f8da6913b83b0086d75cd9dc06811e88ea2e1dae5961bedb00001dcc99b",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5984330177307129,
+    "new_PU_reference": 0.6643803869776798
+  },
+  {
+    "id": "qmof-9854e37",
+    "group_id": "4796ef327087a6e7c1833f499da5b15d6f57df6da82f2da03cdc9ff8e27475bb",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.6731048822402954,
+    "new_PU_reference": 0.9719251189681043
+  },
+  {
+    "id": "qmof-98b30ec",
+    "group_id": "3a3678497b5d316267b443c39e120fd2982c62e7318abd24906eae06ee688a1d",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5448494553565979,
+    "new_PU_reference": 0.0026059528600983085
+  },
+  {
+    "id": "qmof-98d06b7",
+    "group_id": "ece7039d027ce4e5466cd8fe3435bb13de04bedb9e4cb2719fa4b5fd91d2e0b6",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.3726367950439453,
+    "new_PU_reference": 1.9815556816320434e-05
+  },
+  {
+    "id": "qmof-996dc07",
+    "group_id": "c7fb4e5456b0f4b4127a2fbcb16a52a66c31aaa803b57f4701705f9136609e97",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.6360126733779907,
+    "new_PU_reference": 0.9999955701890583
+  },
+  {
+    "id": "qmof-99746c8",
+    "group_id": "81f4e0ef7a355379748238223a974508ab25bbb4183ff418cbcff750d97f6366",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4205142855644226,
+    "new_PU_reference": 0.0003101173546445723
+  },
+  {
+    "id": "qmof-99d6026",
+    "group_id": "2d2f86ecb456f37899216e8ef6e62afd9c579d912fb7878ada88dde9523fed63",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.655484139919281,
+    "new_PU_reference": 0.9998884066502863
+  },
+  {
+    "id": "qmof-99ec9c2",
+    "group_id": "265cd30d82108f181f973923a322187b4c45d93474d28b38f88448a12741edc9",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ag"
+    ],
+    "legacy_CLscore": 0.6572197079658508,
+    "new_PU_reference": 0.9999839494187344
+  },
+  {
+    "id": "qmof-9a39004",
+    "group_id": "51b1aed327e401b4983496e817cb25a1ca15143ca93e1f20822bdb7b7009a4d2",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.676311194896698,
+    "new_PU_reference": 0.9819685192986737
+  },
+  {
+    "id": "qmof-9a7b594",
+    "group_id": "c24eb603ab1832eeb9361f4d82aff975bacdbbe1ed4002a9b4e7956ad14a0323",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5175151228904724,
+    "new_PU_reference": 0.00010404847342722687
+  },
+  {
+    "id": "qmof-9a88589",
+    "group_id": "b4e6ec36456af46e3e2f5a999b8f8eb0d94e8c116e32a636861befc2b9548ac6",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4559880197048187,
+    "new_PU_reference": 0.004611984060170198
+  },
+  {
+    "id": "qmof-9a989a4",
+    "group_id": "efbc794a950da27e787d6ba19a87a32141963ae3b11be8a2b64552b879664f33",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6759176850318909,
+    "new_PU_reference": 0.9895972079608281
+  },
+  {
+    "id": "qmof-9aa2c89",
+    "group_id": "0999dd26a2da9487c2d745ee3221ea167b53eef2e3c765be4fe895e082911992",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.2405184954404831,
+    "new_PU_reference": 2.784640121477178e-05
+  },
+  {
+    "id": "qmof-9bef09e",
+    "group_id": "3dfca75e65fbef9f7d2b593f554ff092b0f48db1b4a818f30d5129a420e4200c",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ba"
+    ],
+    "legacy_CLscore": 0.6422460675239563,
+    "new_PU_reference": 0.999999454234859
+  },
+  {
+    "id": "qmof-9c0ae5c",
+    "group_id": "7bf5ba95997beafa5554f14482b08488f4bf3804d1b7c20d2fec5c1a38f83a51",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4241257905960083,
+    "new_PU_reference": 0.0005117100194818563
+  },
+  {
+    "id": "qmof-9cc2146",
+    "group_id": "55818f05f5fe401fabcf52bb63401260097c68d9d0c02207db1d2928e8266dbd",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6374419331550598,
+    "new_PU_reference": 0.9996750398878966
+  },
+  {
+    "id": "qmof-9d1ad9e",
+    "group_id": "b9c25256bb35de4224972d2e2fb55f4ca680d597aa020137e6ecfed0f5efeaae",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu",
+      "Dy"
+    ],
+    "legacy_CLscore": 0.6437802910804749,
+    "new_PU_reference": 0.9999987876215105
+  },
+  {
+    "id": "qmof-9f220e6",
+    "group_id": "bfffcca7fe8f016a2a3ab1714e9816169e8d0a0964911a229afed9501125d3a9",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.5954490900039673,
+    "new_PU_reference": 0.9999774630920713
+  },
+  {
+    "id": "qmof-9f315fd",
+    "group_id": "6526e7041c93f20d45774f4237b017c7f406ff2c4edd0b1524bbf34dc66fad5b",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.5770168900489807,
+    "new_PU_reference": 0.9971218822883737
+  },
+  {
+    "id": "qmof-9f3340e",
+    "group_id": "98723990066bd1fd3e186d39f76c3ec0c9bc8986444466e51a3f1163cb2c023a",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.8533282279968262,
+    "new_PU_reference": 0.9999999980142995
+  },
+  {
+    "id": "qmof-9fad232",
+    "group_id": "5464c48cb1f4443360ba98d131ffbd1dd6df375bf688138e378bdecad186108b",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.7953725457191467,
+    "new_PU_reference": 0.9998996165829062
+  },
+  {
+    "id": "qmof-a008d61",
+    "group_id": "f3b236fc14235bbf060012b4d53a0c20ab7fac766f508111627e78c9f2bb757d",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4003812372684479,
+    "new_PU_reference": 0.00025078667788883276
+  },
+  {
+    "id": "qmof-a0c4c71",
+    "group_id": "b6fa2d493af095856cb682dcd3df25c4f9cac2997ced84c42973eff907f7add0",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zr"
+    ],
+    "legacy_CLscore": 0.5387766361236572,
+    "new_PU_reference": 0.0005106849757406893
+  },
+  {
+    "id": "qmof-a0ce352",
+    "group_id": "0439191f234b2bb2b10c6bab5bc12d6e598d1837fa3e5177a14d1e1382af3cb0",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5713802576065063,
+    "new_PU_reference": 0.9829563099289358
+  },
+  {
+    "id": "qmof-a1e518a",
+    "group_id": "1ed35df99df1fae941fc4317252db4dfabbe87089ee4aeaeae8da8a04b6a0935",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cs",
+      "Cu"
+    ],
+    "legacy_CLscore": 0.8482877612113953,
+    "new_PU_reference": 0.9999999714953457
+  },
+  {
+    "id": "qmof-a29f85e",
+    "group_id": "e56f0925d604dae26cebe9ab51215df9e45f6feba3260942fd77a77093fa4bb6",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6302382946014404,
+    "new_PU_reference": 0.995365227712573
+  },
+  {
+    "id": "qmof-a2e49ee",
+    "group_id": "06d5004743486132e256bc037de0199710887ed459592c69b9cdbc99dde6bab0",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.7365218997001648,
+    "new_PU_reference": 0.9999811177814067
+  },
+  {
+    "id": "qmof-a2fa029",
+    "group_id": "28c701ea2dcd6058f89912d55b82d5a24f5dafcabb2cd036b90329b6a506e1f3",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.5087739825248718,
+    "new_PU_reference": 0.9999868629956835
+  },
+  {
+    "id": "qmof-a32a160",
+    "group_id": "67b79e20baf0a9881ad5075f7fa67079da058ffc32b38dcc1e1420c5da7274e8",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4076644480228424,
+    "new_PU_reference": 0.005071815226073702
+  },
+  {
+    "id": "qmof-a353c59",
+    "group_id": "c0d874191b87e220f1f17f75b5a1953dd911cb6e76b1656c111348449ec38301",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.42962825298309326,
+    "new_PU_reference": 0.001383166126476881
+  },
+  {
+    "id": "qmof-a37f8d6",
+    "group_id": "f2d0eafdb996d7ffb914068c01c1154daeb20d2068f99a175e4f106c146ea29a",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zr"
+    ],
+    "legacy_CLscore": 0.40347662568092346,
+    "new_PU_reference": 8.189667199243097e-05
+  },
+  {
+    "id": "qmof-a43e5fc",
+    "group_id": "bc3c8cc0c24597944c074fda9504d0b5b4606c3869e698f6181d2653c1092647",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5884601473808289,
+    "new_PU_reference": 0.0007681628417610853
+  },
+  {
+    "id": "qmof-a4420e2",
+    "group_id": "1b9b2649aeeaaff06fbaf74c040de985be73d242799a7c2e40cb25e1ca88cece",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.6168882846832275,
+    "new_PU_reference": 0.999992637510559
+  },
+  {
+    "id": "qmof-a4d3297",
+    "group_id": "fb8d624b715c09b1472bff483baae21a2b96a191a34c04d8c291e1ab8dea5129",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.45929428935050964,
+    "new_PU_reference": 5.781911546485909e-05
+  },
+  {
+    "id": "qmof-a577407",
+    "group_id": "0731f1a28c4b68ac095729626823d7b7da394d9e5c91e7d21be26c2c4b605560",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.5699167847633362,
+    "new_PU_reference": 0.9993585734988338
+  },
+  {
+    "id": "qmof-a5a012b",
+    "group_id": "7317e5e1676f7e5fcd2c925bb29e451e8adf9320c11a810ef7d97d729aae84c5",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.540543258190155,
+    "new_PU_reference": 0.002859015116584718
+  },
+  {
+    "id": "qmof-a62b5e5",
+    "group_id": "7b051a24c53a877317913a89f1d0d992b1e9fa9f474feb92dc26f948234a6e9d",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.730317234992981,
+    "new_PU_reference": 0.999992527344563
+  },
+  {
+    "id": "qmof-a76ffad",
+    "group_id": "fa52d445f9a2edbc2aa9522def522e583e122fb267beb3e1b2ec6f0e49cb0fb6",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.6463769674301147,
+    "new_PU_reference": 0.9997130846809379
+  },
+  {
+    "id": "qmof-a80a28a",
+    "group_id": "ffc9abda5de8f52a8310705921f725135b364bf69d06b29cd8d5ce285c3f3248",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ni"
+    ],
+    "legacy_CLscore": 0.5772733092308044,
+    "new_PU_reference": 0.9999055922855058
+  },
+  {
+    "id": "qmof-a827770",
+    "group_id": "f216c07a0c5d23fc4f49f75a8b1f6747c0f5c26cee944844147a1d73912dc578",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.6041470766067505,
+    "new_PU_reference": 1.952235075794232e-05
+  },
+  {
+    "id": "qmof-a89c5d6",
+    "group_id": "2ab5c12c011d9187fcd1cc2c1b4067b989e9bb9d25aa0d65cf600e412a29026e",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5764384269714355,
+    "new_PU_reference": 0.05142339685823316
+  },
+  {
+    "id": "qmof-a9bd3f7",
+    "group_id": "dd2699856318bd24e5ad83f213ef1a94f8fb2dce1dc39c5c001ff9826a484bd7",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6046581268310547,
+    "new_PU_reference": 0.21261831903490566
+  },
+  {
+    "id": "qmof-aa022aa",
+    "group_id": "8cb0957def5a4c3656873438ce12ac6243e9f1d21228bebccd72f4aa5e919015",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.4027639329433441,
+    "new_PU_reference": 0.0056735235051681735
+  },
+  {
+    "id": "qmof-aa59780",
+    "group_id": "1775f18d9bfdfcdb07d39e49b9d6ba66bc5e44ddcc03a285edb198bd2bf6f761",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.4809669554233551,
+    "new_PU_reference": 0.00035572628552182575
+  },
+  {
+    "id": "qmof-ab1627d",
+    "group_id": "fa6db8a0d28923a29c22e77731afd00f21f19c41fc741a0b5826d6c143d9a5d9",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Co"
+    ],
+    "legacy_CLscore": 0.6426764130592346,
+    "new_PU_reference": 0.9999634520948052
+  },
+  {
+    "id": "qmof-abb33dd",
+    "group_id": "eecc29f89801db509ebc08b1f0ea5a471d216eb5bf3aa10d3609e573d49ca495",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Hg"
+    ],
+    "legacy_CLscore": 0.7748151421546936,
+    "new_PU_reference": 0.9999283500944461
+  },
+  {
+    "id": "qmof-ac05bde",
+    "group_id": "26a0aad413b97645ef019bab13e1c83b8064bb308d0f2c35b305e3a53ee33f2c",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ca"
+    ],
+    "legacy_CLscore": 0.7612047791481018,
+    "new_PU_reference": 0.9996678776506626
+  },
+  {
+    "id": "qmof-ac235bb",
+    "group_id": "00c9519d81407b15902291735ea44e8f3487594eae8f384d10b8d9c54e9e7202",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Mo",
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6159435510635376,
+    "new_PU_reference": 0.9999088698271342
+  },
+  {
+    "id": "qmof-ac2a33a",
+    "group_id": "dae2bfb93613399f5e4916d089435aa382d143d0c6e3b4633e9ff310c8c957e7",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "K"
+    ],
+    "legacy_CLscore": 0.7975327372550964,
+    "new_PU_reference": 0.999993936756309
+  },
+  {
+    "id": "qmof-acb7f1c",
+    "group_id": "b29530c6010c9def8e42f420f20fa7114bdbf8af1cbed025165f9c6c8eca3330",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5352068543434143,
+    "new_PU_reference": 0.00026474556031975635
+  },
+  {
+    "id": "qmof-ad4a6de",
+    "group_id": "a5456d0ebb57f8bdd3232b2dc5556bbaad7aecd933f90897bb2f6b7bcb638606",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.42051687836647034,
+    "new_PU_reference": 4.991498921631533e-06
+  },
+  {
+    "id": "qmof-ad5034e",
+    "group_id": "dabec5ce8b45805c5591bf361bfc1afc3c765a53c69dc31885e2d21cabf34b10",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu",
+      "W"
+    ],
+    "legacy_CLscore": 0.6550605297088623,
+    "new_PU_reference": 0.9990057305241373
+  },
+  {
+    "id": "qmof-ad7387b",
+    "group_id": "1b7e5a17c34d49b5072603e5ffde15c11c54f036ee03fdef9f0028983d8733f5",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Li"
+    ],
+    "legacy_CLscore": 0.5165528655052185,
+    "new_PU_reference": 0.9998731083340506
+  },
+  {
+    "id": "qmof-ae25101",
+    "group_id": "e716f4a13a0f8f8dde48380cb00295fd2199a00f9494a6d00109659b2774ab7c",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.3831233084201813,
+    "new_PU_reference": 0.994728634343084
+  },
+  {
+    "id": "qmof-ae38f9c",
+    "group_id": "a24b974a41697f07b74d784e06ffd086b3f6d541cdfb81a787f8e5ecc8230452",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.3955777883529663,
+    "new_PU_reference": 0.00020120524339337103
+  },
+  {
+    "id": "qmof-ae6a4ef",
+    "group_id": "80c9d692247ed2aafe78a26e8533e8cf5c5ec5ac035d6c07aca2322ac7365a04",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Hg"
+    ],
+    "legacy_CLscore": 0.6233683228492737,
+    "new_PU_reference": 0.9998514266136332
+  },
+  {
+    "id": "qmof-aed4501",
+    "group_id": "679848f3be93430a2ac1624b133ad14291f5872c860c98a5ae00785ed9ee29b0",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.548827052116394,
+    "new_PU_reference": 0.04575465178661464
+  },
+  {
+    "id": "qmof-af71c28",
+    "group_id": "cb57cfbd9929ea1d1b7da298833bb2d49c3ba9ed7ed9a0421628adcbdfa8b9cd",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Sm"
+    ],
+    "legacy_CLscore": 0.5877417922019958,
+    "new_PU_reference": 0.9799752951147102
+  },
+  {
+    "id": "qmof-afbf6ca",
+    "group_id": "7cfaf9e62f87f2d563e05af79231798ad17c35bf0084f759844313a60e630c70",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ho"
+    ],
+    "legacy_CLscore": 0.625696063041687,
+    "new_PU_reference": 0.9999826040625321
+  },
+  {
+    "id": "qmof-afcc0ad",
+    "group_id": "c32209d90c54e07e799d9239f9ffe13bf9c3ae316f4195fdef74248760ca3148",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Mn"
+    ],
+    "legacy_CLscore": 0.6021097898483276,
+    "new_PU_reference": 0.9995549850860138
+  },
+  {
+    "id": "qmof-afcf17f",
+    "group_id": "2802482de20076cc47d602aea35fca031379255fa12cfa00d682a97fe7eb305a",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.7450695633888245,
+    "new_PU_reference": 0.07995113398499655
+  },
+  {
+    "id": "qmof-b050ede",
+    "group_id": "ee6a7731dc7c63218904df0ef3fdd8aa5e551f640f31ba1618d060e0d83860ff",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5955849885940552,
+    "new_PU_reference": 4.176942205029616e-05
+  },
+  {
+    "id": "qmof-b089614",
+    "group_id": "842c67a6a7c2491fa4fe13d8409c97eca31fe4e619088b246cc23b17754bdc27",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.25160253047943115,
+    "new_PU_reference": 1.8477448997277737e-06
+  },
+  {
+    "id": "qmof-b10bfd5",
+    "group_id": "49da10383d4a23b3d14ed6e5fde11c90a439f36466f8789217b1197a7457bf2e",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6178157329559326,
+    "new_PU_reference": 0.9549103126949752
+  },
+  {
+    "id": "qmof-b16a2c3",
+    "group_id": "b6b872d303d4bea8f9982f8af19c4165fa52c2c929f017244a517fa368f6d1e0",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Hg"
+    ],
+    "legacy_CLscore": 0.7349224090576172,
+    "new_PU_reference": 0.9998106132947323
+  },
+  {
+    "id": "qmof-b193d49",
+    "group_id": "b6eae4afa1eac0322186387a23d866bca26bdda6911b0551b68aa3bccdd3cc00",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Hf"
+    ],
+    "legacy_CLscore": 0.33382514119148254,
+    "new_PU_reference": 1.3546028952959042e-05
+  },
+  {
+    "id": "qmof-b1c4ebd",
+    "group_id": "d9cbb4e3b875d377fa1ab4eff64c167075a7105bb3380d333686114dbe49f053",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zr"
+    ],
+    "legacy_CLscore": 0.5047429800033569,
+    "new_PU_reference": 0.0002557261417370262
+  },
+  {
+    "id": "qmof-b2093eb",
+    "group_id": "94b177ad439a1e00f303d86a3d881b6cded3d59597fba796f5e1d8a66c61dac2",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Mn"
+    ],
+    "legacy_CLscore": 0.6583022475242615,
+    "new_PU_reference": 0.9999997906820018
+  },
+  {
+    "id": "qmof-b27390f",
+    "group_id": "23950497c0c41a241a34dd5745d0cf58294a69da939779f83365358274964fff",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6729114651679993,
+    "new_PU_reference": 0.9961728300717729
+  },
+  {
+    "id": "qmof-b28f911",
+    "group_id": "3130736adb6a95297e175ef30a50f894c26eaad2cbad6ca9bb6dae87da189c77",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.7205522656440735,
+    "new_PU_reference": 0.9659455128313361
+  },
+  {
+    "id": "qmof-b2f7f89",
+    "group_id": "222ff67cd65ce4936af27315375df7d2e7cb514a4800d032999cafbf30882432",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Mg"
+    ],
+    "legacy_CLscore": 0.4989698529243469,
+    "new_PU_reference": 0.007977675012441924
+  },
+  {
+    "id": "qmof-b2fa897",
+    "group_id": "e5e17e5429d545c3ce35ebd5aad764e392de056c2e9b95ee0210383996ca2ba4",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.3032049238681793,
+    "new_PU_reference": 0.0007887270891308941
+  },
+  {
+    "id": "qmof-b2fddf8",
+    "group_id": "ba790f373c378d052ba3a894a5cb9814ea5b81f993fe502d25eea2e0c68ea7c2",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Co"
+    ],
+    "legacy_CLscore": 0.626265823841095,
+    "new_PU_reference": 0.9999350467225279
+  },
+  {
+    "id": "qmof-b34b96a",
+    "group_id": "1e483759a78e19f25a91187a789c0fae8a3d1a847776432a77cf38654d2a5a56",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.8402057886123657,
+    "new_PU_reference": 0.999886720114857
+  },
+  {
+    "id": "qmof-b4a544a",
+    "group_id": "bfc1e12763273180edb8125aa877d3e7036dbc2839d6ede6cc3df630fbbbfc7a",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.42891553044319153,
+    "new_PU_reference": 0.0033550389843334583
+  },
+  {
+    "id": "qmof-b56b577",
+    "group_id": "394034b2d1fd470c020cc66b77c08d1dc22e5a4633498f8f177439b35c6d5cbf",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Gd"
+    ],
+    "legacy_CLscore": 0.6080911755561829,
+    "new_PU_reference": 0.9999601506389242
+  },
+  {
+    "id": "qmof-b586c9e",
+    "group_id": "12fcc877531078310586de8dfee4c07c43cf64b7710cce49f9afb30ab1604275",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.7227163910865784,
+    "new_PU_reference": 0.9971593714458885
+  },
+  {
+    "id": "qmof-b58de2b",
+    "group_id": "5d77041711aaf3da279bc8380e57732706f7cc835b86e2663addbcf4fce0dbff",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.42183002829551697,
+    "new_PU_reference": 1.5708755253798438e-05
+  },
+  {
+    "id": "qmof-b58e86f",
+    "group_id": "2f52d200043cc3f6be1b0549970d9decae1cd4a1c10dde19ca66551425394724",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6497330665588379,
+    "new_PU_reference": 0.00322587700540171
+  },
+  {
+    "id": "qmof-b5b7724",
+    "group_id": "66b419dc6bd2cf6eeb88b01959e6424a2a345033753b82a723a22947a2a08609",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zr"
+    ],
+    "legacy_CLscore": 0.46267586946487427,
+    "new_PU_reference": 3.816557012414288e-05
+  },
+  {
+    "id": "qmof-b6824df",
+    "group_id": "e2673839d1084a04de8454b2df9a5875a3c5f58d3e162d62b428d9eeb9631a47",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5403602123260498,
+    "new_PU_reference": 0.0001877151606708583
+  },
+  {
+    "id": "qmof-b6a1c15",
+    "group_id": "f840877f9afa5fb61e5b186ea0e0b28190660319591cbc7395ecfcd3e766c611",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.44844064116477966,
+    "new_PU_reference": 0.0012422169525342164
+  },
+  {
+    "id": "qmof-b70be0f",
+    "group_id": "0b3f5c1f5f3cefbaa49bca1a5478220b86da8b7683cef3a0a08f74c854453e60",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.6573810577392578,
+    "new_PU_reference": 0.999930754102371
+  },
+  {
+    "id": "qmof-b731939",
+    "group_id": "8111a98f37cd072593e93ad890360c0b597a173b0192af734339f93448d63bd9",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.48863232135772705,
+    "new_PU_reference": 0.5545263202186881
+  },
+  {
+    "id": "qmof-b74c4c7",
+    "group_id": "1eb519f81a92968f373145d0bb26fab2aa17bc8ee7ac56d0053d39a52fabe984",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4329754114151001,
+    "new_PU_reference": 0.0005093022411952174
+  },
+  {
+    "id": "qmof-b7c8ebb",
+    "group_id": "e716f4a13a0f8f8dde48380cb00295fd2199a00f9494a6d00109659b2774ab7c",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.5150365233421326,
+    "new_PU_reference": 0.9999964201978377
+  },
+  {
+    "id": "qmof-b7e8393",
+    "group_id": "f2dff845099b8ad03dcb59386f72b44ceccf35a47f311b2690511da333fe399c",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5364651083946228,
+    "new_PU_reference": 0.9917362669802129
+  },
+  {
+    "id": "qmof-b8332ed",
+    "group_id": "c4f4b1022656a6de5f963a1927713d629b15c9406e55bd5ad1a2318deb93d38a",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5873292088508606,
+    "new_PU_reference": 3.117588605508292e-09
+  },
+  {
+    "id": "qmof-b88d90e",
+    "group_id": "96ef17c5a4b2f665a8a0dfdf3394ffe2115ffe559248a2ddd301dcb08782d457",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Tb"
+    ],
+    "legacy_CLscore": 0.826040506362915,
+    "new_PU_reference": 0.9999999824786446
+  },
+  {
+    "id": "qmof-b998381",
+    "group_id": "b5cd00be67c47ba7941dfe9e8c868e56cff6b6c52f847a87619243d88674fdb7",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6055673360824585,
+    "new_PU_reference": 0.061406561668007224
+  },
+  {
+    "id": "qmof-ba0ebc2",
+    "group_id": "0918a982fa2cb5c2143902b1a6497cda62f02cfaf2ecdb355e80ac0bde0e341d",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.7274889349937439,
+    "new_PU_reference": 0.5587460269469203
+  },
+  {
+    "id": "qmof-ba113c1",
+    "group_id": "86b64c632e60c9aa94ecc3df6108bef39f8c2fd1002bc9423f08a571ac0b131b",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.5764417052268982,
+    "new_PU_reference": 0.9999878090240718
+  },
+  {
+    "id": "qmof-ba67bb7",
+    "group_id": "34e33a5e60f021db678e0b53f49484649148aac46abbe7d55f671a777a31bbdb",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5190346240997314,
+    "new_PU_reference": 0.01959702919896538
+  },
+  {
+    "id": "qmof-ba7e598",
+    "group_id": "2670b644a5116c6626fd7ac433162e8483500957f364e88ef734f5753df49620",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5338493585586548,
+    "new_PU_reference": 3.7425228700857475e-05
+  },
+  {
+    "id": "qmof-bab1656",
+    "group_id": "9f330634ef7362ef3d060fb655a0a26dd495f1327912bea85ce4efd395b3ca0f",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6861778497695923,
+    "new_PU_reference": 0.003739500562318389
+  },
+  {
+    "id": "qmof-bad3ee2",
+    "group_id": "d5b9d3aa7208c30d6f3aff466f64197e549ed1d928d718e5c5379e6b6150d4a7",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ni"
+    ],
+    "legacy_CLscore": 0.6926158666610718,
+    "new_PU_reference": 0.9999938350584812
+  },
+  {
+    "id": "qmof-bb9b649",
+    "group_id": "8f1a77c56372098e3a1f57b8edc83203eb6e9bb60a828434a1baa20e7b3d00ee",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4925577640533447,
+    "new_PU_reference": 0.010305466676897999
+  },
+  {
+    "id": "qmof-bbf6020",
+    "group_id": "255312910fc8af327e4d7732a5380e849c6d6a395359ef7a83dcb617e9bd5b7a",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.40927615761756897,
+    "new_PU_reference": 0.000773898794404803
+  },
+  {
+    "id": "qmof-bd9ffd3",
+    "group_id": "875539f41631dd16cd075b457c7a35df9432462494cbf7092c44c011dbecf5c2",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5374360084533691,
+    "new_PU_reference": 0.00029614276049153715
+  },
+  {
+    "id": "qmof-bdbf083",
+    "group_id": "7bbb21e1b3e60c4b4a99df470a15b390d65c0b32b520b423db807a59077b14ef",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.4736049771308899,
+    "new_PU_reference": 0.0003403699549001337
+  },
+  {
+    "id": "qmof-be19282",
+    "group_id": "1668f21e9bcd15788be9e08a7933cd23189702e5f611036b1cdfae84c67c86ba",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.46597421169281006,
+    "new_PU_reference": 3.793311261235467e-06
+  },
+  {
+    "id": "qmof-be80aaf",
+    "group_id": "c46ecbd76c1f216dac465bbedbd130203c599dcf658993f31042b82020addc83",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.7950572967529297,
+    "new_PU_reference": 0.9999999999999949
+  },
+  {
+    "id": "qmof-beae772",
+    "group_id": "988fff42962decaf53189ecbd79b471a53f7df264912cf0963de3e4c807ae643",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Co"
+    ],
+    "legacy_CLscore": 0.6969228386878967,
+    "new_PU_reference": 0.9999878173882321
+  },
+  {
+    "id": "qmof-bed947e",
+    "group_id": "2561275494a45cd8665ca7a7e15e396c93ca991eb9e33dd8fc17e743d0af0e6b",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6815258860588074,
+    "new_PU_reference": 0.04066641449863248
+  },
+  {
+    "id": "qmof-beeff21",
+    "group_id": "394034b2d1fd470c020cc66b77c08d1dc22e5a4633498f8f177439b35c6d5cbf",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Na"
+    ],
+    "legacy_CLscore": 0.7065888047218323,
+    "new_PU_reference": 0.9999976290927376
+  },
+  {
+    "id": "qmof-bf54995",
+    "group_id": "3bb9f36342ff1de38401845a2c11480f938825893a366ad2574f6779032ba5a9",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6123172640800476,
+    "new_PU_reference": 0.9936512191403454
+  },
+  {
+    "id": "qmof-bff657f",
+    "group_id": "332b13fe322d06f7305cf9ea0538ebafa899c6f41e17cc246522fed7247b74ec",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.39315465092658997,
+    "new_PU_reference": 0.00013230926993507564
+  },
+  {
+    "id": "qmof-c1c878e",
+    "group_id": "91e8582a15af30126374c47ea55068a4235148ca981c53949165ba4d6fc25769",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cs"
+    ],
+    "legacy_CLscore": 0.8381640911102295,
+    "new_PU_reference": 0.9999994263401706
+  },
+  {
+    "id": "qmof-c1f4bcc",
+    "group_id": "50ce674a8f4e797a8922f049f88c43618629db658dfca6d5cc89862275cb0cad",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.6548771858215332,
+    "new_PU_reference": 0.9999066362035574
+  },
+  {
+    "id": "qmof-c403bec",
+    "group_id": "0a97862d309b5ef7710e9d5da432f5a8d2ff46d3cc6bf50bb2833c4718a401d4",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4130377173423767,
+    "new_PU_reference": 1.4800778203752937e-05
+  },
+  {
+    "id": "qmof-c406647",
+    "group_id": "3a385377dd6b08145f59da57c57a067f8bba4e22245d09b3cb7d7bc1a49e0b1f",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4450860321521759,
+    "new_PU_reference": 0.0003437885181890301
+  },
+  {
+    "id": "qmof-c41e374",
+    "group_id": "242e850302060a39c05ddea24acf036c52d185a30cc483f3abb363feb31bf679",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.6014215350151062,
+    "new_PU_reference": 0.9999986239428477
+  },
+  {
+    "id": "qmof-c46a3ac",
+    "group_id": "37ce9fbb8be600c17472355fb78e2050062af27ac4004b466200056b13a385dd",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6363661289215088,
+    "new_PU_reference": 0.006113307137842357
+  },
+  {
+    "id": "qmof-c4b5b05",
+    "group_id": "001980770a1ca856fbd362e92dec5af4cf45ae575523740d40fbe8c790d64002",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ag",
+      "Pt"
+    ],
+    "legacy_CLscore": 0.7984692454338074,
+    "new_PU_reference": 0.9999796220190053
+  },
+  {
+    "id": "qmof-c4f5d69",
+    "group_id": "394034b2d1fd470c020cc66b77c08d1dc22e5a4633498f8f177439b35c6d5cbf",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6301074028015137,
+    "new_PU_reference": 0.9833468037745974
+  },
+  {
+    "id": "qmof-c59d505",
+    "group_id": "45cd3bda38cdc44d23adf4feb125cc27797f632ec588bb5288162b445097ea75",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.569782018661499,
+    "new_PU_reference": 0.9448216421664712
+  },
+  {
+    "id": "qmof-c5af396",
+    "group_id": "d30c3be3b358acba8c5f378a26ee7c56f1a65f7d0236b8f5afc7ee025b79a671",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4750352203845978,
+    "new_PU_reference": 0.0015702375309369614
+  },
+  {
+    "id": "qmof-c6160cd",
+    "group_id": "3ecb1a4ba2b81685dfeb0c28a7b21f4a97c2c5f7bf43dc02c9bc78ebe758cb35",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.45379894971847534,
+    "new_PU_reference": 0.009220176386043553
+  },
+  {
+    "id": "qmof-c61adfd",
+    "group_id": "366536b354a13dbeecc9a342994d1ab6c86b963cfa96c8d67732e930ca84e4d1",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "K"
+    ],
+    "legacy_CLscore": 0.8661316633224487,
+    "new_PU_reference": 0.9999922890218743
+  },
+  {
+    "id": "qmof-c620f0b",
+    "group_id": "71759b971b00f2fcab7eaa7c752a14d6cff71476d8796699a55006f68b4737c4",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.396553635597229,
+    "new_PU_reference": 0.0016828389593714036
+  },
+  {
+    "id": "qmof-c66194c",
+    "group_id": "b91856121c5a43df515680ed48fdfe9c843f0375791f7dad1e29d1be9715d07e",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5446012616157532,
+    "new_PU_reference": 1.7625662777724883e-07
+  },
+  {
+    "id": "qmof-c701205",
+    "group_id": "385502d81f8acdcc2c21bd6f3c163123d11fc0b33db8b2e2d9201ee632898b7d",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Co"
+    ],
+    "legacy_CLscore": 0.660676121711731,
+    "new_PU_reference": 0.9999974152071619
+  },
+  {
+    "id": "qmof-c786c29",
+    "group_id": "b6f0384b2c334b22af3d69119e935938691d0672a9bba53f631ece2a6bac9d5a",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.6068321466445923,
+    "new_PU_reference": 0.9999891001739815
+  },
+  {
+    "id": "qmof-c855c74",
+    "group_id": "3774e1d1436b5887977d89221ae010f0371d5215436b0811b130a0eacdbdfaf1",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.6126859784126282,
+    "new_PU_reference": 0.9999920566453612
+  },
+  {
+    "id": "qmof-c8756ec",
+    "group_id": "7f8e09ae47f6f5d12ddbfc7a4e24e2ea7fc54982dbf9d11dd8834a11575208d7",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Mo"
+    ],
+    "legacy_CLscore": 0.7912809252738953,
+    "new_PU_reference": 0.9999961604907338
+  },
+  {
+    "id": "qmof-c885572",
+    "group_id": "622197742d3860d8f08dbf1218c134fec176bec019a2ef7c4c596cceaf63d8cd",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Mn"
+    ],
+    "legacy_CLscore": 0.5280331969261169,
+    "new_PU_reference": 0.9990547473368218
+  },
+  {
+    "id": "qmof-c88dd82",
+    "group_id": "d67d1875beb13f1333842a232dc09a629e73295a7ff1fa0b14af9729dcf9bb08",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.6024373769760132,
+    "new_PU_reference": 0.9999994991908233
+  },
+  {
+    "id": "qmof-c8a1e89",
+    "group_id": "6388e9350771b831a7aa50efe96b3f2c677ec9607f7acaaab93ad2953bce50e7",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.6382437348365784,
+    "new_PU_reference": 0.9998942927040412
+  },
+  {
+    "id": "qmof-c933b3d",
+    "group_id": "14eebdf9132f96463be1a455257ae15432068030998cae06b1b691ec62bb56ee",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ag"
+    ],
+    "legacy_CLscore": 0.6412453651428223,
+    "new_PU_reference": 0.9995531930785578
+  },
+  {
+    "id": "qmof-c9fe829",
+    "group_id": "c2b1c260c8f2a283b855b23bf2ce0bdbf7edac99133df05ec3cd742245c8f2b5",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ag"
+    ],
+    "legacy_CLscore": 0.7129559516906738,
+    "new_PU_reference": 0.9999924324547245
+  },
+  {
+    "id": "qmof-cbc1066",
+    "group_id": "290a0c6a07ca0190f2ebb3341399f2e6ec885fbc8b313315147ebf063dfa88ea",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.576461136341095,
+    "new_PU_reference": 0.0008132627769825029
+  },
+  {
+    "id": "qmof-cbc7288",
+    "group_id": "45ebf2de3168b3d94738c2d6d27f11f06051f17204361733767a903dacebef3b",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Yb"
+    ],
+    "legacy_CLscore": 0.7302666306495667,
+    "new_PU_reference": 0.9999978488856541
+  },
+  {
+    "id": "qmof-cc1705b",
+    "group_id": "b8ef404e5ef6f778e0672398d0e8326d3783a3ebfb98e3a55c80ed579bf52667",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.6470418572425842,
+    "new_PU_reference": 0.9999222564355694
+  },
+  {
+    "id": "qmof-ccec7e9",
+    "group_id": "82c0eae6741e688e1e475e1ad77eca6d540b2d18b1a16eaed138f4bfe1ef06b4",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ag"
+    ],
+    "legacy_CLscore": 0.6518876552581787,
+    "new_PU_reference": 0.99657613743268
+  },
+  {
+    "id": "qmof-cdc2b7e",
+    "group_id": "2692d8cc37df49d0dbb78ac827eed3a776ed3723917697fb3a9c83119934e299",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Co"
+    ],
+    "legacy_CLscore": 0.8210163712501526,
+    "new_PU_reference": 0.9999982702477543
+  },
+  {
+    "id": "qmof-ce2ef43",
+    "group_id": "652086ccdd685a99f7ad123b24d8576630d447c8cbd380dce80aa00f16a4abe2",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.4865570068359375,
+    "new_PU_reference": 1.1201121303400518e-05
+  },
+  {
+    "id": "qmof-ce62a93",
+    "group_id": "1de74969ae00b025890e41402b630126ce0e9dc6b67a97c601ff0474de0552de",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "K"
+    ],
+    "legacy_CLscore": 0.723772406578064,
+    "new_PU_reference": 0.9999952419665692
+  },
+  {
+    "id": "qmof-cf362bb",
+    "group_id": "b9c25256bb35de4224972d2e2fb55f4ca680d597aa020137e6ecfed0f5efeaae",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu",
+      "Er"
+    ],
+    "legacy_CLscore": 0.6399518251419067,
+    "new_PU_reference": 0.9999988292979533
+  },
+  {
+    "id": "qmof-cf374fe",
+    "group_id": "ec23632323d711c9d58b2ca2354a0d503daefd1ef4c379b03e6b19ec4ecedbfc",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4458463788032532,
+    "new_PU_reference": 0.001968774911357517
+  },
+  {
+    "id": "qmof-cf6747d",
+    "group_id": "0b74e3d4e83a8cf9aa7f0cd1d8bf3a75b4431d1880788fda68b9842211b23d7c",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5363503694534302,
+    "new_PU_reference": 2.4437778173125086e-05
+  },
+  {
+    "id": "qmof-cfc7cec",
+    "group_id": "4de191e3010883e4a7ac21522bb1a9b79667b01262360f8912f16d7b34775c7f",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.549841582775116,
+    "new_PU_reference": 0.5239240442955133
+  },
+  {
+    "id": "qmof-d208280",
+    "group_id": "a9b59719819a7545d2248d65706d7abdf21b55b4b738a795e4317eaf179fc6f2",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.42449772357940674,
+    "new_PU_reference": 6.86664444333625e-11
+  },
+  {
+    "id": "qmof-d270b21",
+    "group_id": "8ccf2aafae537f7846cab550de112e401980545276bfd6221432811f5ea65137",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ni",
+      "V"
+    ],
+    "legacy_CLscore": 0.7340477705001831,
+    "new_PU_reference": 0.9999978827721514
+  },
+  {
+    "id": "qmof-d2f5497",
+    "group_id": "42dd0d4781b0fa11b1c735ceb107f8f9afbfe65539a33bf2c35cc6da147b6052",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.3919811248779297,
+    "new_PU_reference": 0.9928304725653126
+  },
+  {
+    "id": "qmof-d2fbf4b",
+    "group_id": "e3f6a6a01d5de85a6d90d9f99d7aae15119486d4576015a9fc6d37df08443e2c",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ho"
+    ],
+    "legacy_CLscore": 0.7760667204856873,
+    "new_PU_reference": 0.9999956340333073
+  },
+  {
+    "id": "qmof-d32c5b6",
+    "group_id": "6a7d5fa22dde31a0feb8c47c26cdf2f975056fa9d53c22268f2241852fa45f07",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.667712390422821,
+    "new_PU_reference": 0.005700978853089637
+  },
+  {
+    "id": "qmof-d378af7",
+    "group_id": "7e91253b98b1100c150f9437e1427b136b7cee6eaa9a983e9002e3d7201e83e0",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5723827481269836,
+    "new_PU_reference": 0.00045990389504620995
+  },
+  {
+    "id": "qmof-d4ba604",
+    "group_id": "cf258090e9afaf24c85bd2b14dcfac7e5a7172e54354139a53c3c85307ed2c89",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.33994629979133606,
+    "new_PU_reference": 1.564124414600855e-06
+  },
+  {
+    "id": "qmof-d51ba98",
+    "group_id": "c4be9633a554ac26d1099656182e3c4bdf029646e1cb3861c0b046aa07cb1a20",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.9069110751152039,
+    "new_PU_reference": 0.9971053949396368
+  },
+  {
+    "id": "qmof-d6992f4",
+    "group_id": "b7b4d8450b303735f3ab565229e107ab551f027227530ce4ae7a22ace219ae1d",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Li"
+    ],
+    "legacy_CLscore": 0.642486572265625,
+    "new_PU_reference": 0.999951995845628
+  },
+  {
+    "id": "qmof-d69dd6c",
+    "group_id": "a288865814d58b299bd3b272d6ef06e89458b273e04e6907adc3dc6c0915653c",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Sr"
+    ],
+    "legacy_CLscore": 0.7430581450462341,
+    "new_PU_reference": 0.9993902778243878
+  },
+  {
+    "id": "qmof-d6e9742",
+    "group_id": "05357d72227d145d10dd005c4722c53a64a75d4c162d4121a84056dfc039e780",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Co"
+    ],
+    "legacy_CLscore": 0.665016770362854,
+    "new_PU_reference": 0.9998512818785317
+  },
+  {
+    "id": "qmof-d83a3a6",
+    "group_id": "7f8e09ae47f6f5d12ddbfc7a4e24e2ea7fc54982dbf9d11dd8834a11575208d7",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.6244179010391235,
+    "new_PU_reference": 0.9999822859490362
+  },
+  {
+    "id": "qmof-d8e78b2",
+    "group_id": "60acffa7f1c4ff3729d60a2cfb21f9216d0eb69c17c1ef1be92dd0e9c527588e",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5582733750343323,
+    "new_PU_reference": 5.807786544849414e-05
+  },
+  {
+    "id": "qmof-d8e9e49",
+    "group_id": "c0874a4bd9713e6ec811efdb26a23657d65fcc79c6b80eafd240059e1f68e6d6",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.4527979791164398,
+    "new_PU_reference": 0.030597497975451294
+  },
+  {
+    "id": "qmof-d8f54c1",
+    "group_id": "c7ef1383431dbd6e882daec5dfbf4bff7b95cc4aaccbda37266cc2cdeed2439d",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Au",
+      "Na"
+    ],
+    "legacy_CLscore": 0.7970916628837585,
+    "new_PU_reference": 0.9999840101334618
+  },
+  {
+    "id": "qmof-d971cd4",
+    "group_id": "d4b62c6bfaf29eab52275eab6ba2a4a0228a8929b1f23b30d5856472a5190e63",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.6738226413726807,
+    "new_PU_reference": 0.9999999993400759
+  },
+  {
+    "id": "qmof-da6fcce",
+    "group_id": "b702b908003bd4e5ae3a498dd271a18de4577f12d8aa048bdaf7f7d9dcc23d63",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.38566985726356506,
+    "new_PU_reference": 2.837321338873751e-07
+  },
+  {
+    "id": "qmof-dac0019",
+    "group_id": "3f41fb0289fad5ce3ccd004e47102ed1c29f597aae8952ed127bcba5f1f9e312",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.7312949299812317,
+    "new_PU_reference": 7.790881628318457e-05
+  },
+  {
+    "id": "qmof-dba0d38",
+    "group_id": "b6c400cc21e23fb625c441b70436efaed94e4166bfbe9cd5304ce444548b8be9",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5333346724510193,
+    "new_PU_reference": 0.002028244112442681
+  },
+  {
+    "id": "qmof-dc2251f",
+    "group_id": "5530d2761662eaa01989c341deef4739a0a702752e7444f190706a464b9e5e20",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.42969855666160583,
+    "new_PU_reference": 7.630552169358081e-06
+  },
+  {
+    "id": "qmof-dc65042",
+    "group_id": "38d97741229504aca3ea39923fc5c4036483451b4520a93ee152d91a313ef102",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Li"
+    ],
+    "legacy_CLscore": 0.618969738483429,
+    "new_PU_reference": 0.9991709131400578
+  },
+  {
+    "id": "qmof-dd09d8f",
+    "group_id": "0b181aa9ee9f97a02e6efeb79ad514b0ed5f63b857389bfe2553b479abae91bf",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ag"
+    ],
+    "legacy_CLscore": 0.7063279151916504,
+    "new_PU_reference": 0.9999844819673819
+  },
+  {
+    "id": "qmof-dd61915",
+    "group_id": "72849a1564e622df69207730b2cb0aab6520c4874d73d8d64e88d8c89b2c7114",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.602671205997467,
+    "new_PU_reference": 0.9966623511776107
+  },
+  {
+    "id": "qmof-dda1f10",
+    "group_id": "8c05894d5dc2bde2018dfe8e2b4c81926137f1919d6d0d10599c8045e51b4fdf",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4455527365207672,
+    "new_PU_reference": 0.004892534164956365
+  },
+  {
+    "id": "qmof-ddefcdc",
+    "group_id": "e0304ae627d3498d46271567a81b229d3e6a35d2dc38ea95929ae909e7f332bf",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5948504209518433,
+    "new_PU_reference": 8.817868839447509e-05
+  },
+  {
+    "id": "qmof-dee632b",
+    "group_id": "567e7e3e9b454c355c4bdebf35487802c095e57c3ef9326f7a76290dbb8259e6",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.8595768213272095,
+    "new_PU_reference": 0.9999933063411589
+  },
+  {
+    "id": "qmof-def2fe1",
+    "group_id": "e7951be1b8d039caec8482daca93a70aed8fafdf2b05331b9fc0401fbf618f9e",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5271973013877869,
+    "new_PU_reference": 0.0003271091657475617
+  },
+  {
+    "id": "qmof-e0c11b0",
+    "group_id": "34c2e2702a84cd1fff067d7908ee27976f105893779a1c219ec65b14f7f4e64d",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5782949924468994,
+    "new_PU_reference": 0.9959149924392877
+  },
+  {
+    "id": "qmof-e0c96d6",
+    "group_id": "50db5fe67a58e5635a2afff6a78c4b9ea1b62b7cbf9b3990637094a1bb057da7",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.6341079473495483,
+    "new_PU_reference": 0.9999999984921311
+  },
+  {
+    "id": "qmof-e0d492d",
+    "group_id": "1a308cf8ead9efb17951041624f068604646cb56d21b9129f19dab011d1b3c19",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5251219272613525,
+    "new_PU_reference": 0.0007194587381864907
+  },
+  {
+    "id": "qmof-e188b1a",
+    "group_id": "429cba7b8be11926f7bc1e079548b978a76cd36a36175672aa0aa71b06edf95b",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5511168241500854,
+    "new_PU_reference": 0.0029789124986486283
+  },
+  {
+    "id": "qmof-e21e341",
+    "group_id": "a7086cee254dbf4ad2795c2eadac2fc89a427fafad5bf83f947e57cafe9a73cd",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ag"
+    ],
+    "legacy_CLscore": 0.8104049563407898,
+    "new_PU_reference": 0.9999989318475012
+  },
+  {
+    "id": "qmof-e300fed",
+    "group_id": "fc8fd73d54317f0b801405cf7aa5aba830bc20b986173bc80086a83ab25f20d2",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5546026825904846,
+    "new_PU_reference": 0.05215952626738058
+  },
+  {
+    "id": "qmof-e3a2152",
+    "group_id": "c30f466f63ad9be8ad398f2f6a7630ee3d74941f3068da42b589496946621afb",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4942941963672638,
+    "new_PU_reference": 0.009810921233011869
+  },
+  {
+    "id": "qmof-e3a50a7",
+    "group_id": "832cfea7930714cd294760f0c58c9be29e07b5f6244b63a0b91249a6e2d768a8",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4661819040775299,
+    "new_PU_reference": 1.955894773834625e-05
+  },
+  {
+    "id": "qmof-e4c44a2",
+    "group_id": "f7efbaca77cad8e208ef22a43d22794d0172b10ce05d115381e9165f4c396565",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Li"
+    ],
+    "legacy_CLscore": 0.9369537830352783,
+    "new_PU_reference": 0.9999996255916569
+  },
+  {
+    "id": "qmof-e5121a9",
+    "group_id": "7f8e09ae47f6f5d12ddbfc7a4e24e2ea7fc54982dbf9d11dd8834a11575208d7",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.545427143573761,
+    "new_PU_reference": 0.009451835114481775
+  },
+  {
+    "id": "qmof-e5a5a08",
+    "group_id": "3b132b91b84ce4d009944917e2cb385659de3406b2a73df7e16eb2cc89ccb6fb",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.291490763425827,
+    "new_PU_reference": 2.068455592679379e-05
+  },
+  {
+    "id": "qmof-e62185c",
+    "group_id": "c975f3e6a0bcb58eaef3dc1d6592dfb0b895dacb081b91b65d57fb3679e5bbe0",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5111058950424194,
+    "new_PU_reference": 0.003267946021629786
+  },
+  {
+    "id": "qmof-e7c85fd",
+    "group_id": "de3cd3cb191d03bba15342affc960f5049b8b716271d6ae57ef20ff81b2deb64",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.3632480204105377,
+    "new_PU_reference": 9.78046347946281e-06
+  },
+  {
+    "id": "qmof-e80e344",
+    "group_id": "f13e47c2c57f34e04632b2d67b5314c627e3496ce55465b0fb1118138367ab04",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zr"
+    ],
+    "legacy_CLscore": 0.26822230219841003,
+    "new_PU_reference": 8.862816775698897e-09
+  },
+  {
+    "id": "qmof-e843058",
+    "group_id": "86d8e2f99ef4cc765ccb579aeb3a628523cac44de8d7834f387a47f5ee544edb",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.7476217150688171,
+    "new_PU_reference": 0.9976241553329257
+  },
+  {
+    "id": "qmof-e86fcce",
+    "group_id": "5b0ca9d4922461439cf1bc6133d355b2f18c4aa2b42c3b8f853d68d0f7fe53a3",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5100808143615723,
+    "new_PU_reference": 0.0031497954790098803
+  },
+  {
+    "id": "qmof-e8a6a82",
+    "group_id": "0731f1a28c4b68ac095729626823d7b7da394d9e5c91e7d21be26c2c4b605560",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ni"
+    ],
+    "legacy_CLscore": 0.581860363483429,
+    "new_PU_reference": 0.9994772769858554
+  },
+  {
+    "id": "qmof-e91143e",
+    "group_id": "947b6cb4613f23c7e99baaadff4df24a265f80750e6050ab765e75a3e1c0b41b",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.280221164226532,
+    "new_PU_reference": 1.0964201937790796e-07
+  },
+  {
+    "id": "qmof-e92571c",
+    "group_id": "fc1fe636e306408abedaa76d0bd03176defcfa9b83bdbb41c80b62e46cad667e",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5651913285255432,
+    "new_PU_reference": 0.0009481173945107078
+  },
+  {
+    "id": "qmof-e9a4825",
+    "group_id": "250d55add362df341fab52b20a54d1d166f0c51574797f07a88ef7ac6a1c774b",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.5995661616325378,
+    "new_PU_reference": 0.9999923029164897
+  },
+  {
+    "id": "qmof-ea299cb",
+    "group_id": "f4e6386d08735e842d2477ff5847e2997e36c3877166ce94fe9180372d8dfc6e",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5009742975234985,
+    "new_PU_reference": 1.4543818697594599e-06
+  },
+  {
+    "id": "qmof-ea46652",
+    "group_id": "dae2bfb93613399f5e4916d089435aa382d143d0c6e3b4633e9ff310c8c957e7",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.7244399189949036,
+    "new_PU_reference": 0.9999999959550945
+  },
+  {
+    "id": "qmof-ea6eb95",
+    "group_id": "3075bbaaa2f4e922ff3f485f99509899eae7a6caee0e7942534ef6e0192157b1",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.4548625648021698,
+    "new_PU_reference": 0.0001538414009666996
+  },
+  {
+    "id": "qmof-eb442dd",
+    "group_id": "bb71fc4dfb4c93dac8e95020bd5024cb3c5d83ac0ab16e58cf7a50f606b34695",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.630811333656311,
+    "new_PU_reference": 1.783568529795049e-06
+  },
+  {
+    "id": "qmof-ec8cd79",
+    "group_id": "8a1a9e8013572a70ef08392f178651c180d76592a8e2b57d50de6a920efe47f7",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5215370059013367,
+    "new_PU_reference": 0.6023278636265975
+  },
+  {
+    "id": "qmof-ed704a0",
+    "group_id": "08a80f096cca0fac94aced64cc0898cfcc9e331cdee219a72d652fe0ee3ffa8a",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5055150389671326,
+    "new_PU_reference": 0.00034372543874750834
+  },
+  {
+    "id": "qmof-ee3dca8",
+    "group_id": "2c690941ac8d7e4496cda0f85229cd3648a861a323c2a5e01b488c665bab670a",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4465833008289337,
+    "new_PU_reference": 0.0064833281949421345
+  },
+  {
+    "id": "qmof-ef3bfd6",
+    "group_id": "5f0244b68e425402e20459ad89f4999a6777dba97c76a2f3458af2c3f99a8e83",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.5213636755943298,
+    "new_PU_reference": 7.378802237989615e-05
+  },
+  {
+    "id": "qmof-f05d7d8",
+    "group_id": "715a439becc31b5ed0a898b71736b315849e42bdfb8de7ebabd1b151681aa09c",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ag"
+    ],
+    "legacy_CLscore": 0.7089388370513916,
+    "new_PU_reference": 0.9999936939559484
+  },
+  {
+    "id": "qmof-f0dd762",
+    "group_id": "7f8e09ae47f6f5d12ddbfc7a4e24e2ea7fc54982dbf9d11dd8834a11575208d7",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.7617214322090149,
+    "new_PU_reference": 0.9999979778368424
+  },
+  {
+    "id": "qmof-f10c991",
+    "group_id": "08e66a5f39150ff4eb25dc3d76e34a53a53f83116896393c0cdd65d8c32956ed",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.728373646736145,
+    "new_PU_reference": 0.9998922194252853
+  },
+  {
+    "id": "qmof-f1859dd",
+    "group_id": "9525afa6255ad5071b036e9bfcedd1d6259d21664ba4a7b9f2b2e64230a852d6",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.3353174328804016,
+    "new_PU_reference": 0.0014500395907457875
+  },
+  {
+    "id": "qmof-f199ab9",
+    "group_id": "7b33440c65e80e289fbda67d334e42e45c842f314662d2a329c9a591d46f3f62",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.3815334737300873,
+    "new_PU_reference": 0.0001346113830582896
+  },
+  {
+    "id": "qmof-f22a7c6",
+    "group_id": "f6df45e9fcb1ba9b6a0088b220aa210e2ffc65ee15aedf09e2a391711151fd6b",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.4925892651081085,
+    "new_PU_reference": 1.3917369894595147e-05
+  },
+  {
+    "id": "qmof-f23efa9",
+    "group_id": "146a6e97a690d3d19f12c4ff89684c7ee23899b12f649ddd25213ebbed1bd231",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.41937342286109924,
+    "new_PU_reference": 1.4395749977658368e-06
+  },
+  {
+    "id": "qmof-f271b0a",
+    "group_id": "b1d4f228543d961b96ac7015195b1bf32d1f41b6fa9917e49fcaa0629aef8597",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.7067080736160278,
+    "new_PU_reference": 0.999940109458105
+  },
+  {
+    "id": "qmof-f2c9734",
+    "group_id": "fd2b9628b17ae615d85d6ac326cfc9a444243ff37e9e130c88e17987a3abed37",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5657859444618225,
+    "new_PU_reference": 0.9589344432600645
+  },
+  {
+    "id": "qmof-f2dcc8e",
+    "group_id": "fe01ccbf0f41c55e2b0c1da230ae6f3dbdc5015b7c078bc82e8dd8cc21d8d6d4",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6055780053138733,
+    "new_PU_reference": 0.03129482114831779
+  },
+  {
+    "id": "qmof-f405a54",
+    "group_id": "4bc665c56ef507251de0308978e090c087f60d2fff1be25bd9ec8c61c002c976",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.6634719967842102,
+    "new_PU_reference": 0.9999986097725205
+  },
+  {
+    "id": "qmof-f47bb14",
+    "group_id": "5dc183546779d3c1fc1ba189902dc7871bc043e5fec8c3d953424b3c1f90b6c9",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ca"
+    ],
+    "legacy_CLscore": 0.8121911883354187,
+    "new_PU_reference": 0.9999980172644811
+  },
+  {
+    "id": "qmof-f48c65c",
+    "group_id": "b7582682fd84bf2de8e1a84c15f2bc7923aa1b8ee866be0e15d7149d395ce23d",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.4295610785484314,
+    "new_PU_reference": 0.06108904992506967
+  },
+  {
+    "id": "qmof-f5294b2",
+    "group_id": "4f0e8daa3bc1d4c9d6c43b801eb924e2052361ab37b597e3cd88fbade314fe32",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4242214560508728,
+    "new_PU_reference": 0.00013485011008340943
+  },
+  {
+    "id": "qmof-f52bc6e",
+    "group_id": "21d6d0a0ad564450171ffc42c34911ae40f85b7a226de0a929a2eb296cf02c3f",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5990151166915894,
+    "new_PU_reference": 0.9992281308109647
+  },
+  {
+    "id": "qmof-f58091b",
+    "group_id": "e616cf01bd68b43e40e33ff0b658e5d6fb3e693a421eae1b67f7e814c770dafe",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.6687799096107483,
+    "new_PU_reference": 0.9919868256513251
+  },
+  {
+    "id": "qmof-f5af2da",
+    "group_id": "a9d7377a5e2a6764feeeef4a5c91293e8adca3c21f2b1066a3cf621996b43cc9",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5994629859924316,
+    "new_PU_reference": 0.03238205945653992
+  },
+  {
+    "id": "qmof-f5b7d36",
+    "group_id": "8d8a7e73a58b3da811830fe45e6f51c65cb5966870dd739b1a47b2612cb5d42f",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.4933699667453766,
+    "new_PU_reference": 8.101575952770754e-05
+  },
+  {
+    "id": "qmof-f69b853",
+    "group_id": "8152a9ffc550050b8ce9db1d8b6f291f56842dfd96c84dcce0323e958f021d3c",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "K"
+    ],
+    "legacy_CLscore": 0.6808657646179199,
+    "new_PU_reference": 0.9999993281163768
+  },
+  {
+    "id": "qmof-f765634",
+    "group_id": "1cee94a739ef304e01a4c45dfdd470d7fbce962176396e47eddddd5cf5dcdcba",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ni"
+    ],
+    "legacy_CLscore": 0.722577691078186,
+    "new_PU_reference": 0.9939662944568468
+  },
+  {
+    "id": "qmof-f804647",
+    "group_id": "16d823ca5748d6ea5bbdd01377f1e2a7eabbea7ea14daf00eb3857f261b5449c",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.32273295521736145,
+    "new_PU_reference": 7.886296005418551e-07
+  },
+  {
+    "id": "qmof-f856f2c",
+    "group_id": "aaadbe6360a4cef65984b9b0f4a62cee629c41a26842be22612c0f8e44aa2b0e",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.22822822630405426,
+    "new_PU_reference": 4.737204327553324e-06
+  },
+  {
+    "id": "qmof-f934fdc",
+    "group_id": "43b134fd309c40cd38238e5bf59c93708e290be7d628b1af55e4a249038ae09a",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "K"
+    ],
+    "legacy_CLscore": 0.8889121413230896,
+    "new_PU_reference": 0.9999998552591162
+  },
+  {
+    "id": "qmof-f936989",
+    "group_id": "05c74a4a579b6a3180c09dcbf2ff3d836ab7d14c172f6fed087d13cc0b3efb5f",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5753545165061951,
+    "new_PU_reference": 0.9771088429226714
+  },
+  {
+    "id": "qmof-f995bd9",
+    "group_id": "988fff42962decaf53189ecbd79b471a53f7df264912cf0963de3e4c807ae643",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cd"
+    ],
+    "legacy_CLscore": 0.616708517074585,
+    "new_PU_reference": 0.9999962208562919
+  },
+  {
+    "id": "qmof-f9dbc15",
+    "group_id": "8e3939310a517da69b2428133c6847eac7e7c0bf5112093a252841cdb556dde2",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4170171022415161,
+    "new_PU_reference": 0.09303559140085313
+  },
+  {
+    "id": "qmof-fa0fb1d",
+    "group_id": "3c19761e9101ff77bf65540d3974997aaf0f3ab53e4ed5de883dccc58d2c08b1",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.5588892698287964,
+    "new_PU_reference": 0.0003485720873331893
+  },
+  {
+    "id": "qmof-fb16de9",
+    "group_id": "5031703591a94867d1166dfb4e25e267d8659770d0de5d598d95c600aa1cc0d4",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu",
+      "Mo"
+    ],
+    "legacy_CLscore": 0.5585799217224121,
+    "new_PU_reference": 0.9999779233234137
+  },
+  {
+    "id": "qmof-fb59727",
+    "group_id": "90dcc85783a7862e13793a299debb6090113941b824b193bc8614fa670c4e4e0",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.7030228972434998,
+    "new_PU_reference": 0.9999535390786843
+  },
+  {
+    "id": "qmof-fd13d81",
+    "group_id": "2844c831eba4f8ba01c5d244f02fb38609d636b9af767a93de73e27d88fc4dc8",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "U"
+    ],
+    "legacy_CLscore": 0.6871835589408875,
+    "new_PU_reference": 0.9999994209791983
+  },
+  {
+    "id": "qmof-fd44160",
+    "group_id": "753a0d6083d2e6ab5f673a045ae1fda13860053287b4077b19ac1fa2bb5e4836",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.43158888816833496,
+    "new_PU_reference": 0.0029278823498319942
+  },
+  {
+    "id": "qmof-fd6b02c",
+    "group_id": "27fa286b76cead834a5b06388baf0fc0392cd1b38f6450acf7c30a772d0c5780",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Hg"
+    ],
+    "legacy_CLscore": 0.6497483253479004,
+    "new_PU_reference": 0.9998025469755595
+  },
+  {
+    "id": "qmof-fda4509",
+    "group_id": "3bfe674d047ed6e49a9b083fe2cdef068c824c3d7e8c8598716d2d114ecdf013",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Cu"
+    ],
+    "legacy_CLscore": 0.6903226971626282,
+    "new_PU_reference": 0.9999961626864101
+  },
+  {
+    "id": "qmof-fead38a",
+    "group_id": "d0d3b83cfd2df85c56cfc06c4ca1a29d6d261549937b96b7ef50680de112fad2",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.40845194458961487,
+    "new_PU_reference": 0.0012241580959470783
+  },
+  {
+    "id": "qmof-fed56cc",
+    "group_id": "db1891a273022c9b094869c804c50fbffd0e6ad76beafd56a4ab68ae363d6561",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Al"
+    ],
+    "legacy_CLscore": 0.587748646736145,
+    "new_PU_reference": 0.0020840283663579456
+  },
+  {
+    "id": "qmof-feeca2a",
+    "group_id": "1423fa8ac6534529941e35908f3eacc5a82504c301ca09bdf1f9279af19036da",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Mn"
+    ],
+    "legacy_CLscore": 0.6161925792694092,
+    "new_PU_reference": 0.991829900005599
+  },
+  {
+    "id": "qmof-ff83ea3",
+    "group_id": "e50c16bac45114bf184de783d35971f6ce8bb8f0d9154811b581ff8bb87d2c4d",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Ag"
+    ],
+    "legacy_CLscore": 0.6554102897644043,
+    "new_PU_reference": 0.999985716351382
+  },
+  {
+    "id": "qmof-fff4e91",
+    "group_id": "1a308cf8ead9efb17951041624f068604646cb56d21b9129f19dab011d1b3c19",
+    "observed_label": 1,
+    "source": "QMOF_P",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.638294517993927,
+    "new_PU_reference": 0.9438656149024937
+  },
+  {
+    "id": "qmof-fffd0e2",
+    "group_id": "9bf3899c490963ad1a92158288b969c2225020dea41aa693ee57af437cd710f2",
+    "observed_label": 0,
+    "source": "QMOF_U",
+    "metals": [
+      "Zn"
+    ],
+    "legacy_CLscore": 0.4488493800163269,
+    "new_PU_reference": 0.010418626811151495
+  }
+]

@@ -1,0 +1,8025 @@
+{
+  "scope": "Frozen original CatBoost outputs on training vectors only; numerical reconstruction check, not accuracy evaluation",
+  "records": [
+    {
+      "id": "EZABEN_clean",
+      "catboost_C": 388.9662941574964
+    },
+    {
+      "id": "MOFKUO_clean",
+      "catboost_C": 319.37497286346354
+    },
+    {
+      "id": "VIXTUT_clean",
+      "catboost_C": 265.4987067460172
+    },
+    {
+      "id": "PUGFII_clean",
+      "catboost_C": 418.83541759645084
+    },
+    {
+      "id": "ELERIX_clean",
+      "catboost_C": 363.2077765201242
+    },
+    {
+      "id": "YONNAR_clean",
+      "catboost_C": 407.07580267768816
+    },
+    {
+      "id": "YARKOT_clean",
+      "catboost_C": 363.0136201438038
+    },
+    {
+      "id": "VOGPEO_clean",
+      "catboost_C": 283.4808184014197
+    },
+    {
+      "id": "TONLOY_clean",
+      "catboost_C": 314.6847363621052
+    },
+    {
+      "id": "FATVOM_clean",
+      "catboost_C": 270.85665886653527
+    },
+    {
+      "id": "HOWQOA_clean",
+      "catboost_C": 297.37042755687264
+    },
+    {
+      "id": "AJINOY_clean",
+      "catboost_C": 247.42267847921912
+    },
+    {
+      "id": "SANHOH_clean",
+      "catboost_C": 420.86209147751066
+    },
+    {
+      "id": "KUNSUJ_clean",
+      "catboost_C": 404.50733344333855
+    },
+    {
+      "id": "MARJAQ_clean",
+      "catboost_C": 339.60028770452845
+    },
+    {
+      "id": "HUNFON_clean",
+      "catboost_C": 378.88456382253986
+    },
+    {
+      "id": "SIRBIG06_clean",
+      "catboost_C": 402.8208342781481
+    },
+    {
+      "id": "ZIJVOF01_clean",
+      "catboost_C": 303.31957665686383
+    },
+    {
+      "id": "AROFAP_clean",
+      "catboost_C": 367.5160835751018
+    },
+    {
+      "id": "GIYTAK_clean",
+      "catboost_C": 304.1535431827351
+    },
+    {
+      "id": "GULWIU_clean",
+      "catboost_C": 285.31663180034616
+    },
+    {
+      "id": "BUKRUW02_clean",
+      "catboost_C": 362.3239620608573
+    },
+    {
+      "id": "KEVWUF_clean",
+      "catboost_C": 449.3289145749486
+    },
+    {
+      "id": "FURREQ_clean",
+      "catboost_C": 192.08601888711271
+    },
+    {
+      "id": "UJUPUM_clean",
+      "catboost_C": 216.91147146496564
+    },
+    {
+      "id": "BIBXOB_clean",
+      "catboost_C": 302.20937187711417
+    },
+    {
+      "id": "RUFMUA01_clean",
+      "catboost_C": 501.51410373031854
+    },
+    {
+      "id": "KIYJAF_clean",
+      "catboost_C": 323.21439459050316
+    },
+    {
+      "id": "QULMIU_clean",
+      "catboost_C": 376.6922931511453
+    },
+    {
+      "id": "DOPHUN_clean",
+      "catboost_C": 230.32891380283337
+    },
+    {
+      "id": "YUKTUU_clean",
+      "catboost_C": 272.19727308448046
+    },
+    {
+      "id": "KUMGOQ_clean",
+      "catboost_C": 356.93506987809286
+    },
+    {
+      "id": "TATYUL_clean",
+      "catboost_C": 172.76311759052476
+    },
+    {
+      "id": "KOJTOU_clean",
+      "catboost_C": 378.2427948564382
+    },
+    {
+      "id": "NEYJIM_clean",
+      "catboost_C": 225.10548615250593
+    },
+    {
+      "id": "QIQZIB_clean",
+      "catboost_C": 255.94807693485717
+    },
+    {
+      "id": "HOBGIP_clean",
+      "catboost_C": 328.8265361858764
+    },
+    {
+      "id": "OJICUG_clean",
+      "catboost_C": 495.2373994545261
+    },
+    {
+      "id": "WUWQEL_clean",
+      "catboost_C": 317.4912073879477
+    },
+    {
+      "id": "FUSQUH_clean",
+      "catboost_C": 389.9772296246946
+    },
+    {
+      "id": "KOSJOT_clean",
+      "catboost_C": 253.02624187619992
+    },
+    {
+      "id": "DUYROF_clean",
+      "catboost_C": 405.2100559211517
+    },
+    {
+      "id": "BUSQUC_clean",
+      "catboost_C": 302.96272750766354
+    },
+    {
+      "id": "PEJNUP_clean",
+      "catboost_C": 380.17671261851405
+    },
+    {
+      "id": "RUBDUP_clean",
+      "catboost_C": 392.2711067124985
+    },
+    {
+      "id": "VASFUT_clean",
+      "catboost_C": 409.8293071615525
+    },
+    {
+      "id": "XOTSEG_clean",
+      "catboost_C": 432.59123359311394
+    },
+    {
+      "id": "POSFIO_clean",
+      "catboost_C": 306.4112224558905
+    },
+    {
+      "id": "NELVEG_clean",
+      "catboost_C": 415.34584673978253
+    },
+    {
+      "id": "XAFXOT_clean",
+      "catboost_C": 423.9120220407121
+    },
+    {
+      "id": "PEVQIS_clean_h",
+      "catboost_C": 402.0692043410576
+    },
+    {
+      "id": "XASNUD_clean",
+      "catboost_C": 386.46315697412706
+    },
+    {
+      "id": "FOBNAN_clean",
+      "catboost_C": 206.31377440159534
+    },
+    {
+      "id": "SOMSIY_clean",
+      "catboost_C": 414.54249052978827
+    },
+    {
+      "id": "CAZNEY_clean",
+      "catboost_C": 397.303269187374
+    },
+    {
+      "id": "MOYYIJ_clean",
+      "catboost_C": 296.9688037181358
+    },
+    {
+      "id": "IRELAU_clean",
+      "catboost_C": 371.0862698000689
+    },
+    {
+      "id": "MUHNUA_clean",
+      "catboost_C": 363.4634460140866
+    },
+    {
+      "id": "DAXHIV01_clean",
+      "catboost_C": 268.0412919300828
+    },
+    {
+      "id": "KOJZIT_clean",
+      "catboost_C": 302.45918263686895
+    },
+    {
+      "id": "FONPUV_clean",
+      "catboost_C": 391.6845323995305
+    },
+    {
+      "id": "DOPJAV_clean",
+      "catboost_C": 255.62535626757017
+    },
+    {
+      "id": "BASTAS_clean",
+      "catboost_C": 256.72946771952235
+    },
+    {
+      "id": "VAZLIT_clean",
+      "catboost_C": 371.84783074074494
+    },
+    {
+      "id": "KINQAB_clean",
+      "catboost_C": 377.20843558560136
+    },
+    {
+      "id": "TIVFEK_clean",
+      "catboost_C": 254.1745535297099
+    },
+    {
+      "id": "VAGTAA_clean",
+      "catboost_C": 356.9676952215161
+    },
+    {
+      "id": "FIJDIM01_clean",
+      "catboost_C": 286.93606176726865
+    },
+    {
+      "id": "SONVEX_neutral_b",
+      "catboost_C": 306.64012333499346
+    },
+    {
+      "id": "DILXED_clean",
+      "catboost_C": 434.4484278184417
+    },
+    {
+      "id": "RETBEZ_clean",
+      "catboost_C": 376.20304956704007
+    },
+    {
+      "id": "REYCOP_clean",
+      "catboost_C": 334.056906740346
+    },
+    {
+      "id": "SUWQEI_clean",
+      "catboost_C": 395.0622352685993
+    },
+    {
+      "id": "DAWWEF_clean",
+      "catboost_C": 370.3520449995421
+    },
+    {
+      "id": "QODHUO11_clean",
+      "catboost_C": 420.250084679187
+    },
+    {
+      "id": "WOPHIU_clean",
+      "catboost_C": 340.464419596472
+    },
+    {
+      "id": "QUFGED_clean",
+      "catboost_C": 400.885194013055
+    },
+    {
+      "id": "VULFIT_clean",
+      "catboost_C": 350.338785763202
+    },
+    {
+      "id": "HIFVOI_clean",
+      "catboost_C": 418.2654071835798
+    },
+    {
+      "id": "OGURAK_charged",
+      "catboost_C": 257.7953354209925
+    },
+    {
+      "id": "NAWXER_clean",
+      "catboost_C": 458.9758763730172
+    },
+    {
+      "id": "GUHNUU_clean",
+      "catboost_C": 268.2096231997255
+    },
+    {
+      "id": "VETSOE_charged",
+      "catboost_C": 479.3206630777478
+    },
+    {
+      "id": "AMOFAK_clean",
+      "catboost_C": 539.9608231776454
+    },
+    {
+      "id": "OWIJIP_clean",
+      "catboost_C": 398.7396647695914
+    },
+    {
+      "id": "KIYMIQ_clean",
+      "catboost_C": 481.90153468975217
+    },
+    {
+      "id": "KETHEY02_clean",
+      "catboost_C": 381.8055580169056
+    },
+    {
+      "id": "POVZUX_clean",
+      "catboost_C": 256.7408935719161
+    },
+    {
+      "id": "YOBYAR_clean",
+      "catboost_C": 421.8525222520625
+    },
+    {
+      "id": "IBUBIT_clean",
+      "catboost_C": 346.5125005897312
+    },
+    {
+      "id": "HUTTIA_clean",
+      "catboost_C": 365.27808359486573
+    },
+    {
+      "id": "DADNII_clean",
+      "catboost_C": 448.1219644210911
+    },
+    {
+      "id": "QODHUO10_clean",
+      "catboost_C": 419.6507409925473
+    },
+    {
+      "id": "KOXGIP_clean",
+      "catboost_C": 276.73932797408986
+    },
+    {
+      "id": "ASAJOU_clean",
+      "catboost_C": 353.2404257333496
+    },
+    {
+      "id": "FECWOB01_clean",
+      "catboost_C": 378.1432360951723
+    },
+    {
+      "id": "KOSJAF_clean",
+      "catboost_C": 253.46616461843269
+    },
+    {
+      "id": "SAQQAD_clean",
+      "catboost_C": 429.8334711790893
+    },
+    {
+      "id": "CUCTAX_clean",
+      "catboost_C": 312.66245044497657
+    },
+    {
+      "id": "ACAKUM_clean",
+      "catboost_C": 399.93560288375295
+    },
+    {
+      "id": "HEKTUO_clean",
+      "catboost_C": 353.8305550801139
+    },
+    {
+      "id": "YOTROQ_clean",
+      "catboost_C": 293.7337520493433
+    },
+    {
+      "id": "UXUPEK_clean",
+      "catboost_C": 376.5016717397272
+    },
+    {
+      "id": "PEWGEF_clean",
+      "catboost_C": 231.0576123093896
+    },
+    {
+      "id": "EHAGAX_clean",
+      "catboost_C": 422.4188213698319
+    },
+    {
+      "id": "ROYREE_clean",
+      "catboost_C": 237.48205693808512
+    },
+    {
+      "id": "AJAMEF_clean",
+      "catboost_C": 337.83484984013927
+    },
+    {
+      "id": "XEHTUB_clean",
+      "catboost_C": 376.0059618402361
+    },
+    {
+      "id": "OSIXIY_clean",
+      "catboost_C": 296.5803858888644
+    },
+    {
+      "id": "DIBJEF_clean",
+      "catboost_C": 397.17885245749363
+    },
+    {
+      "id": "AMOZAE_clean",
+      "catboost_C": 466.2938139033508
+    },
+    {
+      "id": "CISMEY_clean",
+      "catboost_C": 387.63098344787676
+    },
+    {
+      "id": "ZIQJEQ_clean",
+      "catboost_C": 321.2403790244706
+    },
+    {
+      "id": "DOKBUC_clean",
+      "catboost_C": 378.274956458971
+    },
+    {
+      "id": "HOWSET_clean",
+      "catboost_C": 274.7649659763943
+    },
+    {
+      "id": "YITHIU_clean",
+      "catboost_C": 308.53432699358353
+    },
+    {
+      "id": "POSGEL_clean",
+      "catboost_C": 347.5169777485117
+    },
+    {
+      "id": "EKOPUQ_clean",
+      "catboost_C": 410.3191379549243
+    },
+    {
+      "id": "IJEYON_clean",
+      "catboost_C": 234.13432399691413
+    },
+    {
+      "id": "AWAREV_clean",
+      "catboost_C": 390.8891140405072
+    },
+    {
+      "id": "GETXAG_clean",
+      "catboost_C": 293.9712171628745
+    },
+    {
+      "id": "XASPEP_clean",
+      "catboost_C": 374.88841601638774
+    },
+    {
+      "id": "VICSIL_clean",
+      "catboost_C": 301.19047038253143
+    },
+    {
+      "id": "FIZPOV_clean",
+      "catboost_C": 389.64511669644895
+    },
+    {
+      "id": "MAXJOM_clean",
+      "catboost_C": 310.58875556251627
+    },
+    {
+      "id": "CAVRAU_clean",
+      "catboost_C": 388.0534383374982
+    },
+    {
+      "id": "VERZUP_clean",
+      "catboost_C": 233.30847642121608
+    },
+    {
+      "id": "BAZGEQ_clean",
+      "catboost_C": 278.31114815491594
+    },
+    {
+      "id": "XOJCUV_clean",
+      "catboost_C": 371.12768900125764
+    },
+    {
+      "id": "IWOSAP_clean",
+      "catboost_C": 394.9216479008327
+    },
+    {
+      "id": "MAWFIC_clean",
+      "catboost_C": 286.5300286852683
+    },
+    {
+      "id": "RUYQIN03_clean",
+      "catboost_C": 401.4529082943745
+    },
+    {
+      "id": "NIRDAT_clean",
+      "catboost_C": 374.6354235103358
+    },
+    {
+      "id": "SIWZOP01_clean",
+      "catboost_C": 395.7223434540882
+    },
+    {
+      "id": "EJONOH_clean",
+      "catboost_C": 362.92876791556296
+    },
+    {
+      "id": "OWIHOT_clean",
+      "catboost_C": 399.25513814285864
+    },
+    {
+      "id": "XAPCOH_clean",
+      "catboost_C": 393.03740610623225
+    },
+    {
+      "id": "OCUMOR_clean",
+      "catboost_C": 341.6738665663797
+    },
+    {
+      "id": "WOXKOL_clean",
+      "catboost_C": 381.3522501486521
+    },
+    {
+      "id": "AFUKIX_clean",
+      "catboost_C": 381.2898078868585
+    },
+    {
+      "id": "LUJBAV_clean",
+      "catboost_C": 315.1475016089111
+    },
+    {
+      "id": "AFOQUI_clean",
+      "catboost_C": 355.9673055936385
+    },
+    {
+      "id": "AVELUJ_clean",
+      "catboost_C": 228.5977877020805
+    },
+    {
+      "id": "AFOTOF_clean",
+      "catboost_C": 510.3482898697242
+    },
+    {
+      "id": "IRORUE_clean",
+      "catboost_C": 317.9709424242649
+    },
+    {
+      "id": "TEQVAO_manual",
+      "catboost_C": 434.5864596519531
+    },
+    {
+      "id": "HARNAR_clean",
+      "catboost_C": 283.72058014347067
+    },
+    {
+      "id": "VUQJUN01_clean",
+      "catboost_C": 447.09571436957253
+    },
+    {
+      "id": "JORLEJ_clean",
+      "catboost_C": 351.32351568464605
+    },
+    {
+      "id": "GAJYUN_clean",
+      "catboost_C": 317.97455668015385
+    },
+    {
+      "id": "HOWSIX_clean",
+      "catboost_C": 277.59950070753496
+    },
+    {
+      "id": "ALANAD_clean",
+      "catboost_C": 421.62740489903626
+    },
+    {
+      "id": "MIFTUS_clean",
+      "catboost_C": 343.5336721230771
+    },
+    {
+      "id": "FUSMOW_clean",
+      "catboost_C": 193.06367844732335
+    },
+    {
+      "id": "HEBKEG_clean",
+      "catboost_C": 218.36972862155886
+    },
+    {
+      "id": "DOZCEC_clean",
+      "catboost_C": 322.76717563541035
+    },
+    {
+      "id": "MAKXAZ_clean",
+      "catboost_C": 372.0965333740117
+    },
+    {
+      "id": "DAWBUA_clean",
+      "catboost_C": 259.9402724140334
+    },
+    {
+      "id": "DUDKEU_clean",
+      "catboost_C": 306.2514395676815
+    },
+    {
+      "id": "BUGSAY_clean",
+      "catboost_C": 345.8073507187941
+    },
+    {
+      "id": "MIDCAF_clean",
+      "catboost_C": 430.6041614426248
+    },
+    {
+      "id": "CUXFIL_clean",
+      "catboost_C": 351.0095185026568
+    },
+    {
+      "id": "ACAJIZ_clean",
+      "catboost_C": 252.95440681329674
+    },
+    {
+      "id": "NABMUA_clean",
+      "catboost_C": 452.26644366998056
+    },
+    {
+      "id": "VUQJUN_clean",
+      "catboost_C": 446.7346327406784
+    },
+    {
+      "id": "QOFDIA_clean",
+      "catboost_C": 420.4774418647012
+    },
+    {
+      "id": "IFAQUC_clean",
+      "catboost_C": 614.011507689197
+    },
+    {
+      "id": "IXAKAU_clean",
+      "catboost_C": 292.9859204080461
+    },
+    {
+      "id": "HURFEH_clean",
+      "catboost_C": 372.35910684747347
+    },
+    {
+      "id": "LAZJAZ_SL",
+      "catboost_C": 375.9442962302253
+    },
+    {
+      "id": "TAKHEV_clean",
+      "catboost_C": 348.5298848186712
+    },
+    {
+      "id": "EKETOF_clean",
+      "catboost_C": 319.82442709834737
+    },
+    {
+      "id": "VERZID_clean",
+      "catboost_C": 235.6058870906524
+    },
+    {
+      "id": "YOMVIG_clean",
+      "catboost_C": 484.7607297746605
+    },
+    {
+      "id": "EBATUZ_clean",
+      "catboost_C": 292.3283707547018
+    },
+    {
+      "id": "KOMJIH_clean",
+      "catboost_C": 357.293490748452
+    },
+    {
+      "id": "DAPXEZ_clean",
+      "catboost_C": 354.5711858209224
+    },
+    {
+      "id": "SEFSOM_clean",
+      "catboost_C": 320.35732197703004
+    },
+    {
+      "id": "APAYOH_clean",
+      "catboost_C": 537.4417825930858
+    },
+    {
+      "id": "ROMQER_clean",
+      "catboost_C": 400.7162650048158
+    },
+    {
+      "id": "VOTKEW_clean",
+      "catboost_C": 335.8498211681606
+    },
+    {
+      "id": "HUYJOA_clean",
+      "catboost_C": 334.7673440981746
+    },
+    {
+      "id": "BEXSII_clean",
+      "catboost_C": 286.07533410686915
+    },
+    {
+      "id": "VASFIH_clean",
+      "catboost_C": 427.4171487535211
+    },
+    {
+      "id": "GEGDED_clean",
+      "catboost_C": 309.71869395897204
+    },
+    {
+      "id": "ETECOX_clean",
+      "catboost_C": 287.850763118798
+    },
+    {
+      "id": "CAYDEN_clean",
+      "catboost_C": 307.27710470825946
+    },
+    {
+      "id": "FERWAC_clean",
+      "catboost_C": 315.73934700099454
+    },
+    {
+      "id": "RUFRIV_clean",
+      "catboost_C": 317.1941692768565
+    },
+    {
+      "id": "WUSLED_clean",
+      "catboost_C": 443.7305135365512
+    },
+    {
+      "id": "GAJZOI_clean",
+      "catboost_C": 338.3313082707881
+    },
+    {
+      "id": "CAXZUY_clean",
+      "catboost_C": 381.11975333038237
+    },
+    {
+      "id": "AVUPIR_SL",
+      "catboost_C": 304.597579764788
+    },
+    {
+      "id": "EKETUL_clean",
+      "catboost_C": 327.66537034778275
+    },
+    {
+      "id": "GIQYEL_clean",
+      "catboost_C": 496.70025946568325
+    },
+    {
+      "id": "NATHOH_ion_b",
+      "catboost_C": 496.2787498119245
+    },
+    {
+      "id": "XUNTIL_clean",
+      "catboost_C": 428.04442080031976
+    },
+    {
+      "id": "NAWKII_clean",
+      "catboost_C": 495.8533864849932
+    },
+    {
+      "id": "LAVTEJ_clean",
+      "catboost_C": 463.95430480660934
+    },
+    {
+      "id": "PUZKUS_clean",
+      "catboost_C": 358.65783538863025
+    },
+    {
+      "id": "KIFXOO_clean",
+      "catboost_C": 271.36725478334836
+    },
+    {
+      "id": "AVIMOI_clean",
+      "catboost_C": 409.3605565258673
+    },
+    {
+      "id": "VUKTIG_clean",
+      "catboost_C": 468.83587555904387
+    },
+    {
+      "id": "GIZVER_clean",
+      "catboost_C": 411.1808905021256
+    },
+    {
+      "id": "ATEYED_clean",
+      "catboost_C": 285.3418327340211
+    },
+    {
+      "id": "EQUBIC_clean",
+      "catboost_C": 498.77605862305114
+    },
+    {
+      "id": "PETWOC_clean",
+      "catboost_C": 382.78038434696
+    },
+    {
+      "id": "MAQBEO_clean",
+      "catboost_C": 399.82439284233044
+    },
+    {
+      "id": "PAPPED_clean",
+      "catboost_C": 263.1398937979627
+    },
+    {
+      "id": "BAZFUF01_clean",
+      "catboost_C": 263.32662249085985
+    },
+    {
+      "id": "QUDJOP_clean",
+      "catboost_C": 344.6747598929546
+    },
+    {
+      "id": "BETDEL_clean",
+      "catboost_C": 475.0411990473645
+    },
+    {
+      "id": "BAKLIK_clean",
+      "catboost_C": 283.24832282819733
+    },
+    {
+      "id": "FUSMEM_clean",
+      "catboost_C": 193.06624340116667
+    },
+    {
+      "id": "HOBGEL_clean",
+      "catboost_C": 362.7638301125946
+    },
+    {
+      "id": "PUNCIL_clean",
+      "catboost_C": 330.79119317606944
+    },
+    {
+      "id": "TUFTAR_clean",
+      "catboost_C": 352.323434964172
+    },
+    {
+      "id": "VOCQAF_clean",
+      "catboost_C": 286.787956477659
+    },
+    {
+      "id": "VANHEA_clean",
+      "catboost_C": 410.50515630680377
+    },
+    {
+      "id": "BAXSIE_clean",
+      "catboost_C": 388.64878270686415
+    },
+    {
+      "id": "NEXVUI_clean",
+      "catboost_C": 337.50043328579693
+    },
+    {
+      "id": "HAZNON_clean",
+      "catboost_C": 350.7695458463535
+    },
+    {
+      "id": "WOPHIU01_clean",
+      "catboost_C": 347.74143624932407
+    },
+    {
+      "id": "FECXES_clean",
+      "catboost_C": 309.5360413634823
+    },
+    {
+      "id": "GASSUR_clean",
+      "catboost_C": 334.7040126111623
+    },
+    {
+      "id": "SEVLEM_clean",
+      "catboost_C": 406.6784448932196
+    },
+    {
+      "id": "BOPWIO_clean",
+      "catboost_C": 439.1406133239873
+    },
+    {
+      "id": "JUGQOT_clean",
+      "catboost_C": 424.1414917805179
+    },
+    {
+      "id": "KEFWID_clean",
+      "catboost_C": 363.12785043621085
+    },
+    {
+      "id": "ZALDUO_clean",
+      "catboost_C": 243.455143666859
+    },
+    {
+      "id": "TEWFUY_clean",
+      "catboost_C": 274.5974886796598
+    },
+    {
+      "id": "MINVUA01_SL",
+      "catboost_C": 399.3755042733752
+    },
+    {
+      "id": "GIFFAE_clean",
+      "catboost_C": 399.15964106682054
+    },
+    {
+      "id": "FAGXIX_clean",
+      "catboost_C": 439.70792532821764
+    },
+    {
+      "id": "OWIJEL_clean",
+      "catboost_C": 398.7396647695914
+    },
+    {
+      "id": "GOVXIA_clean",
+      "catboost_C": 362.8920450699414
+    },
+    {
+      "id": "BIRSEC_clean",
+      "catboost_C": 358.9266754011009
+    },
+    {
+      "id": "IZIKOT02_clean",
+      "catboost_C": 235.8868441893371
+    },
+    {
+      "id": "MIFNUM_clean",
+      "catboost_C": 330.47084346648086
+    },
+    {
+      "id": "BEPRIZ_clean",
+      "catboost_C": 389.45317914549304
+    },
+    {
+      "id": "QIYDIN01_clean",
+      "catboost_C": 260.19884306435404
+    },
+    {
+      "id": "PETVER_clean",
+      "catboost_C": 341.718269293156
+    },
+    {
+      "id": "POSFOU_clean",
+      "catboost_C": 340.76289021318513
+    },
+    {
+      "id": "ZOXTOX_clean",
+      "catboost_C": 386.01009890231865
+    },
+    {
+      "id": "APAZAU_clean",
+      "catboost_C": 534.7873825483368
+    },
+    {
+      "id": "BONWAD_clean",
+      "catboost_C": 393.3068461043691
+    },
+    {
+      "id": "BIDPOV_clean",
+      "catboost_C": 296.0842909495093
+    },
+    {
+      "id": "HADQUA_clean",
+      "catboost_C": 283.69224385528844
+    },
+    {
+      "id": "IBABUL_clean",
+      "catboost_C": 354.97138634527334
+    },
+    {
+      "id": "YUKVAC_clean",
+      "catboost_C": 239.5344896229691
+    },
+    {
+      "id": "OYERIV_clean",
+      "catboost_C": 360.6946786526237
+    },
+    {
+      "id": "NUHQOY_clean",
+      "catboost_C": 468.8778624400896
+    },
+    {
+      "id": "HAFWIW_clean",
+      "catboost_C": 280.09835132987666
+    },
+    {
+      "id": "FEDBEX_clean",
+      "catboost_C": 414.18541547919506
+    },
+    {
+      "id": "POHLOP_clean",
+      "catboost_C": 497.52940735430053
+    },
+    {
+      "id": "VAGTUU_clean",
+      "catboost_C": 386.2251127900316
+    },
+    {
+      "id": "MAKGUD_clean",
+      "catboost_C": 411.0518036077591
+    },
+    {
+      "id": "SEYFEI_clean",
+      "catboost_C": 306.00949494011445
+    },
+    {
+      "id": "VURLIF_clean",
+      "catboost_C": 380.8717888782143
+    },
+    {
+      "id": "UFEXIN_clean",
+      "catboost_C": 346.80677281754674
+    },
+    {
+      "id": "ZECKOJ_clean",
+      "catboost_C": 284.82856033955306
+    },
+    {
+      "id": "NUYQUU_clean",
+      "catboost_C": 414.5292854483628
+    },
+    {
+      "id": "EYINOR_clean",
+      "catboost_C": 354.11846503628914
+    },
+    {
+      "id": "VACLIX_clean",
+      "catboost_C": 427.0501308627037
+    },
+    {
+      "id": "VEMMAC_clean",
+      "catboost_C": 217.36050766128088
+    },
+    {
+      "id": "EQEROJ_clean",
+      "catboost_C": 364.5437244140568
+    },
+    {
+      "id": "CAKFIF_clean",
+      "catboost_C": 433.3352228746895
+    },
+    {
+      "id": "AMUFEV_clean",
+      "catboost_C": 358.9418596170476
+    },
+    {
+      "id": "BOLPAU_clean",
+      "catboost_C": 396.4477565121109
+    },
+    {
+      "id": "XOVYIR_clean",
+      "catboost_C": 287.5585843937907
+    },
+    {
+      "id": "PEPBAO_clean",
+      "catboost_C": 403.3390288835589
+    },
+    {
+      "id": "BIPLIX_clean",
+      "catboost_C": 401.46305975002554
+    },
+    {
+      "id": "OWAVIS_clean",
+      "catboost_C": 347.20580692014033
+    },
+    {
+      "id": "PUMNOB_clean",
+      "catboost_C": 190.11050089298027
+    },
+    {
+      "id": "HICZAW_clean",
+      "catboost_C": 429.36535279095426
+    },
+    {
+      "id": "YOTRUW_clean",
+      "catboost_C": 368.54727029374476
+    },
+    {
+      "id": "KEFBII_clean",
+      "catboost_C": 411.14726933969087
+    },
+    {
+      "id": "KOJZEP_manual",
+      "catboost_C": 298.1949402869416
+    },
+    {
+      "id": "IJEVIE_clean",
+      "catboost_C": 364.58299333715695
+    },
+    {
+      "id": "FAPXIG_clean",
+      "catboost_C": 514.3351989003049
+    },
+    {
+      "id": "GARMAQ_clean",
+      "catboost_C": 415.2835273940773
+    },
+    {
+      "id": "MAFMAK01_clean",
+      "catboost_C": 405.382377344355
+    },
+    {
+      "id": "LIJNOJ01_clean",
+      "catboost_C": 386.76474283309085
+    },
+    {
+      "id": "ENISUQ_clean",
+      "catboost_C": 409.13808400318874
+    },
+    {
+      "id": "LASMAV_neutral",
+      "catboost_C": 349.8452141858971
+    },
+    {
+      "id": "SEYDUW_clean",
+      "catboost_C": 302.11497563966253
+    },
+    {
+      "id": "QUNWAZ_clean",
+      "catboost_C": 421.3507509757543
+    },
+    {
+      "id": "NEVJOP_clean",
+      "catboost_C": 306.8610917800614
+    },
+    {
+      "id": "KIGCEK_clean",
+      "catboost_C": 204.26684554285134
+    },
+    {
+      "id": "YOYRAH_clean",
+      "catboost_C": 380.56454897029175
+    },
+    {
+      "id": "OMEWUZ_clean",
+      "catboost_C": 439.67712041358635
+    },
+    {
+      "id": "LAWHOJ_clean",
+      "catboost_C": 357.67181121530155
+    },
+    {
+      "id": "RAYFEE_clean",
+      "catboost_C": 281.935008422039
+    },
+    {
+      "id": "HAHCUR_clean",
+      "catboost_C": 373.80914856583917
+    },
+    {
+      "id": "GEGGIK_clean",
+      "catboost_C": 360.8499621373517
+    },
+    {
+      "id": "UBACOR_clean",
+      "catboost_C": 334.97134397830735
+    },
+    {
+      "id": "AMUFAR_clean",
+      "catboost_C": 364.9695422243409
+    },
+    {
+      "id": "FAGXOD_clean",
+      "catboost_C": 399.56371647049923
+    },
+    {
+      "id": "RUHFEH_clean",
+      "catboost_C": 162.2569908097569
+    },
+    {
+      "id": "RAVDEZ_clean",
+      "catboost_C": 456.0483601478946
+    },
+    {
+      "id": "CUGVUW_clean",
+      "catboost_C": 343.64724548076464
+    },
+    {
+      "id": "RIXBEG_clean",
+      "catboost_C": 273.441272202525
+    },
+    {
+      "id": "RIXBIK_clean",
+      "catboost_C": 291.9477327805735
+    },
+    {
+      "id": "ZETLER_clean",
+      "catboost_C": 375.8949898998407
+    },
+    {
+      "id": "QAVBUL_clean",
+      "catboost_C": 417.47452787706794
+    },
+    {
+      "id": "EXALAR_clean",
+      "catboost_C": 316.97198363089035
+    },
+    {
+      "id": "LEVLEF_clean",
+      "catboost_C": 138.57809442311137
+    },
+    {
+      "id": "OLONAG_clean",
+      "catboost_C": 322.46543409651736
+    },
+    {
+      "id": "KEWZET_clean",
+      "catboost_C": 388.8216719429836
+    },
+    {
+      "id": "INIRII_clean",
+      "catboost_C": 391.18907088827086
+    },
+    {
+      "id": "ILENOC_clean",
+      "catboost_C": 341.80804376909407
+    },
+    {
+      "id": "OWETIU_clean",
+      "catboost_C": 283.5987765255554
+    },
+    {
+      "id": "SETDUS_clean",
+      "catboost_C": 208.14407985134127
+    },
+    {
+      "id": "HAJDII_clean",
+      "catboost_C": 346.0807516179544
+    },
+    {
+      "id": "NAHFOU_clean",
+      "catboost_C": 280.79811566364776
+    },
+    {
+      "id": "MAHCIK_clean",
+      "catboost_C": 390.279226420001
+    },
+    {
+      "id": "KIFWUT_clean",
+      "catboost_C": 274.76732153643286
+    },
+    {
+      "id": "DAMYUO_clean",
+      "catboost_C": 506.9993115666372
+    },
+    {
+      "id": "NAJTAW_clean",
+      "catboost_C": 386.1202159157814
+    },
+    {
+      "id": "NABMUA01_clean",
+      "catboost_C": 451.70001040329083
+    },
+    {
+      "id": "FOVPUD_clean",
+      "catboost_C": 290.4520670933776
+    },
+    {
+      "id": "WALKAY_clean",
+      "catboost_C": 226.56519408812062
+    },
+    {
+      "id": "ETEJUJ_clean",
+      "catboost_C": 206.10830553664212
+    },
+    {
+      "id": "PENZIS_clean",
+      "catboost_C": 356.3526825004809
+    },
+    {
+      "id": "WIDZUG_clean",
+      "catboost_C": 269.0709475160716
+    },
+    {
+      "id": "PUGFOO_clean",
+      "catboost_C": 399.01860494080984
+    },
+    {
+      "id": "JUXFAL_clean",
+      "catboost_C": 363.81855088679237
+    },
+    {
+      "id": "INIXOT_clean",
+      "catboost_C": 389.7493881353133
+    },
+    {
+      "id": "TEBSAW_clean",
+      "catboost_C": 307.5487135532409
+    },
+    {
+      "id": "ASECUY_clean",
+      "catboost_C": 389.16089951077265
+    },
+    {
+      "id": "KINPUU_clean",
+      "catboost_C": 375.4182626833189
+    },
+    {
+      "id": "DADNUU_clean",
+      "catboost_C": 451.11202451642185
+    },
+    {
+      "id": "FIJDIM07_clean",
+      "catboost_C": 288.61306887385405
+    },
+    {
+      "id": "SOCKOM_clean",
+      "catboost_C": 341.98558177700716
+    },
+    {
+      "id": "COQLAX_clean",
+      "catboost_C": 400.9773311236052
+    },
+    {
+      "id": "PIQMUZ_clean",
+      "catboost_C": 366.88648163015625
+    },
+    {
+      "id": "RUXKUS_clean",
+      "catboost_C": 247.07051929388825
+    },
+    {
+      "id": "IHECAB_clean",
+      "catboost_C": 343.411938285001
+    },
+    {
+      "id": "KEFFEI_clean",
+      "catboost_C": 328.2549530004392
+    },
+    {
+      "id": "ESANET_clean",
+      "catboost_C": 352.6796762881426
+    },
+    {
+      "id": "YUQNAB_clean",
+      "catboost_C": 268.3939073277505
+    },
+    {
+      "id": "EDOYOL_clean",
+      "catboost_C": 362.6290908069154
+    },
+    {
+      "id": "DARJUD_clean",
+      "catboost_C": 438.5783096330232
+    },
+    {
+      "id": "VUKHOZ_clean",
+      "catboost_C": 289.0924022519766
+    },
+    {
+      "id": "EBAVIP_clean",
+      "catboost_C": 379.4141896004037
+    },
+    {
+      "id": "KIDXUR_clean",
+      "catboost_C": 359.3196175977623
+    },
+    {
+      "id": "ZUTBIB_clean",
+      "catboost_C": 401.98214634346994
+    },
+    {
+      "id": "DAWWAB_clean",
+      "catboost_C": 331.9167018370611
+    },
+    {
+      "id": "SEGBIR_clean",
+      "catboost_C": 313.93237426656225
+    },
+    {
+      "id": "UGUHEK_clean",
+      "catboost_C": 444.57101610347706
+    },
+    {
+      "id": "IYUCEM_clean",
+      "catboost_C": 431.2950282821626
+    },
+    {
+      "id": "ALATAK_clean",
+      "catboost_C": 482.6745265328258
+    },
+    {
+      "id": "XADDOX_clean",
+      "catboost_C": 379.37405472911286
+    },
+    {
+      "id": "JALLEQ_clean",
+      "catboost_C": 329.5861275534008
+    },
+    {
+      "id": "GITVEL_clean",
+      "catboost_C": 325.723454982367
+    },
+    {
+      "id": "YUSWEQ_clean",
+      "catboost_C": 404.4706027084508
+    },
+    {
+      "id": "DULCAQ_clean",
+      "catboost_C": 292.69763781573687
+    },
+    {
+      "id": "REGLOG_clean",
+      "catboost_C": 228.63498370089548
+    },
+    {
+      "id": "YUFLOC_clean",
+      "catboost_C": 378.15039259629015
+    },
+    {
+      "id": "OGIKAR_clean",
+      "catboost_C": 311.0582101337961
+    },
+    {
+      "id": "XOPMIA_clean",
+      "catboost_C": 313.04330827603405
+    },
+    {
+      "id": "DUYRAR_clean",
+      "catboost_C": 414.4873674304925
+    },
+    {
+      "id": "KOLWEO_clean",
+      "catboost_C": 328.48446032766776
+    },
+    {
+      "id": "JIYXUL_clean",
+      "catboost_C": 255.22186992235243
+    },
+    {
+      "id": "QODHUO06_clean",
+      "catboost_C": 419.92915281948956
+    },
+    {
+      "id": "PERSEM_clean",
+      "catboost_C": 355.48823062635375
+    },
+    {
+      "id": "WODVOB_clean",
+      "catboost_C": 352.18356847280194
+    },
+    {
+      "id": "CAVVUS_clean",
+      "catboost_C": 401.22858914638834
+    },
+    {
+      "id": "XUNSAC_clean",
+      "catboost_C": 443.0391832353199
+    },
+    {
+      "id": "PURNEX_clean",
+      "catboost_C": 299.2856637556683
+    },
+    {
+      "id": "EKIJEP01_clean",
+      "catboost_C": 400.7944527224903
+    },
+    {
+      "id": "OYIVOI_clean",
+      "catboost_C": 252.1386271369616
+    },
+    {
+      "id": "OTOROF_clean",
+      "catboost_C": 324.73846090918516
+    },
+    {
+      "id": "QADWUQ_clean",
+      "catboost_C": 367.484368616877
+    },
+    {
+      "id": "MALWUU_clean",
+      "catboost_C": 355.11443505581576
+    },
+    {
+      "id": "EBIZUN_clean",
+      "catboost_C": 284.5258482150854
+    },
+    {
+      "id": "XUVQOW_clean",
+      "catboost_C": 312.4173518814385
+    },
+    {
+      "id": "TAJXIO02_clean",
+      "catboost_C": 330.6708498482366
+    },
+    {
+      "id": "TAQGEZ_clean",
+      "catboost_C": 288.4217935163724
+    },
+    {
+      "id": "OQETEK_clean",
+      "catboost_C": 523.3175925324667
+    },
+    {
+      "id": "CAVSUP_clean",
+      "catboost_C": 297.7924610425062
+    },
+    {
+      "id": "TIRRIW_clean",
+      "catboost_C": 376.00012579521456
+    },
+    {
+      "id": "RUVCES_clean",
+      "catboost_C": 298.07123473323577
+    },
+    {
+      "id": "IGETUL_clean",
+      "catboost_C": 532.9598868529529
+    },
+    {
+      "id": "JEJWOL_clean",
+      "catboost_C": 421.40690400813145
+    },
+    {
+      "id": "DAWWIJ_clean",
+      "catboost_C": 371.66430409698705
+    },
+    {
+      "id": "OWIKAI_clean",
+      "catboost_C": 306.54659596491416
+    },
+    {
+      "id": "NUVYIN_clean",
+      "catboost_C": 294.34131479534113
+    },
+    {
+      "id": "BUPVEP_clean",
+      "catboost_C": 311.9250419391767
+    },
+    {
+      "id": "PASNAA_clean",
+      "catboost_C": 409.1812591185805
+    },
+    {
+      "id": "DAWBIO_clean",
+      "catboost_C": 249.13206556103515
+    },
+    {
+      "id": "VIWLAQ_clean",
+      "catboost_C": 287.9210433452746
+    },
+    {
+      "id": "YANBAR03_clean",
+      "catboost_C": 280.78540463147334
+    },
+    {
+      "id": "PEQWAK_clean",
+      "catboost_C": 420.01361790355634
+    },
+    {
+      "id": "LUKRUE_clean_h",
+      "catboost_C": 315.1463504545376
+    },
+    {
+      "id": "RAHNOF_clean",
+      "catboost_C": 286.2103546667994
+    },
+    {
+      "id": "EHAFEA_clean",
+      "catboost_C": 429.4177917806329
+    },
+    {
+      "id": "EYACOX_clean",
+      "catboost_C": 496.0468407330276
+    },
+    {
+      "id": "VUKTAY_clean",
+      "catboost_C": 459.2199549881311
+    },
+    {
+      "id": "XAMHEA_manual",
+      "catboost_C": 411.0659044957373
+    },
+    {
+      "id": "IQIJIC_clean",
+      "catboost_C": 384.5439050636628
+    },
+    {
+      "id": "JOSNAG_clean",
+      "catboost_C": 372.27323342779505
+    },
+    {
+      "id": "MOGNAY_clean",
+      "catboost_C": 338.1896663027663
+    },
+    {
+      "id": "ESARAT_clean",
+      "catboost_C": 387.75862228454224
+    },
+    {
+      "id": "QODQEH_clean",
+      "catboost_C": 421.75309085881526
+    },
+    {
+      "id": "EWUKAK_clean",
+      "catboost_C": 370.16838110672853
+    },
+    {
+      "id": "BEPVOJ_clean",
+      "catboost_C": 411.2651603001588
+    },
+    {
+      "id": "VEZMOE_clean",
+      "catboost_C": 369.0877067462104
+    },
+    {
+      "id": "DIVMUR_clean",
+      "catboost_C": 348.8455069929711
+    },
+    {
+      "id": "ROQVIE_clean",
+      "catboost_C": 466.45697561631044
+    },
+    {
+      "id": "MAKHAK_clean",
+      "catboost_C": 394.3337691104292
+    },
+    {
+      "id": "HUZYAE_clean",
+      "catboost_C": 314.545779215102
+    },
+    {
+      "id": "ERUNOW_clean",
+      "catboost_C": 365.31943937879026
+    },
+    {
+      "id": "FALQIU_clean",
+      "catboost_C": 292.8674540412538
+    },
+    {
+      "id": "RUYTIQ_clean",
+      "catboost_C": 401.2145956270518
+    },
+    {
+      "id": "MOTVOI_clean",
+      "catboost_C": 278.3647097090474
+    },
+    {
+      "id": "HOQMIL04_clean",
+      "catboost_C": 453.81933407092356
+    },
+    {
+      "id": "SOXDEQ_clean",
+      "catboost_C": 388.32896084545337
+    },
+    {
+      "id": "YINDOQ_clean",
+      "catboost_C": 341.3415592149039
+    },
+    {
+      "id": "LUMYOJ_clean",
+      "catboost_C": 317.05375792827255
+    },
+    {
+      "id": "ZEDZAL01_clean",
+      "catboost_C": 551.7292803369595
+    },
+    {
+      "id": "DEYXIQ_clean",
+      "catboost_C": 350.3538849694401
+    },
+    {
+      "id": "HABKOM_clean",
+      "catboost_C": 373.81081531096015
+    },
+    {
+      "id": "PEMRIK_clean",
+      "catboost_C": 359.6474394177997
+    },
+    {
+      "id": "HIDBIH_clean",
+      "catboost_C": 408.5112415409278
+    },
+    {
+      "id": "SETQAL_clean",
+      "catboost_C": 329.63528834733904
+    },
+    {
+      "id": "QODHUO05_clean",
+      "catboost_C": 420.605046697072
+    },
+    {
+      "id": "LEYRAK_clean",
+      "catboost_C": 447.0803406387801
+    },
+    {
+      "id": "TEDSIG_clean",
+      "catboost_C": 359.6425354975376
+    },
+    {
+      "id": "YOYTOX_clean",
+      "catboost_C": 314.35274493593596
+    },
+    {
+      "id": "WOBHEB01_clean",
+      "catboost_C": 390.1134526678189
+    },
+    {
+      "id": "DIVPUU_clean",
+      "catboost_C": 339.77237632010605
+    },
+    {
+      "id": "DUKYOZ_clean",
+      "catboost_C": 541.0237534455807
+    },
+    {
+      "id": "HOWQAM_clean",
+      "catboost_C": 340.4149776870836
+    },
+    {
+      "id": "AMUFOF_clean",
+      "catboost_C": 372.96725790338746
+    },
+    {
+      "id": "QOFDIA07_clean",
+      "catboost_C": 421.8797918928831
+    },
+    {
+      "id": "TETWOG_clean",
+      "catboost_C": 359.95431362980224
+    },
+    {
+      "id": "XACSIG_clean",
+      "catboost_C": 391.80771808088616
+    },
+    {
+      "id": "TAKVAF_clean",
+      "catboost_C": 408.05101274029045
+    },
+    {
+      "id": "AJUNOK_clean",
+      "catboost_C": 377.33606713613153
+    },
+    {
+      "id": "PUYHOI_clean",
+      "catboost_C": 147.4383966150904
+    },
+    {
+      "id": "LIFSAW_clean",
+      "catboost_C": 291.7607259897897
+    },
+    {
+      "id": "EGAFUP_clean",
+      "catboost_C": 278.3473966675556
+    },
+    {
+      "id": "XIWYEH_clean",
+      "catboost_C": 400.64711335758085
+    },
+    {
+      "id": "ISIMAZ_clean",
+      "catboost_C": 344.5137344085379
+    },
+    {
+      "id": "LETDEU_clean",
+      "catboost_C": 526.8270686658459
+    },
+    {
+      "id": "TISGUY_clean",
+      "catboost_C": 239.781640928936
+    },
+    {
+      "id": "IBABOF_clean",
+      "catboost_C": 353.7086811093723
+    },
+    {
+      "id": "FAMQAO_clean",
+      "catboost_C": 263.44991911665744
+    },
+    {
+      "id": "RUGGUX_clean",
+      "catboost_C": 310.29517917090334
+    },
+    {
+      "id": "ATUYAR_clean",
+      "catboost_C": 445.80822076624725
+    },
+    {
+      "id": "RUGZAW_clean",
+      "catboost_C": 363.18591813733315
+    },
+    {
+      "id": "KANDIO_clean",
+      "catboost_C": 356.2413245826706
+    },
+    {
+      "id": "CUKXOW_clean",
+      "catboost_C": 402.47158625972946
+    },
+    {
+      "id": "BIHMUC_clean",
+      "catboost_C": 374.1927905643413
+    },
+    {
+      "id": "XANKOO_clean",
+      "catboost_C": 407.1959753329501
+    },
+    {
+      "id": "SOYWOT_neutral_b",
+      "catboost_C": 307.09086795495386
+    },
+    {
+      "id": "LUMZEA_clean",
+      "catboost_C": 262.82946919582116
+    },
+    {
+      "id": "VAYWID_clean",
+      "catboost_C": 313.13309796470963
+    },
+    {
+      "id": "UWUKII_clean",
+      "catboost_C": 380.8897193804425
+    },
+    {
+      "id": "ADUWON_clean",
+      "catboost_C": 390.4163694426415
+    },
+    {
+      "id": "KOSJEJ_clean",
+      "catboost_C": 253.35319462977918
+    },
+    {
+      "id": "VEWLAM_clean",
+      "catboost_C": 387.0687693142539
+    },
+    {
+      "id": "ENOSAD_clean",
+      "catboost_C": 444.4215003014052
+    },
+    {
+      "id": "AVIMUO_clean",
+      "catboost_C": 414.3897766362379
+    },
+    {
+      "id": "QUVFAP_clean",
+      "catboost_C": 268.704275467733
+    },
+    {
+      "id": "HAWWEK_clean",
+      "catboost_C": 373.3089311129541
+    },
+    {
+      "id": "NOHKIG_clean",
+      "catboost_C": 412.5558472161696
+    },
+    {
+      "id": "AWARIZ_clean",
+      "catboost_C": 390.8891140405072
+    },
+    {
+      "id": "UTEXIB_clean",
+      "catboost_C": 411.23193332512926
+    },
+    {
+      "id": "MIZKOW_clean",
+      "catboost_C": 366.7564145878509
+    },
+    {
+      "id": "VEHLEA01_clean",
+      "catboost_C": 349.0080828883859
+    },
+    {
+      "id": "WECBAJ_clean",
+      "catboost_C": 335.81376550687344
+    },
+    {
+      "id": "XOVPUU_clean",
+      "catboost_C": 283.41218583887564
+    },
+    {
+      "id": "GARLIX_clean",
+      "catboost_C": 423.3310749962493
+    },
+    {
+      "id": "RAYKIN_clean",
+      "catboost_C": 386.264610331168
+    },
+    {
+      "id": "GEZYOB_clean",
+      "catboost_C": 343.60677678745105
+    },
+    {
+      "id": "HUYJUG_clean",
+      "catboost_C": 186.53490875561724
+    },
+    {
+      "id": "LIBQIY_clean",
+      "catboost_C": 459.7029065125611
+    },
+    {
+      "id": "RUYNIK_clean",
+      "catboost_C": 322.23856393735883
+    },
+    {
+      "id": "XEGJUQ_clean",
+      "catboost_C": 348.8172570383285
+    },
+    {
+      "id": "KOSKUA_clean",
+      "catboost_C": 254.54525313817996
+    },
+    {
+      "id": "HIDCUU_clean",
+      "catboost_C": 470.97769504758855
+    },
+    {
+      "id": "SOJSUH_clean",
+      "catboost_C": 203.82684082837218
+    },
+    {
+      "id": "ATOGEV_clean",
+      "catboost_C": 341.7575030991304
+    },
+    {
+      "id": "SABWUQ_clean",
+      "catboost_C": 372.26003528890675
+    },
+    {
+      "id": "QEJYIP_clean",
+      "catboost_C": 309.1591847155843
+    },
+    {
+      "id": "UHIYOB_clean",
+      "catboost_C": 232.0722564508396
+    },
+    {
+      "id": "VEMMOQ_clean",
+      "catboost_C": 218.64999941489938
+    },
+    {
+      "id": "XAFFAN_clean",
+      "catboost_C": 373.61913455140956
+    },
+    {
+      "id": "GIXGOK_clean",
+      "catboost_C": 316.6756654831162
+    },
+    {
+      "id": "ZEDLOL_clean",
+      "catboost_C": 329.9080489611058
+    },
+    {
+      "id": "HOJLID_clean",
+      "catboost_C": 365.78919734143847
+    },
+    {
+      "id": "OZUMAZ_clean",
+      "catboost_C": 255.45928382284768
+    },
+    {
+      "id": "XEYMAR_clean",
+      "catboost_C": 347.3548149788918
+    },
+    {
+      "id": "OSUGUG_clean",
+      "catboost_C": 275.41378787258446
+    },
+    {
+      "id": "OCUTEM_clean",
+      "catboost_C": 378.12653590560285
+    },
+    {
+      "id": "RUWZUG_clean",
+      "catboost_C": 255.80657031437508
+    },
+    {
+      "id": "EDOMAM_clean",
+      "catboost_C": 317.264525857073
+    },
+    {
+      "id": "QODSUZ_clean",
+      "catboost_C": 421.8032417019403
+    },
+    {
+      "id": "BEPREV02_clean",
+      "catboost_C": 430.43376875898116
+    },
+    {
+      "id": "YOYBUL_clean",
+      "catboost_C": 345.0774017383958
+    },
+    {
+      "id": "OCAWAT_clean",
+      "catboost_C": 346.2069850510404
+    },
+    {
+      "id": "VIWKIX_clean",
+      "catboost_C": 300.0203447201065
+    },
+    {
+      "id": "LIHRIE_clean",
+      "catboost_C": 377.85121878799384
+    },
+    {
+      "id": "WUSGOI_clean",
+      "catboost_C": 298.6864989811182
+    },
+    {
+      "id": "CUQROX_clean",
+      "catboost_C": 453.60680040070986
+    },
+    {
+      "id": "ENESOH_clean",
+      "catboost_C": 521.6571540159908
+    },
+    {
+      "id": "DAXKOE_charged",
+      "catboost_C": 327.4179665600226
+    },
+    {
+      "id": "HOXSAQ_clean",
+      "catboost_C": 394.61784612067726
+    },
+    {
+      "id": "UNACIW_clean",
+      "catboost_C": 310.7697290135891
+    },
+    {
+      "id": "WURKEB_clean",
+      "catboost_C": 412.1620043368742
+    },
+    {
+      "id": "YAPYUK_clean",
+      "catboost_C": 318.750036876957
+    },
+    {
+      "id": "BAZFUF_clean",
+      "catboost_C": 263.4872972331749
+    },
+    {
+      "id": "TAJXIO01_clean",
+      "catboost_C": 330.6940806641027
+    },
+    {
+      "id": "JUNBOL_clean",
+      "catboost_C": 378.27628725457157
+    },
+    {
+      "id": "MAHCEG_clean",
+      "catboost_C": 370.025467923596
+    },
+    {
+      "id": "QUHMOX_clean",
+      "catboost_C": 485.78887800279927
+    },
+    {
+      "id": "SONTIZ_clean",
+      "catboost_C": 249.93034554935366
+    },
+    {
+      "id": "YEDKUO_clean",
+      "catboost_C": 391.6409266077717
+    },
+    {
+      "id": "DAWCAH_clean",
+      "catboost_C": 278.46729174327453
+    },
+    {
+      "id": "QALHIX_clean",
+      "catboost_C": 350.04227947496264
+    },
+    {
+      "id": "RIWMUH_clean",
+      "catboost_C": 309.06452588058653
+    },
+    {
+      "id": "SIVQAR_clean",
+      "catboost_C": 340.40392880249783
+    },
+    {
+      "id": "QABKIQ_clean",
+      "catboost_C": 228.91439918073195
+    },
+    {
+      "id": "COJGEO_clean",
+      "catboost_C": 342.8811510617793
+    },
+    {
+      "id": "ILIQIF_clean",
+      "catboost_C": 352.10858398807324
+    },
+    {
+      "id": "BOTLED_clean",
+      "catboost_C": 386.7652701883966
+    },
+    {
+      "id": "HEMVEB_clean",
+      "catboost_C": 370.59595233090005
+    },
+    {
+      "id": "QAQNOO_clean",
+      "catboost_C": 228.31209750977285
+    },
+    {
+      "id": "HOGSIG_clean",
+      "catboost_C": 321.6883680223335
+    },
+    {
+      "id": "QOFCOF_clean",
+      "catboost_C": 420.51321864398767
+    },
+    {
+      "id": "BEYSEF_clean",
+      "catboost_C": 318.10639508563804
+    },
+    {
+      "id": "DEZKAW_clean",
+      "catboost_C": 411.30966599890274
+    },
+    {
+      "id": "JITPOS_SL",
+      "catboost_C": 242.59198084126547
+    },
+    {
+      "id": "REYCEF_clean",
+      "catboost_C": 425.84064042382954
+    },
+    {
+      "id": "BUXZAX_clean",
+      "catboost_C": 419.24319909541583
+    },
+    {
+      "id": "BASTUM_clean",
+      "catboost_C": 255.05434569065915
+    },
+    {
+      "id": "DONNAW01_SL",
+      "catboost_C": 423.6140124343336
+    },
+    {
+      "id": "IKOTUZ_clean",
+      "catboost_C": 399.1040421888146
+    },
+    {
+      "id": "OYIVIC_clean",
+      "catboost_C": 256.1858223754828
+    },
+    {
+      "id": "TETWEW_clean",
+      "catboost_C": 335.92669438916613
+    },
+    {
+      "id": "HOXSUK_clean",
+      "catboost_C": 373.4511088659523
+    },
+    {
+      "id": "ECIWOC_clean",
+      "catboost_C": 347.02459988033297
+    },
+    {
+      "id": "ALIXUP_clean",
+      "catboost_C": 293.39995876249145
+    },
+    {
+      "id": "ADUWIH_clean",
+      "catboost_C": 421.75796337999816
+    },
+    {
+      "id": "VEWKUF_clean",
+      "catboost_C": 393.883137153645
+    },
+    {
+      "id": "CAWZUX_clean",
+      "catboost_C": 367.33052445032075
+    },
+    {
+      "id": "ETEKEU_clean",
+      "catboost_C": 231.0851962841834
+    },
+    {
+      "id": "LIKDOA_clean",
+      "catboost_C": 277.396095770652
+    },
+    {
+      "id": "IQINAZ_clean",
+      "catboost_C": 337.616747592727
+    },
+    {
+      "id": "LAVTUZ_clean",
+      "catboost_C": 491.30302250229636
+    },
+    {
+      "id": "WOJZOM_clean",
+      "catboost_C": 549.2262480295412
+    },
+    {
+      "id": "UMIGAA_clean",
+      "catboost_C": 372.31614804819617
+    },
+    {
+      "id": "OGECOU_clean",
+      "catboost_C": 340.4464038462165
+    },
+    {
+      "id": "ZASJAG_clean",
+      "catboost_C": 387.633617006284
+    },
+    {
+      "id": "OXUNEB_clean",
+      "catboost_C": 401.9490112875615
+    },
+    {
+      "id": "WAHNEB_clean",
+      "catboost_C": 334.3813041012312
+    },
+    {
+      "id": "NUHZAS_clean",
+      "catboost_C": 327.054895352049
+    },
+    {
+      "id": "EBELUU_clean",
+      "catboost_C": 266.0017228711424
+    },
+    {
+      "id": "ESARUN_clean",
+      "catboost_C": 337.8368544695676
+    },
+    {
+      "id": "ENIHUG_clean",
+      "catboost_C": 294.8163028125228
+    },
+    {
+      "id": "EZIPEK_clean",
+      "catboost_C": 456.17378907622117
+    },
+    {
+      "id": "KAJZIH_clean",
+      "catboost_C": 335.7167535975102
+    },
+    {
+      "id": "VUKTOM_clean",
+      "catboost_C": 478.3805874644558
+    },
+    {
+      "id": "ROLCEC16_clean",
+      "catboost_C": 155.90625519191815
+    },
+    {
+      "id": "AFITEP_clean",
+      "catboost_C": 294.51797809464966
+    },
+    {
+      "id": "OPOBIF_clean",
+      "catboost_C": 355.13479950630045
+    },
+    {
+      "id": "HOHJAR_clean",
+      "catboost_C": 329.15351156957587
+    },
+    {
+      "id": "VUKJUI_clean",
+      "catboost_C": 475.82380129669207
+    },
+    {
+      "id": "FOXNIQ_clean",
+      "catboost_C": 434.0384796692184
+    },
+    {
+      "id": "GOTNEK_clean",
+      "catboost_C": 238.53726222046026
+    },
+    {
+      "id": "XENKIM_clean",
+      "catboost_C": 413.9176324236362
+    },
+    {
+      "id": "XULRIH_clean",
+      "catboost_C": 412.56885291984764
+    },
+    {
+      "id": "DOQHEX_clean",
+      "catboost_C": 378.27230821040285
+    },
+    {
+      "id": "LACGED_clean",
+      "catboost_C": 392.1861748671062
+    },
+    {
+      "id": "FEFCUQ_clean",
+      "catboost_C": 363.4328675805113
+    },
+    {
+      "id": "DALVAQ_clean",
+      "catboost_C": 359.20810905256377
+    },
+    {
+      "id": "KOSKIO01_clean",
+      "catboost_C": 253.3950613469881
+    },
+    {
+      "id": "MOFLAV_clean",
+      "catboost_C": 316.49900224250734
+    },
+    {
+      "id": "FIJDIM09_clean",
+      "catboost_C": 288.61306887385405
+    },
+    {
+      "id": "UFENEZ_clean",
+      "catboost_C": 380.16329605764594
+    },
+    {
+      "id": "DOPHOH_clean",
+      "catboost_C": 230.22048237811245
+    },
+    {
+      "id": "BUKRUW03_clean",
+      "catboost_C": 365.45586309280475
+    },
+    {
+      "id": "WOVDES_clean",
+      "catboost_C": 345.34744720855934
+    },
+    {
+      "id": "USOXEH_clean",
+      "catboost_C": 387.23552414389235
+    },
+    {
+      "id": "KAYBUJ_clean",
+      "catboost_C": 526.6754899842922
+    },
+    {
+      "id": "CODSUL_clean",
+      "catboost_C": 348.3430440298877
+    },
+    {
+      "id": "DAFHOJ_clean",
+      "catboost_C": 383.19470652839476
+    },
+    {
+      "id": "CUNFOH01_clean",
+      "catboost_C": 323.5158108902632
+    },
+    {
+      "id": "ZOZHON_clean",
+      "catboost_C": 372.8304895028609
+    },
+    {
+      "id": "QIVYUR_clean",
+      "catboost_C": 276.85471999076395
+    },
+    {
+      "id": "VIWKOD_clean",
+      "catboost_C": 298.3682642685179
+    },
+    {
+      "id": "TETZID_clean",
+      "catboost_C": 306.1780713187074
+    },
+    {
+      "id": "XUNRUV_clean",
+      "catboost_C": 445.50252520537094
+    },
+    {
+      "id": "ELERIY_clean",
+      "catboost_C": 310.6642978163532
+    },
+    {
+      "id": "QAGQEW_clean",
+      "catboost_C": 272.4983767427502
+    },
+    {
+      "id": "UXUZAP_clean",
+      "catboost_C": 326.88983387385184
+    },
+    {
+      "id": "SETQIT_clean",
+      "catboost_C": 329.3729774419044
+    },
+    {
+      "id": "OPIFUQ_clean",
+      "catboost_C": 360.47957621124965
+    },
+    {
+      "id": "GUXSIC_clean",
+      "catboost_C": 359.0759944374261
+    },
+    {
+      "id": "DITXOU_clean",
+      "catboost_C": 325.6450614420577
+    },
+    {
+      "id": "SABXEB_clean",
+      "catboost_C": 379.936773035576
+    },
+    {
+      "id": "VEMSUC_clean",
+      "catboost_C": 366.5831983035701
+    },
+    {
+      "id": "FAVHAO_clean",
+      "catboost_C": 364.80188682390053
+    },
+    {
+      "id": "AGONAM_clean",
+      "catboost_C": 341.8540287064892
+    },
+    {
+      "id": "LIKGUJ_clean",
+      "catboost_C": 279.5356179001973
+    },
+    {
+      "id": "NEXXIZ_clean",
+      "catboost_C": 447.98105657999304
+    },
+    {
+      "id": "GAJZAU_clean",
+      "catboost_C": 349.58148866151225
+    },
+    {
+      "id": "IQEWOQ_clean",
+      "catboost_C": 284.6878760953239
+    },
+    {
+      "id": "MAKGAJ_clean",
+      "catboost_C": 458.7435161322213
+    },
+    {
+      "id": "WOJZEC_clean",
+      "catboost_C": 545.9798829447889
+    },
+    {
+      "id": "IKETIC_clean",
+      "catboost_C": 350.4204728147165
+    },
+    {
+      "id": "BUVHEH_clean",
+      "catboost_C": 513.4999315986522
+    },
+    {
+      "id": "OKILIE_clean",
+      "catboost_C": 355.78368196025247
+    },
+    {
+      "id": "DUXSIA_clean",
+      "catboost_C": 342.0293109142357
+    },
+    {
+      "id": "SAJDIT_clean",
+      "catboost_C": 329.4408477362111
+    },
+    {
+      "id": "RUYQIN02_clean",
+      "catboost_C": 401.54548571848306
+    },
+    {
+      "id": "IZIHOQ_clean",
+      "catboost_C": 461.67450509031164
+    },
+    {
+      "id": "EDIKIL_clean",
+      "catboost_C": 405.63052008232535
+    },
+    {
+      "id": "NAHFIO_clean",
+      "catboost_C": 282.66193716470417
+    },
+    {
+      "id": "HEGPAL_clean",
+      "catboost_C": 330.18100136161416
+    },
+    {
+      "id": "NIZNAN_clean",
+      "catboost_C": 350.930384594569
+    },
+    {
+      "id": "VEJHID_clean",
+      "catboost_C": 296.95586871410546
+    },
+    {
+      "id": "FILYEG_clean",
+      "catboost_C": 347.9857353883874
+    },
+    {
+      "id": "ROLCEC13_clean",
+      "catboost_C": 155.90625519191815
+    },
+    {
+      "id": "EZUCIM_clean",
+      "catboost_C": 286.3067673566423
+    },
+    {
+      "id": "RESSAK_clean",
+      "catboost_C": 285.1383744252339
+    },
+    {
+      "id": "YIZGIZ_clean",
+      "catboost_C": 379.72255472431857
+    },
+    {
+      "id": "KAVTEI_clean",
+      "catboost_C": 382.4741802410511
+    },
+    {
+      "id": "VULKIX_clean",
+      "catboost_C": 373.12130857178124
+    },
+    {
+      "id": "MUGQAI_clean",
+      "catboost_C": 491.03086059929893
+    },
+    {
+      "id": "LELMIA01_clean",
+      "catboost_C": 517.0074263240044
+    },
+    {
+      "id": "TATPOV_clean",
+      "catboost_C": 420.2523341446783
+    },
+    {
+      "id": "EBOTOF_clean",
+      "catboost_C": 250.38116187010525
+    },
+    {
+      "id": "LIPQOR_clean",
+      "catboost_C": 275.8715110404451
+    },
+    {
+      "id": "JALLOA_clean",
+      "catboost_C": 322.35664867709426
+    },
+    {
+      "id": "HAPVEB_clean",
+      "catboost_C": 380.14197499413865
+    },
+    {
+      "id": "QOFKUT_clean",
+      "catboost_C": 312.36899465175657
+    },
+    {
+      "id": "OTUDEO_clean",
+      "catboost_C": 357.3629301227111
+    },
+    {
+      "id": "HASNUN_clean",
+      "catboost_C": 359.71966913543184
+    },
+    {
+      "id": "BEXPAX_clean",
+      "catboost_C": 355.41324677035357
+    },
+    {
+      "id": "EQOXIT_clean",
+      "catboost_C": 333.5009276770152
+    },
+    {
+      "id": "AXUDII04_clean",
+      "catboost_C": 264.385847171013
+    },
+    {
+      "id": "XADDUD_clean",
+      "catboost_C": 379.4917132465131
+    },
+    {
+      "id": "AMILOY_clean",
+      "catboost_C": 370.84492893650685
+    },
+    {
+      "id": "RAVFIF_clean",
+      "catboost_C": 403.96952406954966
+    },
+    {
+      "id": "ISIYUF01_clean",
+      "catboost_C": 321.3839041170644
+    },
+    {
+      "id": "UTOTUT_clean",
+      "catboost_C": 281.6297914636573
+    },
+    {
+      "id": "QEFNAQ_clean",
+      "catboost_C": 289.8071980207397
+    },
+    {
+      "id": "AMOYOR_clean",
+      "catboost_C": 294.733157633184
+    },
+    {
+      "id": "RUGHUY_clean",
+      "catboost_C": 307.71476462869435
+    },
+    {
+      "id": "BENZOL_clean",
+      "catboost_C": 326.7489842737791
+    },
+    {
+      "id": "GESFAN_clean",
+      "catboost_C": 406.0659962332675
+    },
+    {
+      "id": "TAZLOX_clean",
+      "catboost_C": 370.26245696446614
+    },
+    {
+      "id": "DONNAW_clean",
+      "catboost_C": 411.8757352298176
+    },
+    {
+      "id": "LUKREO_clean",
+      "catboost_C": 320.89645864976507
+    },
+    {
+      "id": "FIXVUE_clean",
+      "catboost_C": 147.68906505242757
+    },
+    {
+      "id": "POHMAC_clean",
+      "catboost_C": 471.44040813976056
+    },
+    {
+      "id": "MUPYUS_clean",
+      "catboost_C": 376.2886499630006
+    },
+    {
+      "id": "KOXFUA_clean",
+      "catboost_C": 283.1223884027518
+    },
+    {
+      "id": "IJEVEA_clean",
+      "catboost_C": 363.1910894421644
+    },
+    {
+      "id": "MURBEI_clean",
+      "catboost_C": 383.6011580896023
+    },
+    {
+      "id": "QIWGOU_clean",
+      "catboost_C": 359.3018461637354
+    },
+    {
+      "id": "RESWUI_clean",
+      "catboost_C": 537.3098045470745
+    },
+    {
+      "id": "FAVHES_clean",
+      "catboost_C": 372.89389535998106
+    },
+    {
+      "id": "ROLCEC15_clean",
+      "catboost_C": 155.90625519191815
+    },
+    {
+      "id": "CAVREY_clean",
+      "catboost_C": 382.83819378214764
+    },
+    {
+      "id": "EWUSUL_clean",
+      "catboost_C": 255.3346353147657
+    },
+    {
+      "id": "EXALIZ_clean",
+      "catboost_C": 324.795920194594
+    },
+    {
+      "id": "QIVZEC_clean",
+      "catboost_C": 284.5349753183622
+    },
+    {
+      "id": "KUMBUR_clean",
+      "catboost_C": 491.36229899739783
+    },
+    {
+      "id": "IGUCIY_clean",
+      "catboost_C": 284.95205680799637
+    },
+    {
+      "id": "OXALEF_clean",
+      "catboost_C": 420.1176911900225
+    },
+    {
+      "id": "VEDFUH_clean",
+      "catboost_C": 377.6466499121283
+    },
+    {
+      "id": "RIFGAQ_clean",
+      "catboost_C": 307.1463974179661
+    },
+    {
+      "id": "SALXEL_clean",
+      "catboost_C": 331.2158569077162
+    },
+    {
+      "id": "XIHXAP_clean",
+      "catboost_C": 418.93136858122807
+    },
+    {
+      "id": "OKIMAY_clean",
+      "catboost_C": 355.6971386331001
+    },
+    {
+      "id": "FORQIN_clean",
+      "catboost_C": 452.97515185371594
+    },
+    {
+      "id": "DUYVEA_clean",
+      "catboost_C": 301.1359217733028
+    },
+    {
+      "id": "ISIMUT_clean",
+      "catboost_C": 386.11997050157663
+    },
+    {
+      "id": "PASNEE_clean",
+      "catboost_C": 309.1134154764419
+    },
+    {
+      "id": "ALUJUN_clean",
+      "catboost_C": 473.22687564343045
+    },
+    {
+      "id": "WAQTEQ_clean",
+      "catboost_C": 385.8322055984833
+    },
+    {
+      "id": "CETHEQ_clean",
+      "catboost_C": 231.7293955050706
+    },
+    {
+      "id": "HIQWOV_clean",
+      "catboost_C": 375.59563827138675
+    },
+    {
+      "id": "GAYPED_clean",
+      "catboost_C": 372.4920305030911
+    },
+    {
+      "id": "SOJTOC_clean",
+      "catboost_C": 357.9383992631808
+    },
+    {
+      "id": "DEZKEA_clean",
+      "catboost_C": 408.51166308280085
+    },
+    {
+      "id": "KUKPOX_clean",
+      "catboost_C": 261.6781763137743
+    },
+    {
+      "id": "KOZSOJ_clean",
+      "catboost_C": 531.2007717525254
+    },
+    {
+      "id": "IXEJOL_clean",
+      "catboost_C": 391.19793828707384
+    },
+    {
+      "id": "HOWJEK_clean",
+      "catboost_C": 394.405657725106
+    },
+    {
+      "id": "AVUJIL_clean",
+      "catboost_C": 440.2106112002166
+    },
+    {
+      "id": "YOJMAN_clean",
+      "catboost_C": 347.77328255807
+    },
+    {
+      "id": "FUNFOL_clean",
+      "catboost_C": 364.8939087582132
+    },
+    {
+      "id": "AHAMAY_clean",
+      "catboost_C": 323.4640256849168
+    },
+    {
+      "id": "NIGFIT_clean",
+      "catboost_C": 430.087461601221
+    },
+    {
+      "id": "OVIZID_clean",
+      "catboost_C": 340.97632784612165
+    },
+    {
+      "id": "YOYWEQ_clean",
+      "catboost_C": 381.1342316501942
+    },
+    {
+      "id": "OBUFIB_SL",
+      "catboost_C": 282.75814499853556
+    },
+    {
+      "id": "KUCDOD_clean",
+      "catboost_C": 402.78821748804296
+    },
+    {
+      "id": "HEGNEN_clean",
+      "catboost_C": 328.9021553983065
+    },
+    {
+      "id": "TUTHOG_clean",
+      "catboost_C": 385.10193795544313
+    },
+    {
+      "id": "OTODOS_clean",
+      "catboost_C": 226.5798555123708
+    },
+    {
+      "id": "MAFLUD_clean",
+      "catboost_C": 407.52301731727545
+    },
+    {
+      "id": "EZEQOR_clean",
+      "catboost_C": 468.717463978056
+    },
+    {
+      "id": "EVUNEP_clean",
+      "catboost_C": 387.2369625727949
+    },
+    {
+      "id": "DIMKER_clean",
+      "catboost_C": 418.42152500145835
+    },
+    {
+      "id": "RIRDED_clean",
+      "catboost_C": 354.4189010452921
+    },
+    {
+      "id": "BUKRUW01_clean",
+      "catboost_C": 363.8927394948175
+    },
+    {
+      "id": "UCAXEC_clean",
+      "catboost_C": 285.2741798718712
+    },
+    {
+      "id": "APAYIB_clean",
+      "catboost_C": 525.2853886171299
+    },
+    {
+      "id": "ODONIF_clean",
+      "catboost_C": 241.94945010032228
+    },
+    {
+      "id": "DEYJOI_clean",
+      "catboost_C": 336.08144482304175
+    },
+    {
+      "id": "OTOLIU_clean",
+      "catboost_C": 295.7527224550535
+    },
+    {
+      "id": "KIJRUS_clean",
+      "catboost_C": 288.0814945054702
+    },
+    {
+      "id": "ETEJIX_clean",
+      "catboost_C": 213.25287926859602
+    },
+    {
+      "id": "UKEXEP_clean",
+      "catboost_C": 359.45360230854766
+    },
+    {
+      "id": "LUMYID_clean",
+      "catboost_C": 316.66071990027774
+    },
+    {
+      "id": "TEYLIU_clean",
+      "catboost_C": 360.4752192257857
+    },
+    {
+      "id": "SEQTEP_clean",
+      "catboost_C": 409.87419008328493
+    },
+    {
+      "id": "MUGHED_clean",
+      "catboost_C": 443.47491319385256
+    },
+    {
+      "id": "MEJZOS_clean",
+      "catboost_C": 446.52622361873756
+    },
+    {
+      "id": "PEFRID_clean",
+      "catboost_C": 416.6315239647172
+    },
+    {
+      "id": "YAZZEG_clean",
+      "catboost_C": 301.7035312659868
+    },
+    {
+      "id": "NADKEK_clean",
+      "catboost_C": 304.4923919756567
+    },
+    {
+      "id": "QOFDIA02_clean",
+      "catboost_C": 420.59634743619006
+    },
+    {
+      "id": "UZUNAF_clean",
+      "catboost_C": 249.80032493389547
+    },
+    {
+      "id": "WAXJAJ_clean",
+      "catboost_C": 362.54454392822305
+    },
+    {
+      "id": "YOYPUZ_clean",
+      "catboost_C": 389.26370296129227
+    },
+    {
+      "id": "UGOFED_clean",
+      "catboost_C": 358.707971196049
+    },
+    {
+      "id": "XICNOO_clean",
+      "catboost_C": 376.3560568632164
+    },
+    {
+      "id": "QITYOI_clean",
+      "catboost_C": 375.3335692139791
+    },
+    {
+      "id": "LUWYUY_clean",
+      "catboost_C": 282.88300846383333
+    },
+    {
+      "id": "LUMYUP_clean",
+      "catboost_C": 316.7824161614806
+    },
+    {
+      "id": "RUGYOJ_clean",
+      "catboost_C": 362.80706684768853
+    },
+    {
+      "id": "TIVFIO_clean",
+      "catboost_C": 253.59882974544632
+    },
+    {
+      "id": "BEXSAA_clean",
+      "catboost_C": 315.0976703072602
+    },
+    {
+      "id": "UKUBUY_clean",
+      "catboost_C": 350.2363299908595
+    },
+    {
+      "id": "UVUQAE_clean",
+      "catboost_C": 372.9416108022039
+    },
+    {
+      "id": "IXUQUO_clean",
+      "catboost_C": 314.51231539806133
+    },
+    {
+      "id": "XIVMEW01_clean",
+      "catboost_C": 399.2629871305736
+    },
+    {
+      "id": "WOSHET_clean",
+      "catboost_C": 429.65226085565166
+    },
+    {
+      "id": "GESDUF_clean",
+      "catboost_C": 424.44823189260046
+    },
+    {
+      "id": "ENESUN_clean",
+      "catboost_C": 549.2766428824382
+    },
+    {
+      "id": "QUSCEN_clean",
+      "catboost_C": 344.7853659758203
+    },
+    {
+      "id": "VUCTUK_clean",
+      "catboost_C": 346.6008660917674
+    },
+    {
+      "id": "QOFBIY02_clean",
+      "catboost_C": 420.605046697072
+    },
+    {
+      "id": "VEGXUC_clean",
+      "catboost_C": 411.8444500282319
+    },
+    {
+      "id": "OKIPUU_clean",
+      "catboost_C": 356.30370652686884
+    },
+    {
+      "id": "TANFEV_clean",
+      "catboost_C": 292.0871588338469
+    },
+    {
+      "id": "UDEPIE_clean",
+      "catboost_C": 292.4219224647966
+    },
+    {
+      "id": "HUZSUR_clean",
+      "catboost_C": 394.9813861755452
+    },
+    {
+      "id": "LUMZAW_clean",
+      "catboost_C": 316.6715059131591
+    },
+    {
+      "id": "PODKOK_clean",
+      "catboost_C": 247.07939800798493
+    },
+    {
+      "id": "YATDUV_clean",
+      "catboost_C": 383.6962189405494
+    },
+    {
+      "id": "MIFKUJ_clean",
+      "catboost_C": 410.46766752249414
+    },
+    {
+      "id": "LASWIN_clean",
+      "catboost_C": 318.20851755874537
+    },
+    {
+      "id": "FAHPOV_clean",
+      "catboost_C": 366.7561905033339
+    },
+    {
+      "id": "IWIPIO_clean",
+      "catboost_C": 353.36949575870693
+    },
+    {
+      "id": "QARTAG_clean",
+      "catboost_C": 304.20804386254673
+    },
+    {
+      "id": "BUGSIG_clean",
+      "catboost_C": 394.9511284818925
+    },
+    {
+      "id": "PACYIE_clean",
+      "catboost_C": 368.153668122015
+    },
+    {
+      "id": "QUSCAJ_clean",
+      "catboost_C": 393.34560488401854
+    },
+    {
+      "id": "PATNAB_clean",
+      "catboost_C": 213.51311939628084
+    },
+    {
+      "id": "XUMVOS_clean",
+      "catboost_C": 491.22763255582447
+    },
+    {
+      "id": "JUKNUA_clean",
+      "catboost_C": 415.4679851936153
+    },
+    {
+      "id": "YASNAJ_clean",
+      "catboost_C": 306.29799244290456
+    },
+    {
+      "id": "ZEDROR_clean",
+      "catboost_C": 357.7662208106644
+    },
+    {
+      "id": "MOYNIY_clean",
+      "catboost_C": 392.67120675202045
+    },
+    {
+      "id": "ATUXIY_clean",
+      "catboost_C": 412.85134486038964
+    },
+    {
+      "id": "RUWWOW01_clean",
+      "catboost_C": 402.52216437871334
+    },
+    {
+      "id": "DUYREV_clean",
+      "catboost_C": 410.54518823812987
+    },
+    {
+      "id": "FECZAQ_manual",
+      "catboost_C": 421.31674683477286
+    },
+    {
+      "id": "AZAFIS_clean",
+      "catboost_C": 413.9848066116905
+    },
+    {
+      "id": "ORANAY_clean",
+      "catboost_C": 451.750844093477
+    },
+    {
+      "id": "BEXSEE_clean",
+      "catboost_C": 327.03200791455197
+    },
+    {
+      "id": "ACOLOV_clean",
+      "catboost_C": 352.9047573687871
+    },
+    {
+      "id": "CAVMOD_clean",
+      "catboost_C": 401.4743429967493
+    },
+    {
+      "id": "RAYLOU_clean",
+      "catboost_C": 375.50941489610284
+    },
+    {
+      "id": "SANHIB_clean",
+      "catboost_C": 420.7947364904051
+    },
+    {
+      "id": "HIFTOG_clean",
+      "catboost_C": 414.9179471985062
+    },
+    {
+      "id": "CUYWUP_clean",
+      "catboost_C": 312.874976308496
+    },
+    {
+      "id": "WAHNOL_clean",
+      "catboost_C": 329.09876333917845
+    },
+    {
+      "id": "BOWNUY_clean",
+      "catboost_C": 201.64454173249916
+    },
+    {
+      "id": "NIWZIE14_clean",
+      "catboost_C": 395.64658966266245
+    },
+    {
+      "id": "XEGJIE_clean",
+      "catboost_C": 355.27461577495893
+    },
+    {
+      "id": "ECIWIW_clean",
+      "catboost_C": 325.8966575806638
+    },
+    {
+      "id": "NATXIR_clean",
+      "catboost_C": 409.7018041965346
+    },
+    {
+      "id": "DEYJIC_clean",
+      "catboost_C": 344.32238146266627
+    },
+    {
+      "id": "ZOXNEH_clean",
+      "catboost_C": 238.84175646095963
+    },
+    {
+      "id": "SAMLAV_manual",
+      "catboost_C": 309.92570438309633
+    },
+    {
+      "id": "DIWMON_clean",
+      "catboost_C": 473.4613437527411
+    },
+    {
+      "id": "LUYSEF_clean",
+      "catboost_C": 403.90801705109226
+    },
+    {
+      "id": "TIQGEG01_clean",
+      "catboost_C": 259.54511624538793
+    },
+    {
+      "id": "RUGGOR_clean",
+      "catboost_C": 307.91229086907236
+    },
+    {
+      "id": "ECUTON_clean",
+      "catboost_C": 333.8605507257154
+    },
+    {
+      "id": "TISLIR_clean",
+      "catboost_C": 338.9338749893775
+    },
+    {
+      "id": "ELERIX01_clean",
+      "catboost_C": 363.7084237704694
+    },
+    {
+      "id": "GOPTIQ_clean",
+      "catboost_C": 322.14084826346004
+    },
+    {
+      "id": "OCUQOT_clean",
+      "catboost_C": 382.6846144398349
+    },
+    {
+      "id": "LEVYOC_clean",
+      "catboost_C": 334.50554535982
+    },
+    {
+      "id": "UCEXAC_clean",
+      "catboost_C": 436.7276635337654
+    },
+    {
+      "id": "MAXHAW_clean",
+      "catboost_C": 402.954777777455
+    },
+    {
+      "id": "VAGBOX_clean",
+      "catboost_C": 356.33462810359003
+    },
+    {
+      "id": "OXALOP_clean",
+      "catboost_C": 461.1348945756676
+    },
+    {
+      "id": "BACGAQ_clean",
+      "catboost_C": 315.988273426249
+    },
+    {
+      "id": "YOYPIN_clean",
+      "catboost_C": 388.32864797075285
+    },
+    {
+      "id": "HOWPOZ_clean",
+      "catboost_C": 338.5611389750828
+    },
+    {
+      "id": "OWUHOF_clean",
+      "catboost_C": 396.8769680481216
+    },
+    {
+      "id": "XOFTIW_clean",
+      "catboost_C": 362.21178594866706
+    },
+    {
+      "id": "YARZEZ03_clean",
+      "catboost_C": 305.67566032790575
+    },
+    {
+      "id": "LUYHAP_clean",
+      "catboost_C": 290.9539666950624
+    },
+    {
+      "id": "HAZGOF06_clean_h",
+      "catboost_C": 534.7627452604771
+    },
+    {
+      "id": "NUFBOH_clean",
+      "catboost_C": 376.5659567568413
+    },
+    {
+      "id": "RIYWED_clean",
+      "catboost_C": 426.5536870763341
+    },
+    {
+      "id": "DURDAX_clean",
+      "catboost_C": 422.8206922345098
+    },
+    {
+      "id": "XOCWIX_clean",
+      "catboost_C": 421.1493435414224
+    },
+    {
+      "id": "EBOCOQ_clean",
+      "catboost_C": 285.51100491295256
+    },
+    {
+      "id": "SOCWOX_clean",
+      "catboost_C": 381.4879105281567
+    },
+    {
+      "id": "OSAWEL_clean",
+      "catboost_C": 313.8618245623838
+    },
+    {
+      "id": "ASIVAB_clean",
+      "catboost_C": 311.41605664512076
+    },
+    {
+      "id": "YOYVOZ_clean",
+      "catboost_C": 381.50219863840056
+    },
+    {
+      "id": "NAVFUM_clean",
+      "catboost_C": 341.80672539834046
+    },
+    {
+      "id": "ZUDXAZ_clean",
+      "catboost_C": 271.60101537712745
+    },
+    {
+      "id": "VECWUX_clean",
+      "catboost_C": 319.6976854691115
+    },
+    {
+      "id": "HUZXUX_clean",
+      "catboost_C": 322.1598686828784
+    },
+    {
+      "id": "OMITUB_clean",
+      "catboost_C": 293.5168639955423
+    },
+    {
+      "id": "DANROC_clean",
+      "catboost_C": 255.5009630515914
+    },
+    {
+      "id": "VUVZAP_clean",
+      "catboost_C": 332.017646278303
+    },
+    {
+      "id": "DOLPIF_clean",
+      "catboost_C": 438.11809512788477
+    },
+    {
+      "id": "UKUTEB_clean",
+      "catboost_C": 381.89421371573667
+    },
+    {
+      "id": "REWNEO01_clean",
+      "catboost_C": 274.2501345372128
+    },
+    {
+      "id": "GADHIF_clean",
+      "catboost_C": 367.01872753445906
+    },
+    {
+      "id": "ZILBIH_clean",
+      "catboost_C": 385.21838392056395
+    },
+    {
+      "id": "LUMDEC_clean",
+      "catboost_C": 313.3550463817257
+    },
+    {
+      "id": "GAJZIC_clean",
+      "catboost_C": 311.96600600056365
+    },
+    {
+      "id": "EKOPEA_clean",
+      "catboost_C": 386.5497421583722
+    },
+    {
+      "id": "FOKYIP_clean",
+      "catboost_C": 550.8108868402862
+    },
+    {
+      "id": "REVYUO_clean",
+      "catboost_C": 304.9258764153538
+    },
+    {
+      "id": "NIMWUD_clean",
+      "catboost_C": 354.4367095444194
+    },
+    {
+      "id": "PEJRED_clean",
+      "catboost_C": 359.7228211678192
+    },
+    {
+      "id": "VULFOZ_clean",
+      "catboost_C": 334.26630304268883
+    },
+    {
+      "id": "HOWSAP_clean",
+      "catboost_C": 277.1516886472777
+    },
+    {
+      "id": "EPECIN_clean",
+      "catboost_C": 426.2449283636547
+    },
+    {
+      "id": "WEDXEK_clean",
+      "catboost_C": 302.50473468130065
+    },
+    {
+      "id": "QAQHOG_clean",
+      "catboost_C": 450.63525378313636
+    },
+    {
+      "id": "QOMSES_clean",
+      "catboost_C": 275.1771888387855
+    },
+    {
+      "id": "ABEXEN_clean",
+      "catboost_C": 303.71615935407505
+    },
+    {
+      "id": "OJIDAN_clean",
+      "catboost_C": 504.45705270780735
+    },
+    {
+      "id": "XOCWET_clean",
+      "catboost_C": 424.8980148096881
+    },
+    {
+      "id": "BETDAH_clean",
+      "catboost_C": 504.8858896990435
+    },
+    {
+      "id": "APAZIC_clean",
+      "catboost_C": 536.2732224435464
+    },
+    {
+      "id": "PUFXIZ_clean",
+      "catboost_C": 380.39076000495953
+    },
+    {
+      "id": "PEDMER_clean",
+      "catboost_C": 546.177087133347
+    },
+    {
+      "id": "HISJIE_clean",
+      "catboost_C": 339.34838633138236
+    },
+    {
+      "id": "XEGJOK_clean",
+      "catboost_C": 353.7427209649878
+    },
+    {
+      "id": "BONNIC_clean",
+      "catboost_C": 297.97871441117303
+    },
+    {
+      "id": "FUTZOK_clean",
+      "catboost_C": 394.0712574554067
+    },
+    {
+      "id": "MIHLOF_clean",
+      "catboost_C": 401.460220896681
+    },
+    {
+      "id": "REGMOH_clean",
+      "catboost_C": 324.0499235189957
+    },
+    {
+      "id": "ARAFOP_clean",
+      "catboost_C": 268.9545806336781
+    },
+    {
+      "id": "DANVEU_clean",
+      "catboost_C": 466.8407232168339
+    },
+    {
+      "id": "XEQGAC_clean",
+      "catboost_C": 340.29806788071465
+    },
+    {
+      "id": "ESAROH_clean",
+      "catboost_C": 369.0796359989459
+    },
+    {
+      "id": "GEFYUN_clean",
+      "catboost_C": 393.2729749932205
+    },
+    {
+      "id": "LUFNEG_clean",
+      "catboost_C": 386.82073040110834
+    },
+    {
+      "id": "BEPREV03_clean",
+      "catboost_C": 431.85670372518155
+    },
+    {
+      "id": "FEHCIG_manual",
+      "catboost_C": 467.7167885475445
+    },
+    {
+      "id": "QOVSOL_clean",
+      "catboost_C": 337.8725511362187
+    },
+    {
+      "id": "FUNBAS_clean",
+      "catboost_C": 381.2511523093101
+    },
+    {
+      "id": "UJUQIB_clean",
+      "catboost_C": 305.9949855376068
+    },
+    {
+      "id": "FESBEM_clean",
+      "catboost_C": 428.35079145824704
+    },
+    {
+      "id": "PUGSOB_clean",
+      "catboost_C": 415.34501569865887
+    },
+    {
+      "id": "KUTHOY_clean",
+      "catboost_C": 368.8509472095219
+    },
+    {
+      "id": "POWBEK_clean",
+      "catboost_C": 257.83109032778145
+    },
+    {
+      "id": "YUZXAT_clean",
+      "catboost_C": 375.4003773643924
+    },
+    {
+      "id": "USORUR_clean",
+      "catboost_C": 403.0754405610916
+    },
+    {
+      "id": "EBIPIQ_clean",
+      "catboost_C": 300.8206004458663
+    },
+    {
+      "id": "JOLYEQ_clean",
+      "catboost_C": 428.84776278485
+    },
+    {
+      "id": "KATDAM_clean",
+      "catboost_C": 312.59207096427104
+    },
+    {
+      "id": "ZIDDIB_clean",
+      "catboost_C": 380.4930566637246
+    },
+    {
+      "id": "EBUREA_clean",
+      "catboost_C": 422.8254950157975
+    },
+    {
+      "id": "CIMTEZ_charged",
+      "catboost_C": 348.2945224698626
+    },
+    {
+      "id": "TIGQUX_clean",
+      "catboost_C": 465.9757477997064
+    },
+    {
+      "id": "WIFBAQ_clean",
+      "catboost_C": 269.8487174289063
+    },
+    {
+      "id": "ZASTUK_clean",
+      "catboost_C": 341.34080327050197
+    },
+    {
+      "id": "QUQHAM_clean",
+      "catboost_C": 300.80357792183196
+    },
+    {
+      "id": "YOYQEK_clean",
+      "catboost_C": 386.74828004343163
+    },
+    {
+      "id": "AGONEQ_clean",
+      "catboost_C": 339.49661142225506
+    },
+    {
+      "id": "ZOXTUD_clean",
+      "catboost_C": 337.08826548145
+    },
+    {
+      "id": "OWIHUZ_clean",
+      "catboost_C": 398.9361719666695
+    },
+    {
+      "id": "HIFTOG02_clean",
+      "catboost_C": 414.96998994379754
+    },
+    {
+      "id": "DIBJIJ_clean",
+      "catboost_C": 386.74271692133465
+    },
+    {
+      "id": "YUDFOU_clean",
+      "catboost_C": 332.5179159594887
+    },
+    {
+      "id": "SETRAM_clean",
+      "catboost_C": 359.0417412090673
+    },
+    {
+      "id": "KUMBOL_clean",
+      "catboost_C": 488.8067142760911
+    },
+    {
+      "id": "MIKJAR_clean",
+      "catboost_C": 344.91127486903025
+    },
+    {
+      "id": "IBUBAL_clean",
+      "catboost_C": 294.03851258942694
+    },
+    {
+      "id": "PIDMEV_clean",
+      "catboost_C": 413.6013097681983
+    },
+    {
+      "id": "LADQEP_clean",
+      "catboost_C": 495.2394812174226
+    },
+    {
+      "id": "EMOSOP_clean",
+      "catboost_C": 331.3978371206606
+    },
+    {
+      "id": "YOYWEQ01_clean",
+      "catboost_C": 382.62104070956497
+    },
+    {
+      "id": "NAQQED_clean",
+      "catboost_C": 522.9538714903343
+    },
+    {
+      "id": "MONWET_clean",
+      "catboost_C": 251.5399334609935
+    },
+    {
+      "id": "TONMEQ_clean",
+      "catboost_C": 330.15586512280595
+    },
+    {
+      "id": "DUDKUK_clean",
+      "catboost_C": 374.42323401942446
+    },
+    {
+      "id": "QOFBIY_clean",
+      "catboost_C": 420.605046697072
+    },
+    {
+      "id": "SABYAY_clean",
+      "catboost_C": 379.8470755185615
+    },
+    {
+      "id": "WIYFAM_clean",
+      "catboost_C": 413.1009212571731
+    },
+    {
+      "id": "XOVQAB_clean",
+      "catboost_C": 262.3502247586856
+    },
+    {
+      "id": "UWALEL_clean",
+      "catboost_C": 279.0320788253772
+    },
+    {
+      "id": "ASACON_clean",
+      "catboost_C": 362.0188283872717
+    },
+    {
+      "id": "NUWBOX_clean",
+      "catboost_C": 387.2806711655223
+    },
+    {
+      "id": "QOHYET_clean",
+      "catboost_C": 485.58020962073954
+    },
+    {
+      "id": "WAPSUE_clean",
+      "catboost_C": 587.9451010167523
+    },
+    {
+      "id": "WAJHOG_clean",
+      "catboost_C": 443.8569154097726
+    },
+    {
+      "id": "FORPIM_clean",
+      "catboost_C": 446.43504005003473
+    },
+    {
+      "id": "GITPIK_clean",
+      "catboost_C": 359.4393647746618
+    },
+    {
+      "id": "VULKOD_clean",
+      "catboost_C": 315.54190417949593
+    },
+    {
+      "id": "BIRSIG_clean",
+      "catboost_C": 388.82493300263195
+    },
+    {
+      "id": "OVIZOJ_clean",
+      "catboost_C": 346.82961338257337
+    },
+    {
+      "id": "XIDBUJ_clean",
+      "catboost_C": 334.2313160284561
+    },
+    {
+      "id": "WENLEI_clean",
+      "catboost_C": 405.5424024205414
+    },
+    {
+      "id": "EZEQUX_clean",
+      "catboost_C": 473.9930837444807
+    },
+    {
+      "id": "RAVVIU01_clean",
+      "catboost_C": 274.81303598203783
+    },
+    {
+      "id": "HICZEA_clean",
+      "catboost_C": 472.8031566639507
+    },
+    {
+      "id": "NIWZIE13_clean",
+      "catboost_C": 395.64658966266245
+    },
+    {
+      "id": "ZEBMAW_clean",
+      "catboost_C": 427.12854359364474
+    },
+    {
+      "id": "VEDGAO_clean",
+      "catboost_C": 371.0643951347466
+    },
+    {
+      "id": "HAZGOF08_clean_h",
+      "catboost_C": 534.8575128626514
+    },
+    {
+      "id": "OKILEA_clean",
+      "catboost_C": 370.44135436821455
+    },
+    {
+      "id": "PIZSAU_clean",
+      "catboost_C": 265.2616660721118
+    },
+    {
+      "id": "ROYRII_clean",
+      "catboost_C": 218.2775598152698
+    },
+    {
+      "id": "FOFHAK_clean",
+      "catboost_C": 372.85838011783227
+    },
+    {
+      "id": "SARNOQ_clean",
+      "catboost_C": 281.63610807744425
+    },
+    {
+      "id": "OKILUR_clean",
+      "catboost_C": 360.96322518049675
+    },
+    {
+      "id": "UDOVOA_clean",
+      "catboost_C": 412.4494284775449
+    },
+    {
+      "id": "COTVIS_clean",
+      "catboost_C": 382.40730084526314
+    },
+    {
+      "id": "HAWREE_clean",
+      "catboost_C": 245.52705448572692
+    },
+    {
+      "id": "FARHOX_ion_b",
+      "catboost_C": 350.33394660447965
+    },
+    {
+      "id": "MOLRIP_clean",
+      "catboost_C": 395.75805785103177
+    },
+    {
+      "id": "OMIMEE_clean",
+      "catboost_C": 291.4467430721328
+    },
+    {
+      "id": "BETHEP_clean",
+      "catboost_C": 308.45227194007083
+    },
+    {
+      "id": "EMAGAB_clean",
+      "catboost_C": 362.540438367755
+    },
+    {
+      "id": "UVAROZ_clean",
+      "catboost_C": 390.62559510652676
+    },
+    {
+      "id": "MAKFIQ_clean",
+      "catboost_C": 463.5324855628115
+    },
+    {
+      "id": "OFUYUL_SL",
+      "catboost_C": 306.199262384611
+    },
+    {
+      "id": "GEVYEN_clean",
+      "catboost_C": 357.0215874890019
+    },
+    {
+      "id": "VOCKUT_clean",
+      "catboost_C": 334.83842152416366
+    },
+    {
+      "id": "CEBDOD_clean",
+      "catboost_C": 350.6391247153021
+    },
+    {
+      "id": "NOHLAZ_clean",
+      "catboost_C": 415.9103716142539
+    },
+    {
+      "id": "YEGDAR_clean",
+      "catboost_C": 378.9664479946848
+    },
+    {
+      "id": "HAWWOT_clean",
+      "catboost_C": 323.8856268003774
+    },
+    {
+      "id": "BAKYOE_clean",
+      "catboost_C": 245.4268964025972
+    },
+    {
+      "id": "AGOFEJ_clean",
+      "catboost_C": 283.5402792323067
+    },
+    {
+      "id": "OFEHAK_clean",
+      "catboost_C": 328.7253503880663
+    },
+    {
+      "id": "ASADAA_clean",
+      "catboost_C": 338.4343492072659
+    },
+    {
+      "id": "GUBZAF_clean",
+      "catboost_C": 300.62328875023
+    },
+    {
+      "id": "QADWEY_clean",
+      "catboost_C": 331.9319348365205
+    },
+    {
+      "id": "KADLOT_clean",
+      "catboost_C": 284.9797940568587
+    },
+    {
+      "id": "ERULEK_clean",
+      "catboost_C": 351.31815427602487
+    },
+    {
+      "id": "MUJRIT_clean",
+      "catboost_C": 276.16526137054325
+    },
+    {
+      "id": "LEGGIO_clean",
+      "catboost_C": 384.8359574273281
+    },
+    {
+      "id": "ABEXIQ_clean",
+      "catboost_C": 366.7898098866476
+    },
+    {
+      "id": "HISGIB_clean",
+      "catboost_C": 356.1675702035958
+    },
+    {
+      "id": "EPISOM_clean",
+      "catboost_C": 225.25757518481893
+    },
+    {
+      "id": "JIXWUJ_clean",
+      "catboost_C": 281.1026100213132
+    },
+    {
+      "id": "TEZKAM_clean",
+      "catboost_C": 399.18202330439414
+    },
+    {
+      "id": "GAGQAI_clean",
+      "catboost_C": 213.46271007116252
+    },
+    {
+      "id": "YINCEF_clean",
+      "catboost_C": 361.8134393998639
+    },
+    {
+      "id": "CUTBOK_clean",
+      "catboost_C": 358.786943743176
+    },
+    {
+      "id": "SAKDEQ_clean",
+      "catboost_C": 473.2280841225341
+    },
+    {
+      "id": "BASTIA_clean",
+      "catboost_C": 262.23244740116587
+    },
+    {
+      "id": "DUXKEN_clean",
+      "catboost_C": 381.5553513710496
+    },
+    {
+      "id": "MATFIY_clean",
+      "catboost_C": 273.54779170280597
+    },
+    {
+      "id": "MUFYAP_clean",
+      "catboost_C": 439.7386970577136
+    },
+    {
+      "id": "XALMII_clean",
+      "catboost_C": 293.21247462612513
+    },
+    {
+      "id": "NUCBIY_clean",
+      "catboost_C": 406.4079954310531
+    },
+    {
+      "id": "OLANEW_clean",
+      "catboost_C": 400.69591297186355
+    },
+    {
+      "id": "YITHOA_clean",
+      "catboost_C": 306.954893217488
+    },
+    {
+      "id": "CISXEJ_clean",
+      "catboost_C": 353.49857971860035
+    },
+    {
+      "id": "BUQWER_clean",
+      "catboost_C": 276.84712840161046
+    },
+    {
+      "id": "URENEM_clean",
+      "catboost_C": 377.0852330623809
+    },
+    {
+      "id": "LULWUL_clean",
+      "catboost_C": 448.08482727352805
+    },
+    {
+      "id": "KEGYAX_clean",
+      "catboost_C": 247.7968797592021
+    },
+    {
+      "id": "IXURID_clean",
+      "catboost_C": 356.9054683113743
+    },
+    {
+      "id": "YUBQET_clean",
+      "catboost_C": 371.01716579779065
+    },
+    {
+      "id": "CISLUN_clean",
+      "catboost_C": 268.43797708559146
+    },
+    {
+      "id": "OLOPEM_clean",
+      "catboost_C": 351.0355124319512
+    },
+    {
+      "id": "PEVZAT_clean",
+      "catboost_C": 264.99690886197425
+    },
+    {
+      "id": "YOZRUC_clean",
+      "catboost_C": 299.22078565850404
+    },
+    {
+      "id": "WEHHIC_clean",
+      "catboost_C": 430.11238090941083
+    },
+    {
+      "id": "SIRZUQ_clean",
+      "catboost_C": 412.3645250083779
+    },
+    {
+      "id": "NIWZIE10_clean",
+      "catboost_C": 397.7123671559854
+    },
+    {
+      "id": "AQALIO_clean",
+      "catboost_C": 374.44099720045006
+    },
+    {
+      "id": "EQERAU_clean",
+      "catboost_C": 463.3535168429759
+    },
+    {
+      "id": "GUPNUC_clean",
+      "catboost_C": 185.11881276386362
+    },
+    {
+      "id": "EHODOV_SL",
+      "catboost_C": 399.4933707956182
+    },
+    {
+      "id": "GEGGIK01_clean",
+      "catboost_C": 360.90818229476236
+    },
+    {
+      "id": "TOBKEC_clean",
+      "catboost_C": 303.23178485551097
+    },
+    {
+      "id": "SABZED_clean",
+      "catboost_C": 372.7826918601105
+    },
+    {
+      "id": "VITYOO_clean",
+      "catboost_C": 444.0864727377402
+    },
+    {
+      "id": "COWMAD_clean",
+      "catboost_C": 437.4777880151947
+    },
+    {
+      "id": "FAVGUH_clean",
+      "catboost_C": 363.6953815980808
+    },
+    {
+      "id": "ZARVIZ_clean",
+      "catboost_C": 252.37176532229756
+    },
+    {
+      "id": "BETDIP_clean",
+      "catboost_C": 491.26522212181925
+    },
+    {
+      "id": "QOPPOC_clean",
+      "catboost_C": 255.81204072729435
+    },
+    {
+      "id": "VOPCIO_clean",
+      "catboost_C": 310.2622407266569
+    },
+    {
+      "id": "ETEKAQ_clean",
+      "catboost_C": 208.41208443906424
+    },
+    {
+      "id": "JIXWUJ02_clean",
+      "catboost_C": 281.06463534242323
+    },
+    {
+      "id": "IZERAI_clean",
+      "catboost_C": 421.90643224859633
+    },
+    {
+      "id": "MULXOH_clean",
+      "catboost_C": 456.9269402975121
+    },
+    {
+      "id": "LUSHOX04_clean",
+      "catboost_C": 418.5382878666825
+    },
+    {
+      "id": "ETEMIB_clean",
+      "catboost_C": 296.1654107550592
+    },
+    {
+      "id": "COMGUH_clean",
+      "catboost_C": 342.9304331031238
+    },
+    {
+      "id": "RUWXAJ_clean",
+      "catboost_C": 423.10750100621414
+    },
+    {
+      "id": "DOYHUW_clean",
+      "catboost_C": 381.83493482475274
+    },
+    {
+      "id": "GITVEL01_clean",
+      "catboost_C": 325.69186667548064
+    },
+    {
+      "id": "RUGJIO_clean",
+      "catboost_C": 335.91097492156945
+    },
+    {
+      "id": "QUFXIZ_clean",
+      "catboost_C": 373.20306494775684
+    },
+    {
+      "id": "OKITAE_clean",
+      "catboost_C": 341.64137908353683
+    },
+    {
+      "id": "UWUTIQ_clean",
+      "catboost_C": 409.75033012170326
+    },
+    {
+      "id": "XISXEE_clean",
+      "catboost_C": 389.4468207362032
+    },
+    {
+      "id": "OTIQAL_clean",
+      "catboost_C": 343.1520145857144
+    },
+    {
+      "id": "MEGBAD_clean",
+      "catboost_C": 387.3333161404199
+    },
+    {
+      "id": "VUKSOL_clean",
+      "catboost_C": 300.0863097312521
+    },
+    {
+      "id": "PUNFIO_clean",
+      "catboost_C": 316.18595421290945
+    },
+    {
+      "id": "GADFAV_clean",
+      "catboost_C": 383.6585901402806
+    },
+    {
+      "id": "WECFAN_clean",
+      "catboost_C": 285.74131814289757
+    },
+    {
+      "id": "AGUWUV_clean",
+      "catboost_C": 375.2419303897207
+    },
+    {
+      "id": "XUCSOF_clean",
+      "catboost_C": 372.639856236405
+    },
+    {
+      "id": "VAGBEN_clean",
+      "catboost_C": 319.26090976730205
+    },
+    {
+      "id": "PARFOF_clean_h",
+      "catboost_C": 416.17779278939065
+    },
+    {
+      "id": "COWREN_clean",
+      "catboost_C": 411.39466302637555
+    },
+    {
+      "id": "SIWZOP02_clean",
+      "catboost_C": 395.7223434540882
+    },
+    {
+      "id": "DOTFID_clean",
+      "catboost_C": 264.62076567372253
+    },
+    {
+      "id": "PEJMOI_clean",
+      "catboost_C": 376.1449467239626
+    },
+    {
+      "id": "UVUDUM_clean",
+      "catboost_C": 397.88173405862415
+    },
+    {
+      "id": "XACHOA_clean",
+      "catboost_C": 346.95291608043846
+    },
+    {
+      "id": "YARZEZ_clean",
+      "catboost_C": 293.74413936181304
+    },
+    {
+      "id": "PEVBUP_clean",
+      "catboost_C": 354.73991066198033
+    },
+    {
+      "id": "BINRUN_clean",
+      "catboost_C": 396.2985615187464
+    },
+    {
+      "id": "HIYMEJ_clean",
+      "catboost_C": 414.27904959059913
+    },
+    {
+      "id": "POSGAH_clean",
+      "catboost_C": 328.32357616281485
+    },
+    {
+      "id": "EMICUZ_clean",
+      "catboost_C": 332.124497341124
+    },
+    {
+      "id": "MAGBON_clean",
+      "catboost_C": 392.2303792104284
+    },
+    {
+      "id": "NUCCEV_clean",
+      "catboost_C": 352.68723569219605
+    },
+    {
+      "id": "YINCOP_clean",
+      "catboost_C": 361.8964747659943
+    },
+    {
+      "id": "PIBGAK_clean",
+      "catboost_C": 341.95610569019806
+    },
+    {
+      "id": "HOXSIY_clean",
+      "catboost_C": 359.2998339051819
+    },
+    {
+      "id": "YUKKAR_clean",
+      "catboost_C": 319.57909054651975
+    },
+    {
+      "id": "XOJWOJ_clean",
+      "catboost_C": 394.673640432109
+    },
+    {
+      "id": "ERIWAF_clean",
+      "catboost_C": 269.9852558419815
+    },
+    {
+      "id": "PODKUQ_clean",
+      "catboost_C": 233.47865434759353
+    },
+    {
+      "id": "IZIHEG_clean",
+      "catboost_C": 466.07845965563376
+    },
+    {
+      "id": "XEWDUA_clean",
+      "catboost_C": 364.71498556842306
+    },
+    {
+      "id": "XEVVUQ_clean",
+      "catboost_C": 299.96705139908386
+    },
+    {
+      "id": "TOVWIM_clean",
+      "catboost_C": 436.1973359200304
+    },
+    {
+      "id": "ERUNIQ_clean",
+      "catboost_C": 339.9816566408201
+    },
+    {
+      "id": "DIBXAP_clean",
+      "catboost_C": 330.7997664375736
+    },
+    {
+      "id": "TAKTIL_clean",
+      "catboost_C": 443.11015316466427
+    },
+    {
+      "id": "CAXTEC_clean",
+      "catboost_C": 280.470682288936
+    },
+    {
+      "id": "IBICIH_clean",
+      "catboost_C": 256.53355563241803
+    },
+    {
+      "id": "LODPUR_clean",
+      "catboost_C": 298.0115160656687
+    },
+    {
+      "id": "NUDMUW_clean",
+      "catboost_C": 490.3159411260308
+    },
+    {
+      "id": "HUVHIR_clean",
+      "catboost_C": 330.3817622306377
+    },
+    {
+      "id": "POWBIO_clean",
+      "catboost_C": 256.8096963499928
+    },
+    {
+      "id": "AVESOL_clean",
+      "catboost_C": 390.0219178380657
+    },
+    {
+      "id": "PUGJEI_clean",
+      "catboost_C": 418.05258933325183
+    },
+    {
+      "id": "QOFCAR_clean",
+      "catboost_C": 420.51321864398767
+    },
+    {
+      "id": "FERVOP_clean",
+      "catboost_C": 320.2865321301317
+    },
+    {
+      "id": "PEWKOT_clean",
+      "catboost_C": 325.5570033810678
+    },
+    {
+      "id": "EWESAC_clean",
+      "catboost_C": 321.63298438761194
+    },
+    {
+      "id": "DOQRUY_clean",
+      "catboost_C": 393.3558851637881
+    },
+    {
+      "id": "OVIDON_clean",
+      "catboost_C": 311.8090860735103
+    },
+    {
+      "id": "WATPIT_clean",
+      "catboost_C": 280.27200129170285
+    },
+    {
+      "id": "ODEZAB_clean",
+      "catboost_C": 299.61537165572196
+    },
+    {
+      "id": "EXIDOF_clean",
+      "catboost_C": 339.89683988277454
+    },
+    {
+      "id": "ZOZPUB_clean",
+      "catboost_C": 292.58986155732646
+    },
+    {
+      "id": "VEMMEG_clean",
+      "catboost_C": 179.43683231846543
+    },
+    {
+      "id": "EMUVAL_clean",
+      "catboost_C": 391.7339225754098
+    },
+    {
+      "id": "OHIHET_clean",
+      "catboost_C": 276.94788789618275
+    },
+    {
+      "id": "REYBAA_clean",
+      "catboost_C": 362.8960266621033
+    },
+    {
+      "id": "CIWYUD_clean",
+      "catboost_C": 385.35005554009535
+    },
+    {
+      "id": "VEHJOJ_clean",
+      "catboost_C": 337.4680423016898
+    },
+    {
+      "id": "ANEHEI_clean",
+      "catboost_C": 396.8301711506866
+    },
+    {
+      "id": "BOXYEU_clean",
+      "catboost_C": 302.3386560730932
+    },
+    {
+      "id": "MOLKAB_clean",
+      "catboost_C": 383.32968025178786
+    },
+    {
+      "id": "NOBVOR_clean",
+      "catboost_C": 325.57150838883337
+    },
+    {
+      "id": "LACGAZ_clean",
+      "catboost_C": 417.7021936917007
+    },
+    {
+      "id": "GALCAZ_clean",
+      "catboost_C": 356.79400782586964
+    },
+    {
+      "id": "AHOKOX_clean",
+      "catboost_C": 492.016079668885
+    },
+    {
+      "id": "HAPGIR_clean",
+      "catboost_C": 322.292391998959
+    },
+    {
+      "id": "COSMII_clean",
+      "catboost_C": 371.26194737800813
+    },
+    {
+      "id": "KEBFII_clean",
+      "catboost_C": 296.0867325142171
+    },
+    {
+      "id": "ATUXUK_clean",
+      "catboost_C": 453.2554969789724
+    },
+    {
+      "id": "KOSKAG_clean",
+      "catboost_C": 253.09515800281204
+    },
+    {
+      "id": "NIMPEG01_clean",
+      "catboost_C": 282.69373299391447
+    },
+    {
+      "id": "OKIPOO_clean",
+      "catboost_C": 389.5413289698767
+    },
+    {
+      "id": "WUDTIA_clean",
+      "catboost_C": 494.543673564183
+    },
+    {
+      "id": "WAYMAM_clean",
+      "catboost_C": 437.18323378326266
+    },
+    {
+      "id": "RAVVIU_clean",
+      "catboost_C": 274.81303598203783
+    },
+    {
+      "id": "FIRNAX01_clean",
+      "catboost_C": 324.7260656225142
+    },
+    {
+      "id": "QOFLAA_clean",
+      "catboost_C": 286.4409968338658
+    },
+    {
+      "id": "OWIJOV_clean",
+      "catboost_C": 398.97231052327265
+    },
+    {
+      "id": "JOFKIA_clean",
+      "catboost_C": 286.7525687696145
+    },
+    {
+      "id": "MUMYAW_clean",
+      "catboost_C": 557.6306705754187
+    },
+    {
+      "id": "ALUKIC_clean",
+      "catboost_C": 491.59778473806085
+    },
+    {
+      "id": "NAHDIM_clean",
+      "catboost_C": 494.40442619775024
+    },
+    {
+      "id": "NISBEX_clean",
+      "catboost_C": 343.10415959754073
+    },
+    {
+      "id": "BETGAK_clean",
+      "catboost_C": 492.9538534517301
+    },
+    {
+      "id": "YUWKEH_clean",
+      "catboost_C": 430.9420710023296
+    },
+    {
+      "id": "LULVOF_clean",
+      "catboost_C": 355.7269258207829
+    },
+    {
+      "id": "KUGCOF_clean",
+      "catboost_C": 281.1889829448361
+    },
+    {
+      "id": "BUCVAY_clean",
+      "catboost_C": 374.9285313554148
+    },
+    {
+      "id": "MAWFEY_clean",
+      "catboost_C": 291.47746549518934
+    },
+    {
+      "id": "EXEMUR_clean",
+      "catboost_C": 358.00266653214385
+    },
+    {
+      "id": "SETQEP_clean",
+      "catboost_C": 332.1810401390916
+    },
+    {
+      "id": "SADLEQ_clean",
+      "catboost_C": 480.26905927330307
+    },
+    {
+      "id": "COPXOV_clean",
+      "catboost_C": 376.4362374933086
+    },
+    {
+      "id": "GOQTIR_clean",
+      "catboost_C": 400.3866331494445
+    },
+    {
+      "id": "ADAXEK_clean",
+      "catboost_C": 313.1650256648791
+    },
+    {
+      "id": "GAXKOH_clean",
+      "catboost_C": 383.6077689340557
+    },
+    {
+      "id": "NOFHOG_clean",
+      "catboost_C": 396.6407722638145
+    },
+    {
+      "id": "LIHSIF_clean",
+      "catboost_C": 378.8105100054804
+    },
+    {
+      "id": "AWAJIT_clean",
+      "catboost_C": 359.4518539768907
+    },
+    {
+      "id": "ZOMNEW_clean",
+      "catboost_C": 254.3376359180391
+    },
+    {
+      "id": "IGUTEK_clean",
+      "catboost_C": 391.63989855007026
+    },
+    {
+      "id": "SIVGUB_clean",
+      "catboost_C": 411.0967154509414
+    },
+    {
+      "id": "OHAZAZ_clean",
+      "catboost_C": 328.36693084633475
+    },
+    {
+      "id": "WOYJID_clean",
+      "catboost_C": 414.4998843423982
+    },
+    {
+      "id": "JUSBAC_clean",
+      "catboost_C": 366.5848091860497
+    },
+    {
+      "id": "BERFIP_clean",
+      "catboost_C": 363.86227121955113
+    },
+    {
+      "id": "BOPHEV_clean",
+      "catboost_C": 362.77537859338
+    },
+    {
+      "id": "KOFVOS_clean",
+      "catboost_C": 402.9855310800129
+    },
+    {
+      "id": "KOSJUZ_clean",
+      "catboost_C": 253.28427850316706
+    },
+    {
+      "id": "QOVWOP_clean",
+      "catboost_C": 334.05132502886795
+    },
+    {
+      "id": "VETTIZ_charged",
+      "catboost_C": 443.8162133539759
+    },
+    {
+      "id": "HEYBIX_clean",
+      "catboost_C": 395.1634709555733
+    },
+    {
+      "id": "OTABES_clean",
+      "catboost_C": 361.61541112700155
+    },
+    {
+      "id": "ASIQEA_clean",
+      "catboost_C": 323.1465719691726
+    },
+    {
+      "id": "OCUSOV_clean",
+      "catboost_C": 382.33888301199374
+    },
+    {
+      "id": "QUQFOY_clean",
+      "catboost_C": 411.44798512178585
+    },
+    {
+      "id": "UKUBOS_clean",
+      "catboost_C": 334.43618981489976
+    },
+    {
+      "id": "HAZNIH_clean",
+      "catboost_C": 356.06269559683625
+    },
+    {
+      "id": "GOBSUM_clean",
+      "catboost_C": 363.5261720992613
+    },
+    {
+      "id": "KOSMAI_clean",
+      "catboost_C": 252.82073435154376
+    },
+    {
+      "id": "HOMRIL_clean",
+      "catboost_C": 303.1532664299145
+    },
+    {
+      "id": "DUPKAC_clean",
+      "catboost_C": 431.9242501431101
+    },
+    {
+      "id": "RUYQIN_clean",
+      "catboost_C": 382.05365442695427
+    },
+    {
+      "id": "FALZEY_clean",
+      "catboost_C": 316.1731305291736
+    },
+    {
+      "id": "FAMQES_clean",
+      "catboost_C": 264.00467907460956
+    },
+    {
+      "id": "NERVEL_clean",
+      "catboost_C": 316.9643460908551
+    },
+    {
+      "id": "QUSRUT_clean",
+      "catboost_C": 310.9645481663677
+    },
+    {
+      "id": "EQERIC_clean",
+      "catboost_C": 515.7667703891498
+    },
+    {
+      "id": "RAZYIC_clean",
+      "catboost_C": 379.7796328910042
+    },
+    {
+      "id": "QEVKOS_clean",
+      "catboost_C": 302.14629141861496
+    },
+    {
+      "id": "KIYMAI_clean",
+      "catboost_C": 485.4313639613813
+    },
+    {
+      "id": "KAVTUY_clean",
+      "catboost_C": 388.6916337559924
+    },
+    {
+      "id": "UXIQOJ_clean",
+      "catboost_C": 439.6737460663616
+    },
+    {
+      "id": "OBUREL_clean",
+      "catboost_C": 309.0644738831831
+    },
+    {
+      "id": "QOFDIA05_clean",
+      "catboost_C": 420.5197972452473
+    },
+    {
+      "id": "EPOXAJ_clean",
+      "catboost_C": 306.17204231650487
+    },
+    {
+      "id": "MAKGEN_clean",
+      "catboost_C": 397.46042192766134
+    },
+    {
+      "id": "OTAQAD_clean",
+      "catboost_C": 384.93004490178953
+    },
+    {
+      "id": "OCUQUZ_clean",
+      "catboost_C": 376.3941481509283
+    },
+    {
+      "id": "SADMIV_clean",
+      "catboost_C": 333.06567853246565
+    },
+    {
+      "id": "ITIPOS_clean",
+      "catboost_C": 252.15877610415035
+    },
+    {
+      "id": "REYPIW_clean",
+      "catboost_C": 308.70594048621894
+    },
+    {
+      "id": "NIWZIE17_clean",
+      "catboost_C": 395.64658966266245
+    },
+    {
+      "id": "YARKEJ_clean",
+      "catboost_C": 324.1360075730231
+    },
+    {
+      "id": "NAQQON_clean",
+      "catboost_C": 503.6111089639958
+    },
+    {
+      "id": "YARZEZ02_clean",
+      "catboost_C": 299.9300334976831
+    },
+    {
+      "id": "HEGNOX_clean",
+      "catboost_C": 323.5742671362144
+    },
+    {
+      "id": "HEDBEZ_clean",
+      "catboost_C": 420.16349370575796
+    },
+    {
+      "id": "IGIZEF_clean",
+      "catboost_C": 272.8769772568927
+    },
+    {
+      "id": "IDORIE_clean",
+      "catboost_C": 339.62966937127055
+    },
+    {
+      "id": "HUZLIY_clean",
+      "catboost_C": 461.5402069380442
+    },
+    {
+      "id": "NUHRAL_clean",
+      "catboost_C": 469.88194490494567
+    },
+    {
+      "id": "DIYKED_clean",
+      "catboost_C": 303.4139280729473
+    },
+    {
+      "id": "LABGAY_clean",
+      "catboost_C": 374.2747728476512
+    },
+    {
+      "id": "NIVZOJ_clean",
+      "catboost_C": 308.84143157572424
+    },
+    {
+      "id": "SODQOT_clean",
+      "catboost_C": 269.9114421321601
+    },
+    {
+      "id": "IYAJUP_clean",
+      "catboost_C": 387.3186613725718
+    },
+    {
+      "id": "HOQMUX_clean",
+      "catboost_C": 472.8563188556348
+    },
+    {
+      "id": "FUNCEX_clean",
+      "catboost_C": 375.8129101845567
+    },
+    {
+      "id": "EQEREY_clean",
+      "catboost_C": 478.0931491855038
+    },
+    {
+      "id": "QADVUN_clean",
+      "catboost_C": 315.7400670683253
+    },
+    {
+      "id": "BOPHIZ_clean",
+      "catboost_C": 354.15910995678223
+    },
+    {
+      "id": "GAGSUF_clean",
+      "catboost_C": 191.93289288029837
+    },
+    {
+      "id": "REHVEH_clean",
+      "catboost_C": 304.62237940193535
+    },
+    {
+      "id": "NOFQOQ_clean",
+      "catboost_C": 285.2237434426022
+    },
+    {
+      "id": "VEHJUP_clean",
+      "catboost_C": 335.13341861214434
+    },
+    {
+      "id": "AMODUC_clean",
+      "catboost_C": 554.812751205155
+    },
+    {
+      "id": "HOJLUP_clean",
+      "catboost_C": 330.12176415351996
+    },
+    {
+      "id": "IGUCET_clean",
+      "catboost_C": 361.53996858319897
+    },
+    {
+      "id": "EFILUA_clean",
+      "catboost_C": 381.89392915875436
+    },
+    {
+      "id": "JORRAL_clean",
+      "catboost_C": 325.59283305100763
+    },
+    {
+      "id": "KAKBUW_clean",
+      "catboost_C": 523.8580298944564
+    },
+    {
+      "id": "PAPPIH_clean",
+      "catboost_C": 263.1591447021374
+    },
+    {
+      "id": "BASSOF_clean",
+      "catboost_C": 255.73702069007277
+    },
+    {
+      "id": "HIWXER01_SL",
+      "catboost_C": 386.0921881230431
+    },
+    {
+      "id": "GIYSEN_clean",
+      "catboost_C": 255.04231715339705
+    },
+    {
+      "id": "OTUXUX_clean",
+      "catboost_C": 318.4155748099625
+    },
+    {
+      "id": "SIVJIS_clean",
+      "catboost_C": 330.4909555663052
+    },
+    {
+      "id": "RUHFIL_clean",
+      "catboost_C": 161.12986296753627
+    },
+    {
+      "id": "DOQHAT_clean",
+      "catboost_C": 370.7775611028442
+    },
+    {
+      "id": "NUDMEG_clean",
+      "catboost_C": 488.99076780125336
+    },
+    {
+      "id": "KOTSIX_clean",
+      "catboost_C": 362.86728708299
+    },
+    {
+      "id": "XIHXET_clean",
+      "catboost_C": 417.00771721033163
+    },
+    {
+      "id": "AZAWAB_clean",
+      "catboost_C": 307.61055338160867
+    },
+    {
+      "id": "ALAHUS_clean",
+      "catboost_C": 438.43177252610315
+    },
+    {
+      "id": "XICYIT_SL",
+      "catboost_C": 392.1324241091847
+    },
+    {
+      "id": "AVESUR_clean",
+      "catboost_C": 360.8046904589219
+    },
+    {
+      "id": "NUGROX_clean",
+      "catboost_C": 327.05629842874305
+    },
+    {
+      "id": "DUJRAD_clean",
+      "catboost_C": 367.9194310163223
+    },
+    {
+      "id": "GEGSIW_clean",
+      "catboost_C": 380.2496769149569
+    },
+    {
+      "id": "VEHRIL_clean",
+      "catboost_C": 470.44370477791983
+    },
+    {
+      "id": "FOWTOC_clean",
+      "catboost_C": 376.5659056909684
+    },
+    {
+      "id": "REWSUJ_clean",
+      "catboost_C": 294.4636733963992
+    },
+    {
+      "id": "WAYMIU_manual",
+      "catboost_C": 433.1155052594202
+    },
+    {
+      "id": "ZAVQIY_clean",
+      "catboost_C": 354.86524208833197
+    },
+    {
+      "id": "QOSKAM_clean",
+      "catboost_C": 321.84442470693705
+    },
+    {
+      "id": "BUCVIG_clean",
+      "catboost_C": 367.0350478276179
+    },
+    {
+      "id": "XOJPIW_charged",
+      "catboost_C": 207.62146064358876
+    },
+    {
+      "id": "XILLIP_clean",
+      "catboost_C": 361.32500634151944
+    },
+    {
+      "id": "ESASAU_clean",
+      "catboost_C": 361.5482080930494
+    },
+    {
+      "id": "YOYPAF_clean",
+      "catboost_C": 406.7131325171253
+    },
+    {
+      "id": "NIMXIS_clean",
+      "catboost_C": 356.8728768155617
+    },
+    {
+      "id": "GUFXEM_clean",
+      "catboost_C": 413.8405082945501
+    },
+    {
+      "id": "FAKGOP_clean",
+      "catboost_C": 391.92610332863825
+    },
+    {
+      "id": "DUBBEI_clean",
+      "catboost_C": 292.754862909426
+    },
+    {
+      "id": "HOFMAS_clean",
+      "catboost_C": 273.5348873347035
+    },
+    {
+      "id": "DOMCUE_clean",
+      "catboost_C": 358.26412956954266
+    },
+    {
+      "id": "HOFSUS_clean",
+      "catboost_C": 374.07258442236997
+    },
+    {
+      "id": "HUYKAN_clean",
+      "catboost_C": 180.98801756773724
+    },
+    {
+      "id": "ZOXVEP_clean",
+      "catboost_C": 320.27744459690183
+    },
+    {
+      "id": "SOCNAB_clean",
+      "catboost_C": 292.4509037829832
+    },
+    {
+      "id": "NOHLED_clean",
+      "catboost_C": 380.6922295080925
+    },
+    {
+      "id": "FITJEY_clean",
+      "catboost_C": 385.03146229604977
+    },
+    {
+      "id": "RESWUI02_clean",
+      "catboost_C": 535.9359301486022
+    },
+    {
+      "id": "VAPBEV_clean",
+      "catboost_C": 240.8379605362311
+    },
+    {
+      "id": "YUNJEX_clean",
+      "catboost_C": 231.01900524669887
+    },
+    {
+      "id": "FUFTUX_clean",
+      "catboost_C": 331.41606349207103
+    },
+    {
+      "id": "POKGEC_clean",
+      "catboost_C": 375.428799494142
+    },
+    {
+      "id": "YAJXUF_clean",
+      "catboost_C": 388.985695180048
+    },
+    {
+      "id": "DOHNUL_clean",
+      "catboost_C": 331.311933611423
+    },
+    {
+      "id": "SOTXEG_neutral",
+      "catboost_C": 482.96705423172455
+    },
+    {
+      "id": "OVIZUP_clean",
+      "catboost_C": 337.3003056158208
+    },
+    {
+      "id": "YARKAF_clean",
+      "catboost_C": 304.2094917807892
+    },
+    {
+      "id": "FEGNIQ_clean",
+      "catboost_C": 369.9824395434728
+    },
+    {
+      "id": "ZEKRIS_clean",
+      "catboost_C": 416.9779928663987
+    },
+    {
+      "id": "HUCXIO_clean",
+      "catboost_C": 535.5875703242077
+    },
+    {
+      "id": "OGAQES_clean",
+      "catboost_C": 421.43901309098715
+    },
+    {
+      "id": "JOQZUM_clean",
+      "catboost_C": 300.7715618682911
+    },
+    {
+      "id": "NUFBEX_clean",
+      "catboost_C": 375.6457726973712
+    },
+    {
+      "id": "XEXLET_clean",
+      "catboost_C": 382.36611530423147
+    },
+    {
+      "id": "ULASAD_clean",
+      "catboost_C": 218.20445402877672
+    },
+    {
+      "id": "JUSKAL_clean",
+      "catboost_C": 389.2889764052841
+    },
+    {
+      "id": "NANNEY_clean",
+      "catboost_C": 320.48124002500913
+    },
+    {
+      "id": "FOPBAP_clean",
+      "catboost_C": 347.53482379695936
+    },
+    {
+      "id": "VUNXUY_clean",
+      "catboost_C": 293.481987471698
+    },
+    {
+      "id": "EXOZIB_clean",
+      "catboost_C": 291.24273723414586
+    },
+    {
+      "id": "ALURIJ_clean",
+      "catboost_C": 271.51864089238336
+    },
+    {
+      "id": "HUCWOT_clean",
+      "catboost_C": 525.7723948200719
+    },
+    {
+      "id": "SANHUN_clean",
+      "catboost_C": 382.11046329536276
+    },
+    {
+      "id": "LIPQIL_clean",
+      "catboost_C": 251.9793610099945
+    },
+    {
+      "id": "UWOWAF_clean",
+      "catboost_C": 357.3847516923824
+    },
+    {
+      "id": "TUKDAG_clean",
+      "catboost_C": 323.2335628731667
+    },
+    {
+      "id": "YOCDUR_clean",
+      "catboost_C": 440.4593161500756
+    },
+    {
+      "id": "HOZFEJ_clean",
+      "catboost_C": 344.71681024172045
+    },
+    {
+      "id": "YOYQAG_clean",
+      "catboost_C": 389.5393717752513
+    },
+    {
+      "id": "OKIQAB_clean",
+      "catboost_C": 378.60459848021577
+    },
+    {
+      "id": "YITHIU01_clean",
+      "catboost_C": 286.37765467474435
+    },
+    {
+      "id": "IJEXIF_clean",
+      "catboost_C": 367.93882196507417
+    },
+    {
+      "id": "KUHNEI_clean",
+      "catboost_C": 358.982272362855
+    },
+    {
+      "id": "LEYQUD_clean",
+      "catboost_C": 453.1904099000538
+    },
+    {
+      "id": "CUQSAK_clean",
+      "catboost_C": 287.0662428186163
+    },
+    {
+      "id": "TAKGUK_clean",
+      "catboost_C": 352.30740390609327
+    },
+    {
+      "id": "ADAXIO_clean",
+      "catboost_C": 325.3840912785605
+    },
+    {
+      "id": "PUNSIB_clean",
+      "catboost_C": 342.3973625037674
+    },
+    {
+      "id": "SEHSII_clean",
+      "catboost_C": 483.1866179008284
+    },
+    {
+      "id": "LAZHUR_clean",
+      "catboost_C": 379.1700217484779
+    },
+    {
+      "id": "KOSLEL_clean",
+      "catboost_C": 322.5164388882538
+    },
+    {
+      "id": "ELEROD_clean",
+      "catboost_C": 362.07888135816415
+    },
+    {
+      "id": "CUFJUK_clean",
+      "catboost_C": 416.8669950448282
+    },
+    {
+      "id": "GAJZEY_clean",
+      "catboost_C": 323.03210825402357
+    },
+    {
+      "id": "GEFFUT_clean",
+      "catboost_C": 373.7071000137669
+    },
+    {
+      "id": "UMOKIS_clean",
+      "catboost_C": 340.15994973294323
+    },
+    {
+      "id": "URUVUA_clean",
+      "catboost_C": 262.7434589108376
+    },
+    {
+      "id": "FAMHAE01_clean",
+      "catboost_C": 237.67211831338116
+    },
+    {
+      "id": "KIXXOG_clean",
+      "catboost_C": 533.002248676677
+    },
+    {
+      "id": "TIKXER_clean",
+      "catboost_C": 375.89543211388474
+    },
+    {
+      "id": "ZEJCUO_clean",
+      "catboost_C": 475.05398212994066
+    },
+    {
+      "id": "NUDMOQ_clean",
+      "catboost_C": 490.80186711111753
+    },
+    {
+      "id": "GIYSUD_clean",
+      "catboost_C": 300.0397801343771
+    },
+    {
+      "id": "HEGNIR_clean",
+      "catboost_C": 321.71184798141354
+    },
+    {
+      "id": "FUWYAY_clean",
+      "catboost_C": 336.62373872280386
+    },
+    {
+      "id": "LALFUB_clean",
+      "catboost_C": 267.2678093474259
+    },
+    {
+      "id": "FORPUY_clean",
+      "catboost_C": 448.8849600582089
+    },
+    {
+      "id": "XEGKAX_clean",
+      "catboost_C": 338.8064555287067
+    },
+    {
+      "id": "WECFAN01_clean",
+      "catboost_C": 292.8480116092564
+    },
+    {
+      "id": "XOQXOR_SL",
+      "catboost_C": 410.62494226281905
+    },
+    {
+      "id": "DAWBOU_clean",
+      "catboost_C": 270.8984607562584
+    },
+    {
+      "id": "KUTRUO_clean",
+      "catboost_C": 394.81979878134877
+    },
+    {
+      "id": "XUWTAK_clean",
+      "catboost_C": 352.52263224638887
+    },
+    {
+      "id": "CUKVUA_clean",
+      "catboost_C": 228.71126253509868
+    },
+    {
+      "id": "WENKEH_clean",
+      "catboost_C": 404.33596580287593
+    },
+    {
+      "id": "YOYVOZ01_clean",
+      "catboost_C": 373.71697998273345
+    },
+    {
+      "id": "GUDJOG_clean",
+      "catboost_C": 251.1966604168558
+    },
+    {
+      "id": "CISMIC_clean",
+      "catboost_C": 364.1525410285137
+    },
+    {
+      "id": "HOCDIO_clean",
+      "catboost_C": 295.3487363621224
+    },
+    {
+      "id": "WIZDEP_clean",
+      "catboost_C": 390.476186977088
+    },
+    {
+      "id": "YELYOE_clean",
+      "catboost_C": 341.1544294790549
+    },
+    {
+      "id": "KOGYIP_clean",
+      "catboost_C": 256.40081140969215
+    },
+    {
+      "id": "HENYUV_clean",
+      "catboost_C": 422.8404248507806
+    },
+    {
+      "id": "DUDZOT_clean",
+      "catboost_C": 332.6716862460688
+    },
+    {
+      "id": "RUGKAH_clean",
+      "catboost_C": 308.81609399217893
+    },
+    {
+      "id": "ADODUU_clean",
+      "catboost_C": 360.75837603130196
+    },
+    {
+      "id": "YEDKOI_clean",
+      "catboost_C": 400.8476290733396
+    },
+    {
+      "id": "UKUBIM_clean",
+      "catboost_C": 330.05898243818376
+    },
+    {
+      "id": "FEWQOP_clean",
+      "catboost_C": 352.30044483995835
+    },
+    {
+      "id": "NUYWEK_clean",
+      "catboost_C": 321.9388019684513
+    },
+    {
+      "id": "CUKXIR_clean",
+      "catboost_C": 343.2405741320033
+    },
+    {
+      "id": "ISISUZ_clean",
+      "catboost_C": 310.7697290135891
+    },
+    {
+      "id": "GISWEM_clean",
+      "catboost_C": 296.23894559999263
+    },
+    {
+      "id": "PELQII_clean",
+      "catboost_C": 363.3124041249708
+    },
+    {
+      "id": "QOFDIA01_clean",
+      "catboost_C": 420.554895853947
+    },
+    {
+      "id": "CELZIE_SL",
+      "catboost_C": 404.3971330892384
+    },
+    {
+      "id": "PAMTOO_clean",
+      "catboost_C": 433.2269961411568
+    },
+    {
+      "id": "FIRNAX_clean",
+      "catboost_C": 324.5536657234799
+    },
+    {
+      "id": "LOSBOM_clean",
+      "catboost_C": 392.84766573141064
+    },
+    {
+      "id": "PIJJOI_clean",
+      "catboost_C": 404.07306685871475
+    },
+    {
+      "id": "TECVEE_clean",
+      "catboost_C": 527.0770193646472
+    },
+    {
+      "id": "UVASAM_clean",
+      "catboost_C": 388.6704480317865
+    },
+    {
+      "id": "GITTUZ_clean",
+      "catboost_C": 372.44905529510083
+    },
+    {
+      "id": "PAPVEJ_clean",
+      "catboost_C": 342.2365291148802
+    },
+    {
+      "id": "ISIKOL_clean",
+      "catboost_C": 354.30085917093777
+    },
+    {
+      "id": "MAWTUC_clean",
+      "catboost_C": 264.58936616548885
+    },
+    {
+      "id": "YUKVEG_clean",
+      "catboost_C": 238.9655793864896
+    },
+    {
+      "id": "EBINUA_clean",
+      "catboost_C": 285.5332653696704
+    },
+    {
+      "id": "WAXJAJ01_clean",
+      "catboost_C": 358.8304939413475
+    },
+    {
+      "id": "GARQAU_clean",
+      "catboost_C": 413.27154847792525
+    },
+    {
+      "id": "SANGUM_clean",
+      "catboost_C": 455.87678698859423
+    },
+    {
+      "id": "GOQSIQ_clean",
+      "catboost_C": 420.20615854678147
+    },
+    {
+      "id": "SAHXAD_clean",
+      "catboost_C": 390.01393477410744
+    },
+    {
+      "id": "PIHWOU_clean",
+      "catboost_C": 323.9820967757789
+    },
+    {
+      "id": "FORQAF_clean",
+      "catboost_C": 454.1897974146688
+    },
+    {
+      "id": "ECIYEU_clean",
+      "catboost_C": 357.0776233837581
+    },
+    {
+      "id": "EBIMEJ_clean",
+      "catboost_C": 415.7924599179582
+    },
+    {
+      "id": "BEXRUT_clean",
+      "catboost_C": 341.895869909718
+    },
+    {
+      "id": "HOBGOV_clean",
+      "catboost_C": 340.368744640163
+    },
+    {
+      "id": "FOXPUE_clean",
+      "catboost_C": 260.4682991537038
+    },
+    {
+      "id": "VEMMIK_clean",
+      "catboost_C": 149.13721151081654
+    },
+    {
+      "id": "OZUMIH_clean",
+      "catboost_C": 255.57401899818953
+    },
+    {
+      "id": "YUMFUJ_clean",
+      "catboost_C": 510.1103554413792
+    },
+    {
+      "id": "QODHUO01_clean",
+      "catboost_C": 421.8797918928831
+    },
+    {
+      "id": "ZEXKUK_clean",
+      "catboost_C": 349.40265254622324
+    },
+    {
+      "id": "DUPJAB_clean",
+      "catboost_C": 332.61201962907273
+    },
+    {
+      "id": "NEYZAU_clean",
+      "catboost_C": 332.0143984201596
+    },
+    {
+      "id": "QUDJIJ_clean",
+      "catboost_C": 313.9551550482097
+    },
+    {
+      "id": "CUWNIT_clean",
+      "catboost_C": 379.63095410248934
+    },
+    {
+      "id": "YICDAR_clean",
+      "catboost_C": 216.88923141789454
+    },
+    {
+      "id": "ILOTOT_clean",
+      "catboost_C": 318.09670529218624
+    },
+    {
+      "id": "EHAFUQ_clean",
+      "catboost_C": 420.61373749006094
+    },
+    {
+      "id": "PEWLUA_clean",
+      "catboost_C": 272.92022743000115
+    },
+    {
+      "id": "SOYWUZ_clean",
+      "catboost_C": 314.5087746190238
+    },
+    {
+      "id": "ODIMAQ_clean",
+      "catboost_C": 265.0248389997624
+    },
+    {
+      "id": "QUPJAN_clean",
+      "catboost_C": 366.7685602635675
+    },
+    {
+      "id": "QETSOY_clean",
+      "catboost_C": 452.1923513042508
+    },
+    {
+      "id": "WISVEB_clean",
+      "catboost_C": 374.7927274018589
+    },
+    {
+      "id": "DUDKOE_clean",
+      "catboost_C": 400.8470360585987
+    },
+    {
+      "id": "WEMNEJ_clean",
+      "catboost_C": 255.26633595857976
+    },
+    {
+      "id": "UKUCAF_clean",
+      "catboost_C": 343.4239152672987
+    },
+    {
+      "id": "QIPROY_clean",
+      "catboost_C": 326.0075123053291
+    },
+    {
+      "id": "HUXHEP01_clean",
+      "catboost_C": 336.487832982574
+    },
+    {
+      "id": "QOSJEP_clean",
+      "catboost_C": 318.54816265901064
+    },
+    {
+      "id": "BEKSAM_clean",
+      "catboost_C": 417.4183190546888
+    },
+    {
+      "id": "YUDFEK_clean",
+      "catboost_C": 352.3163396838477
+    },
+    {
+      "id": "CADZIT_clean",
+      "catboost_C": 355.43960130325223
+    },
+    {
+      "id": "ORAGOF_clean",
+      "catboost_C": 457.6419678563419
+    },
+    {
+      "id": "JUJZIZ_clean",
+      "catboost_C": 335.4427421926564
+    },
+    {
+      "id": "LUFNAC05_clean",
+      "catboost_C": 385.29185574969574
+    },
+    {
+      "id": "LUFQUZ02_clean",
+      "catboost_C": 249.5625048373951
+    },
+    {
+      "id": "NUVXOT_clean",
+      "catboost_C": 383.8438772752616
+    },
+    {
+      "id": "TOPKIT_clean",
+      "catboost_C": 226.9178858038395
+    },
+    {
+      "id": "PUZJOL_clean",
+      "catboost_C": 364.7284878169719
+    },
+    {
+      "id": "KUMJIN_clean",
+      "catboost_C": 488.5177426237274
+    },
+    {
+      "id": "IXAMIE_clean",
+      "catboost_C": 357.0715021764311
+    },
+    {
+      "id": "GERWEH_clean",
+      "catboost_C": 308.35886770696663
+    },
+    {
+      "id": "QODHUO03_clean",
+      "catboost_C": 419.2803725200055
+    },
+    {
+      "id": "YUSWIU_clean",
+      "catboost_C": 403.5247301678167
+    },
+    {
+      "id": "HAQKES_clean",
+      "catboost_C": 248.31149675377856
+    },
+    {
+      "id": "XUBJAF_clean",
+      "catboost_C": 328.28211358418633
+    },
+    {
+      "id": "NAJSUP_clean",
+      "catboost_C": 387.48624823745166
+    },
+    {
+      "id": "MIFLIY_clean",
+      "catboost_C": 417.04635967582124
+    },
+    {
+      "id": "EDEPAG_clean",
+      "catboost_C": 461.19074949787836
+    },
+    {
+      "id": "WUPZUE_clean",
+      "catboost_C": 319.0035176792236
+    },
+    {
+      "id": "LASDEQ_clean",
+      "catboost_C": 285.96543749578194
+    },
+    {
+      "id": "ROGSAI_clean",
+      "catboost_C": 340.3367449604071
+    },
+    {
+      "id": "KIFKEQ_clean",
+      "catboost_C": 524.9026994339207
+    },
+    {
+      "id": "PUGGOP_clean",
+      "catboost_C": 401.1183773014997
+    },
+    {
+      "id": "WUDTOG_clean",
+      "catboost_C": 494.03977409645114
+    },
+    {
+      "id": "HICWIB_clean",
+      "catboost_C": 290.56708406276834
+    },
+    {
+      "id": "KAKCEH_clean",
+      "catboost_C": 484.37724506357495
+    },
+    {
+      "id": "VESBAY_clean",
+      "catboost_C": 395.12975066960803
+    },
+    {
+      "id": "MAXJEC_clean",
+      "catboost_C": 309.61213420449576
+    },
+    {
+      "id": "QUPHUF_clean",
+      "catboost_C": 374.52423819322615
+    },
+    {
+      "id": "SALXIP_clean",
+      "catboost_C": 306.3230348256385
+    },
+    {
+      "id": "IQOJAB_clean",
+      "catboost_C": 373.00719703740526
+    },
+    {
+      "id": "KEJBOQ_clean_h",
+      "catboost_C": 285.68346527483277
+    },
+    {
+      "id": "UZUNAF01_clean",
+      "catboost_C": 249.77807394147365
+    },
+    {
+      "id": "WOJZIG_clean",
+      "catboost_C": 530.6475829954743
+    },
+    {
+      "id": "GAVYAG_clean",
+      "catboost_C": 315.2498017432069
+    },
+    {
+      "id": "OBIBEJ_clean",
+      "catboost_C": 372.5649731393869
+    },
+    {
+      "id": "DADPEG_clean",
+      "catboost_C": 450.7771429172388
+    },
+    {
+      "id": "TURFET_clean",
+      "catboost_C": 273.8953162257104
+    },
+    {
+      "id": "XOLGEM_clean",
+      "catboost_C": 361.31348529500235
+    },
+    {
+      "id": "HUNFIH_clean",
+      "catboost_C": 381.608734289688
+    },
+    {
+      "id": "ZOXFEZ_clean",
+      "catboost_C": 375.9408242071403
+    },
+    {
+      "id": "MIFSAX_clean",
+      "catboost_C": 334.71646904905344
+    },
+    {
+      "id": "NUFBUN_clean",
+      "catboost_C": 388.95186459166166
+    },
+    {
+      "id": "MUTDIQ_clean",
+      "catboost_C": 437.0745661464678
+    },
+    {
+      "id": "RESWOC_clean",
+      "catboost_C": 396.96762580769746
+    },
+    {
+      "id": "XIMPOA01_clean",
+      "catboost_C": 329.4600230857918
+    },
+    {
+      "id": "YIJYUN_clean",
+      "catboost_C": 369.36331023769753
+    },
+    {
+      "id": "BAFCAP_clean",
+      "catboost_C": 372.85874202540674
+    },
+    {
+      "id": "CUTBEA_clean",
+      "catboost_C": 385.53979781154925
+    },
+    {
+      "id": "POHLUV_clean",
+      "catboost_C": 466.3576884239015
+    },
+    {
+      "id": "QEZZEC_clean",
+      "catboost_C": 534.3949561510268
+    },
+    {
+      "id": "FAPXEC_clean",
+      "catboost_C": 508.5755365652829
+    },
+    {
+      "id": "PENZUE_clean",
+      "catboost_C": 402.5171468630621
+    },
+    {
+      "id": "ALAMUW_clean",
+      "catboost_C": 290.65277888109097
+    },
+    {
+      "id": "CELZEA_clean",
+      "catboost_C": 373.47652462912924
+    },
+    {
+      "id": "IDAGUR_clean",
+      "catboost_C": 312.2893398466098
+    },
+    {
+      "id": "VEGXOW_clean",
+      "catboost_C": 374.89931988333285
+    },
+    {
+      "id": "EXEWIO_clean",
+      "catboost_C": 293.336658049191
+    },
+    {
+      "id": "QOFCEV_clean",
+      "catboost_C": 420.51321864398767
+    },
+    {
+      "id": "EBOJOV_clean",
+      "catboost_C": 456.75943262287467
+    },
+    {
+      "id": "RUYTUC_clean",
+      "catboost_C": 382.23071441992454
+    },
+    {
+      "id": "KOMCOG_clean",
+      "catboost_C": 362.6195181899683
+    },
+    {
+      "id": "XILLEL_clean",
+      "catboost_C": 362.12263713079204
+    },
+    {
+      "id": "FIRPAZ_clean",
+      "catboost_C": 313.54489388204036
+    },
+    {
+      "id": "ERUVEU_clean",
+      "catboost_C": 354.5447348145072
+    },
+    {
+      "id": "WIRMOB_clean",
+      "catboost_C": 405.4642816459129
+    },
+    {
+      "id": "LOFVUY_clean",
+      "catboost_C": 178.63686564840654
+    },
+    {
+      "id": "XADGOA_clean",
+      "catboost_C": 386.1336657961266
+    },
+    {
+      "id": "QEKLID01_clean",
+      "catboost_C": 347.97335307780946
+    },
+    {
+      "id": "AWEJIW_clean",
+      "catboost_C": 402.3716739885671
+    },
+    {
+      "id": "HIFGIO_SL",
+      "catboost_C": 413.62883393031575
+    },
+    {
+      "id": "OXAPEJ_charged",
+      "catboost_C": 252.7790709514024
+    },
+    {
+      "id": "ZIKCED_clean",
+      "catboost_C": 307.4630741291847
+    },
+    {
+      "id": "VITZEF_clean",
+      "catboost_C": 360.95893828041943
+    },
+    {
+      "id": "QOFDIA06_clean",
+      "catboost_C": 421.8797918928831
+    },
+    {
+      "id": "CORZIU_clean",
+      "catboost_C": 366.1840783629672
+    },
+    {
+      "id": "PUFXUL_clean",
+      "catboost_C": 373.39143361092954
+    },
+    {
+      "id": "YEDLAV_clean",
+      "catboost_C": 344.974835918701
+    },
+    {
+      "id": "TADCAE_clean",
+      "catboost_C": 318.75193893125856
+    },
+    {
+      "id": "XOMCIN_clean",
+      "catboost_C": 383.8899164261044
+    },
+    {
+      "id": "PIZQUM_clean",
+      "catboost_C": 267.14602682491346
+    },
+    {
+      "id": "QEYWUN_clean",
+      "catboost_C": 293.87328509950373
+    },
+    {
+      "id": "FAQVEA_clean",
+      "catboost_C": 328.8067575546716
+    },
+    {
+      "id": "WOWBER_clean",
+      "catboost_C": 390.8197413875752
+    },
+    {
+      "id": "CABQEB_clean",
+      "catboost_C": 316.3286952404097
+    },
+    {
+      "id": "SIZPUN_clean",
+      "catboost_C": 401.5956851480204
+    },
+    {
+      "id": "YOYQOU_clean",
+      "catboost_C": 385.10273658589
+    },
+    {
+      "id": "GAFRUD_clean",
+      "catboost_C": 292.4554506952101
+    },
+    {
+      "id": "YERJEL_clean",
+      "catboost_C": 364.91481790489246
+    },
+    {
+      "id": "VUCTOE_clean",
+      "catboost_C": 326.2101884645046
+    },
+    {
+      "id": "RAYLAG_clean",
+      "catboost_C": 376.37141995148477
+    },
+    {
+      "id": "IBOZIK_clean",
+      "catboost_C": 215.59263224789782
+    },
+    {
+      "id": "XATLIQ_clean",
+      "catboost_C": 361.24625450371093
+    },
+    {
+      "id": "RALZEL_clean",
+      "catboost_C": 387.5612305242948
+    },
+    {
+      "id": "TAKTOR_clean",
+      "catboost_C": 409.0540984396559
+    },
+    {
+      "id": "OCURAG_clean",
+      "catboost_C": 376.37187108786696
+    },
+    {
+      "id": "OTUYEJ_clean",
+      "catboost_C": 322.4341148665487
+    },
+    {
+      "id": "SONTAR_manual",
+      "catboost_C": 218.4137146954504
+    },
+    {
+      "id": "GOMRAC_clean",
+      "catboost_C": 490.1587320838964
+    },
+    {
+      "id": "REJLEY_clean",
+      "catboost_C": 331.96730006487354
+    },
+    {
+      "id": "UNIPAJ_clean",
+      "catboost_C": 337.5094786770761
+    },
+    {
+      "id": "HOWROC_clean",
+      "catboost_C": 531.9054722667283
+    },
+    {
+      "id": "TAJXIO06_clean",
+      "catboost_C": 336.53410762147115
+    },
+    {
+      "id": "WOCGIG_clean",
+      "catboost_C": 329.7774383530371
+    },
+    {
+      "id": "ZIKJOU_clean",
+      "catboost_C": 306.93484644843716
+    },
+    {
+      "id": "HEKTAU_clean",
+      "catboost_C": 333.8625282677454
+    },
+    {
+      "id": "ZALGEB_clean",
+      "catboost_C": 347.72795599876144
+    },
+    {
+      "id": "AHEQAH_clean",
+      "catboost_C": 452.74001360407357
+    },
+    {
+      "id": "WEFDIW_clean",
+      "catboost_C": 378.7436028165931
+    },
+    {
+      "id": "CETVAA_clean",
+      "catboost_C": 353.85027740829815
+    },
+    {
+      "id": "PUGHUW_clean",
+      "catboost_C": 426.1711502244886
+    },
+    {
+      "id": "GADDOH_clean",
+      "catboost_C": 330.2504525697907
+    },
+    {
+      "id": "TOBKAY_clean",
+      "catboost_C": 296.48679838847204
+    },
+    {
+      "id": "ULUVUT_clean",
+      "catboost_C": 317.8334285677789
+    },
+    {
+      "id": "RUWWOW_clean",
+      "catboost_C": 402.50364295965613
+    },
+    {
+      "id": "CAVNOE_clean",
+      "catboost_C": 366.25609151120295
+    },
+    {
+      "id": "NUCPEI_clean",
+      "catboost_C": 382.4496911477522
+    },
+    {
+      "id": "PEYPAM_SL",
+      "catboost_C": 334.61379906443096
+    },
+    {
+      "id": "LEYREO_clean",
+      "catboost_C": 458.56007949885304
+    },
+    {
+      "id": "SOJKOT02_clean",
+      "catboost_C": 237.82470169191288
+    },
+    {
+      "id": "YUKVUW_clean",
+      "catboost_C": 240.21433044250395
+    },
+    {
+      "id": "TIXMIX_clean",
+      "catboost_C": 310.1664285425949
+    },
+    {
+      "id": "NEHGIS_clean",
+      "catboost_C": 430.49504699725065
+    },
+    {
+      "id": "VAGBUD_clean",
+      "catboost_C": 335.23231894707743
+    },
+    {
+      "id": "KETHEY01_clean",
+      "catboost_C": 381.2707904238667
+    },
+    {
+      "id": "GUHGOH_clean",
+      "catboost_C": 416.2180360991635
+    },
+    {
+      "id": "CUNFOH_clean",
+      "catboost_C": 339.41029454966076
+    },
+    {
+      "id": "FERVEF_clean",
+      "catboost_C": 381.9449114039553
+    },
+    {
+      "id": "HAZGOF05_clean_h",
+      "catboost_C": 534.7627452604771
+    },
+    {
+      "id": "KOLYUH_clean",
+      "catboost_C": 334.0212515724813
+    },
+    {
+      "id": "XAFBEN_clean",
+      "catboost_C": 334.63229755953773
+    },
+    {
+      "id": "VOJGOS_clean",
+      "catboost_C": 374.61670157241787
+    },
+    {
+      "id": "NAHHAI_clean",
+      "catboost_C": 305.32444238537477
+    },
+    {
+      "id": "SEYFAE_clean",
+      "catboost_C": 308.68737948865146
+    },
+    {
+      "id": "NOMQAJ01_clean",
+      "catboost_C": 333.328219274339
+    },
+    {
+      "id": "HOMXIR_manual",
+      "catboost_C": 411.6352187899694
+    },
+    {
+      "id": "NUHQIS_clean",
+      "catboost_C": 467.958608140811
+    },
+    {
+      "id": "UXUYUI_clean",
+      "catboost_C": 501.10605112555913
+    },
+    {
+      "id": "HOGQEB_clean",
+      "catboost_C": 436.7881166044773
+    },
+    {
+      "id": "ELELEN_clean",
+      "catboost_C": 291.58948527571715
+    },
+    {
+      "id": "OXOLAP_SL",
+      "catboost_C": 393.0576257795153
+    },
+    {
+      "id": "SATCIB_clean",
+      "catboost_C": 342.3901842818021
+    },
+    {
+      "id": "PEZCII_clean",
+      "catboost_C": 404.92976524025306
+    },
+    {
+      "id": "MAXJAY_clean",
+      "catboost_C": 311.3943381565596
+    },
+    {
+      "id": "VERPOZ_clean",
+      "catboost_C": 243.60514583842678
+    },
+    {
+      "id": "TAJXIO05_clean",
+      "catboost_C": 336.4393400192968
+    },
+    {
+      "id": "FECXAO_clean",
+      "catboost_C": 543.5175703385394
+    },
+    {
+      "id": "QADXAX_clean",
+      "catboost_C": 365.1291103716989
+    },
+    {
+      "id": "ZIWMEZ_clean",
+      "catboost_C": 314.0520788644101
+    },
+    {
+      "id": "COZMUA_clean",
+      "catboost_C": 394.7441234781901
+    },
+    {
+      "id": "GARLUJ_clean",
+      "catboost_C": 412.7195427505225
+    },
+    {
+      "id": "ACALIB_clean",
+      "catboost_C": 344.98890944852616
+    },
+    {
+      "id": "NORJEL_clean",
+      "catboost_C": 335.67603046074765
+    },
+    {
+      "id": "KUVYAD_clean",
+      "catboost_C": 385.361706275642
+    },
+    {
+      "id": "NELVAC_clean",
+      "catboost_C": 417.80077939545873
+    },
+    {
+      "id": "MAXHEA_clean",
+      "catboost_C": 409.9963211307479
+    },
+    {
+      "id": "WOLYON_clean",
+      "catboost_C": 433.02710249846285
+    },
+    {
+      "id": "SUSZIQ_clean",
+      "catboost_C": 400.78088620150425
+    },
+    {
+      "id": "MATXAJ_clean",
+      "catboost_C": 370.2151104299069
+    },
+    {
+      "id": "XICYAL_clean",
+      "catboost_C": 399.4574929189713
+    },
+    {
+      "id": "XOVXEM_clean",
+      "catboost_C": 300.5521935363516
+    },
+    {
+      "id": "XOCWOD_clean",
+      "catboost_C": 420.1728256187066
+    },
+    {
+      "id": "FIHFAF_clean",
+      "catboost_C": 346.81182035173015
+    },
+    {
+      "id": "FUNCAT_clean",
+      "catboost_C": 352.08637426149437
+    },
+    {
+      "id": "VUQKAU_clean",
+      "catboost_C": 439.8148290704861
+    },
+    {
+      "id": "MIFVEE_clean",
+      "catboost_C": 332.13492860491533
+    },
+    {
+      "id": "JORSEQ_clean",
+      "catboost_C": 364.6681006833693
+    },
+    {
+      "id": "WAQFAX_clean",
+      "catboost_C": 381.1200251313597
+    },
+    {
+      "id": "SUHBAA_clean",
+      "catboost_C": 320.23729615889937
+    },
+    {
+      "id": "AQAJEI_clean",
+      "catboost_C": 381.5702701362609
+    },
+    {
+      "id": "NERVOV_clean",
+      "catboost_C": 320.3847829175073
+    },
+    {
+      "id": "APAYUN_clean",
+      "catboost_C": 540.2502511282479
+    },
+    {
+      "id": "IQOHON_clean",
+      "catboost_C": 395.106657149685
+    },
+    {
+      "id": "QOMDUS_clean",
+      "catboost_C": 282.03771248536714
+    },
+    {
+      "id": "KIYMIP_clean",
+      "catboost_C": 277.93459937713635
+    },
+    {
+      "id": "ILIMUN_clean",
+      "catboost_C": 464.4496456164046
+    },
+    {
+      "id": "YASPEP_clean",
+      "catboost_C": 265.3532928618482
+    },
+    {
+      "id": "GISZUF_clean",
+      "catboost_C": 311.24003497820996
+    },
+    {
+      "id": "GOVWOF_clean",
+      "catboost_C": 345.39435169924553
+    },
+    {
+      "id": "DUXMAL_clean",
+      "catboost_C": 386.19677368035263
+    },
+    {
+      "id": "CAXXEG_clean",
+      "catboost_C": 351.7903592588644
+    },
+    {
+      "id": "YUPSIM_clean",
+      "catboost_C": 424.327731002409
+    },
+    {
+      "id": "TAZLIR_clean",
+      "catboost_C": 372.90104914455225
+    },
+    {
+      "id": "WUBHEI_clean",
+      "catboost_C": 505.22595970339387
+    },
+    {
+      "id": "OYERUH_clean",
+      "catboost_C": 357.19626715985504
+    },
+    {
+      "id": "SAQZOB_clean",
+      "catboost_C": 368.33554392110716
+    },
+    {
+      "id": "DAPBED_clean",
+      "catboost_C": 369.3910587686293
+    },
+    {
+      "id": "TAKYOV_clean",
+      "catboost_C": 400.1271793859554
+    },
+    {
+      "id": "SIVVAW_clean",
+      "catboost_C": 315.6072073256477
+    },
+    {
+      "id": "FOHRUR_clean",
+      "catboost_C": 363.2944448674761
+    },
+    {
+      "id": "MACKAE_clean",
+      "catboost_C": 247.57199765374412
+    },
+    {
+      "id": "KONCIA_clean",
+      "catboost_C": 397.897201136715
+    },
+    {
+      "id": "XEGKOL_clean",
+      "catboost_C": 373.2314249322676
+    },
+    {
+      "id": "WEFDAO_clean",
+      "catboost_C": 395.2654075946323
+    },
+    {
+      "id": "LUFQUZ01_clean",
+      "catboost_C": 251.55824234214097
+    },
+    {
+      "id": "LABPUB_clean",
+      "catboost_C": 376.3049357279581
+    },
+    {
+      "id": "ESEHIV_clean",
+      "catboost_C": 356.8736707124125
+    },
+    {
+      "id": "FIFPAM_clean",
+      "catboost_C": 251.4127624550739
+    },
+    {
+      "id": "ZEDHIB_clean",
+      "catboost_C": 305.55937598270583
+    },
+    {
+      "id": "AROFET_clean",
+      "catboost_C": 375.20338522451453
+    },
+    {
+      "id": "BASTEW_clean",
+      "catboost_C": 264.24198677720966
+    },
+    {
+      "id": "JUGQIN_clean",
+      "catboost_C": 408.72097362328617
+    },
+    {
+      "id": "YUYGOQ_clean",
+      "catboost_C": 363.9324293849731
+    },
+    {
+      "id": "RUHFOR_clean",
+      "catboost_C": 164.34193939678568
+    },
+    {
+      "id": "PEMREG_clean",
+      "catboost_C": 337.5794323799472
+    },
+    {
+      "id": "MUZGAQ_clean",
+      "catboost_C": 328.35942920074666
+    },
+    {
+      "id": "SUFJIO_clean",
+      "catboost_C": 390.63054849520506
+    },
+    {
+      "id": "HIFTOG01_clean",
+      "catboost_C": 402.90932147793825
+    },
+    {
+      "id": "CUYYAX_clean",
+      "catboost_C": 334.7051390504075
+    },
+    {
+      "id": "GEGGEG01_clean",
+      "catboost_C": 361.4309082951706
+    },
+    {
+      "id": "RUYQIN01_clean",
+      "catboost_C": 402.1202876174225
+    },
+    {
+      "id": "RUPTED_clean",
+      "catboost_C": 326.44714466893186
+    },
+    {
+      "id": "HIHGUC_clean",
+      "catboost_C": 396.0978479106549
+    },
+    {
+      "id": "YUHHIU_clean",
+      "catboost_C": 310.7187392258626
+    },
+    {
+      "id": "QARTEK_clean",
+      "catboost_C": 289.7582373259536
+    },
+    {
+      "id": "GAXWAF_clean",
+      "catboost_C": 359.78159973972623
+    },
+    {
+      "id": "HIHFUB_clean",
+      "catboost_C": 390.29141888656426
+    },
+    {
+      "id": "RUVKAV_clean",
+      "catboost_C": 290.5605411344538
+    },
+    {
+      "id": "EZOFOP_clean",
+      "catboost_C": 360.7392306013789
+    },
+    {
+      "id": "WOBHOM_clean",
+      "catboost_C": 326.977293223865
+    },
+    {
+      "id": "XOVVIO_clean",
+      "catboost_C": 364.38754311644095
+    },
+    {
+      "id": "EGAGAW_clean",
+      "catboost_C": 274.6940697381841
+    },
+    {
+      "id": "VEDGIW_clean",
+      "catboost_C": 373.8396863218224
+    },
+    {
+      "id": "FIJDIM04_clean",
+      "catboost_C": 287.42710689355135
+    },
+    {
+      "id": "ESURER04_clean",
+      "catboost_C": 417.0874794556805
+    },
+    {
+      "id": "NATFAS_clean",
+      "catboost_C": 365.84441226851266
+    },
+    {
+      "id": "TECTUS_clean",
+      "catboost_C": 507.1018857325399
+    },
+    {
+      "id": "XALTIP_clean",
+      "catboost_C": 398.7585789236569
+    },
+    {
+      "id": "CUQRIR_clean",
+      "catboost_C": 459.6602347813568
+    },
+    {
+      "id": "ONUKAL_clean",
+      "catboost_C": 256.9549438259108
+    },
+    {
+      "id": "GUMBIA_clean",
+      "catboost_C": 254.0313368945625
+    },
+    {
+      "id": "CETGOY_clean",
+      "catboost_C": 322.67645644172615
+    },
+    {
+      "id": "SUHMEP_clean",
+      "catboost_C": 177.45289772628345
+    },
+    {
+      "id": "MOCKEV_clean",
+      "catboost_C": 307.30318157109275
+    },
+    {
+      "id": "ITIXAM_clean",
+      "catboost_C": 413.0250147149839
+    },
+    {
+      "id": "ILIMOH_clean",
+      "catboost_C": 456.888133476407
+    },
+    {
+      "id": "MUWQEB_clean",
+      "catboost_C": 203.70390870857074
+    },
+    {
+      "id": "FAQLUH_clean",
+      "catboost_C": 508.44767426122706
+    },
+    {
+      "id": "PASTOU_clean",
+      "catboost_C": 174.73601576968193
+    },
+    {
+      "id": "PEWFII_clean",
+      "catboost_C": 389.86410185239265
+    },
+    {
+      "id": "EYULOA_clean",
+      "catboost_C": 285.2554751692918
+    },
+    {
+      "id": "QEBKUF_SL",
+      "catboost_C": 398.4187503414332
+    },
+    {
+      "id": "BAPDAA_clean",
+      "catboost_C": 329.4510015978372
+    },
+    {
+      "id": "TAZLUD_clean",
+      "catboost_C": 370.4691277766281
+    },
+    {
+      "id": "ECOROD_clean",
+      "catboost_C": 309.93510502413034
+    },
+    {
+      "id": "GUKYUI_clean",
+      "catboost_C": 329.0678563785211
+    },
+    {
+      "id": "BINROH_clean",
+      "catboost_C": 277.0871916763059
+    },
+    {
+      "id": "NUDMAC_clean",
+      "catboost_C": 490.6083458919422
+    },
+    {
+      "id": "HOZDIL_clean",
+      "catboost_C": 534.4190271009751
+    },
+    {
+      "id": "BUGSOM_clean",
+      "catboost_C": 394.72983403695395
+    },
+    {
+      "id": "WEVZUT_clean",
+      "catboost_C": 386.69906412431686
+    },
+    {
+      "id": "MIFSUR_clean",
+      "catboost_C": 332.5986621284742
+    },
+    {
+      "id": "OBUFEX_clean",
+      "catboost_C": 292.1255813862592
+    },
+    {
+      "id": "NARPOO_clean",
+      "catboost_C": 363.04247071382383
+    },
+    {
+      "id": "NIGBOW_clean",
+      "catboost_C": 461.92971947373286
+    },
+    {
+      "id": "EXIDEV_clean",
+      "catboost_C": 373.32101241890643
+    },
+    {
+      "id": "XIVMEW_clean",
+      "catboost_C": 395.98545038897805
+    },
+    {
+      "id": "RIBDAJ_clean",
+      "catboost_C": 295.10925882559707
+    },
+    {
+      "id": "UHASED_clean",
+      "catboost_C": 261.7429364886866
+    },
+    {
+      "id": "GIYSIR_clean",
+      "catboost_C": 260.49137033433567
+    },
+    {
+      "id": "KOSKIO_clean",
+      "catboost_C": 252.82073435154376
+    },
+    {
+      "id": "AVETEC_clean",
+      "catboost_C": 383.1100497221276
+    },
+    {
+      "id": "YOZYOD_clean",
+      "catboost_C": 418.4208662232895
+    },
+    {
+      "id": "FIJDIM08_clean",
+      "catboost_C": 288.61306887385405
+    },
+    {
+      "id": "HUFKUQ_clean",
+      "catboost_C": 355.42067198805563
+    },
+    {
+      "id": "QOFDEW_clean",
+      "catboost_C": 420.51321864398767
+    },
+    {
+      "id": "LOQLIN_SL",
+      "catboost_C": 389.8543428229448
+    },
+    {
+      "id": "IFAREN_charged",
+      "catboost_C": 641.5212986301808
+    },
+    {
+      "id": "JUPBUT_clean",
+      "catboost_C": 396.5396179457849
+    },
+    {
+      "id": "TAFPOG_clean",
+      "catboost_C": 362.1967433158282
+    },
+    {
+      "id": "EHAFIE_clean",
+      "catboost_C": 420.322807737827
+    },
+    {
+      "id": "HUCXEK_clean",
+      "catboost_C": 539.2201539144513
+    },
+    {
+      "id": "QOSJUF_clean",
+      "catboost_C": 319.7616014529367
+    },
+    {
+      "id": "YUZRAO_clean",
+      "catboost_C": 361.52360952664606
+    },
+    {
+      "id": "ARAHIM02_clean",
+      "catboost_C": 305.874668444162
+    },
+    {
+      "id": "QOKCID_clean",
+      "catboost_C": 421.95219551360447
+    },
+    {
+      "id": "FAMHAE_clean",
+      "catboost_C": 238.18202094851782
+    },
+    {
+      "id": "NAWHOL_clean",
+      "catboost_C": 385.71624560956224
+    },
+    {
+      "id": "ARUCUN_clean",
+      "catboost_C": 350.9486822563322
+    },
+    {
+      "id": "VEHJID01_clean",
+      "catboost_C": 390.09995212261754
+    },
+    {
+      "id": "VICLAW_clean",
+      "catboost_C": 281.6270053141843
+    },
+    {
+      "id": "SISFEH_clean",
+      "catboost_C": 368.08076103688376
+    },
+    {
+      "id": "KAXZUG_clean",
+      "catboost_C": 328.9312567430879
+    },
+    {
+      "id": "YAJXIT_clean",
+      "catboost_C": 379.5001751708407
+    },
+    {
+      "id": "ALUJEX_clean",
+      "catboost_C": 482.277405473232
+    },
+    {
+      "id": "YOYNUX_clean",
+      "catboost_C": 406.92790416570307
+    },
+    {
+      "id": "XUCSAR01_clean",
+      "catboost_C": 387.700258355431
+    },
+    {
+      "id": "QOVSUR_clean",
+      "catboost_C": 343.1301157739482
+    },
+    {
+      "id": "GAMFEI_clean",
+      "catboost_C": 421.1222249031233
+    },
+    {
+      "id": "BEPROF_clean",
+      "catboost_C": 429.9614616695835
+    },
+    {
+      "id": "YARDEC_clean",
+      "catboost_C": 353.6895680396657
+    },
+    {
+      "id": "ZECKID_clean",
+      "catboost_C": 286.2294457759025
+    },
+    {
+      "id": "TONMAM_clean",
+      "catboost_C": 330.8180495402507
+    },
+    {
+      "id": "REYJEM_clean",
+      "catboost_C": 406.7744460449917
+    },
+    {
+      "id": "DAGJED_clean",
+      "catboost_C": 351.1085703988101
+    },
+    {
+      "id": "JUSHAI_clean",
+      "catboost_C": 288.3812535919615
+    },
+    {
+      "id": "GAKBAX_clean",
+      "catboost_C": 393.4494906556738
+    },
+    {
+      "id": "VAPBIZ_clean",
+      "catboost_C": 241.01895508932472
+    },
+    {
+      "id": "KOZQEX_clean",
+      "catboost_C": 269.36612965345853
+    },
+    {
+      "id": "PORVID_clean",
+      "catboost_C": 308.6695231007684
+    },
+    {
+      "id": "KIRKAZ_clean",
+      "catboost_C": 268.5691034290069
+    },
+    {
+      "id": "BEPVEZ_clean",
+      "catboost_C": 412.2220499559662
+    },
+    {
+      "id": "QODHUO04_clean",
+      "catboost_C": 422.18201876293193
+    },
+    {
+      "id": "BAEDTA01_clean",
+      "catboost_C": 392.00932699871794
+    },
+    {
+      "id": "REWNEO_clean",
+      "catboost_C": 277.60025494546085
+    },
+    {
+      "id": "TIQGIK_clean",
+      "catboost_C": 259.85072087981257
+    },
+    {
+      "id": "HIQNUS_clean",
+      "catboost_C": 371.1471973153764
+    },
+    {
+      "id": "HASNIB_clean",
+      "catboost_C": 359.46670047963215
+    },
+    {
+      "id": "VEHKIE_SL",
+      "catboost_C": 380.08511275539604
+    },
+    {
+      "id": "PUGHAC_clean",
+      "catboost_C": 417.2379695013341
+    },
+    {
+      "id": "KOSJIN_clean",
+      "catboost_C": 253.2384594544373
+    },
+    {
+      "id": "GAYGAQ_clean_h",
+      "catboost_C": 357.2853788628148
+    },
+    {
+      "id": "KOHKIC_clean",
+      "catboost_C": 409.4523957365959
+    },
+    {
+      "id": "YIXZEM_clean",
+      "catboost_C": 311.16545909419926
+    },
+    {
+      "id": "WEHJAW_clean",
+      "catboost_C": 430.6073861498168
+    },
+    {
+      "id": "UFASEA_ion_b",
+      "catboost_C": 349.08875862597364
+    },
+    {
+      "id": "QIRYAS_clean",
+      "catboost_C": 374.5315553712636
+    },
+    {
+      "id": "BAXLOD_clean",
+      "catboost_C": 284.9944020256121
+    },
+    {
+      "id": "PELXIP_clean",
+      "catboost_C": 340.1132753678314
+    },
+    {
+      "id": "LACJAC_clean",
+      "catboost_C": 367.410091496741
+    },
+    {
+      "id": "ISIYOZ01_clean",
+      "catboost_C": 316.62870926812565
+    },
+    {
+      "id": "VASFED_clean",
+      "catboost_C": 420.03486235425095
+    },
+    {
+      "id": "DAHWAM_clean",
+      "catboost_C": 430.350464652001
+    },
+    {
+      "id": "ZEDQOQ_clean",
+      "catboost_C": 427.68843842795525
+    },
+    {
+      "id": "EHAGOL_clean",
+      "catboost_C": 424.7707424184371
+    },
+    {
+      "id": "KAPHAL_clean",
+      "catboost_C": 235.44632286214323
+    },
+    {
+      "id": "EFEGOM_clean",
+      "catboost_C": 350.11375176792194
+    },
+    {
+      "id": "ZOZKAC_clean",
+      "catboost_C": 374.4508618477573
+    },
+    {
+      "id": "PAMVEG_clean",
+      "catboost_C": 322.0201567192323
+    },
+    {
+      "id": "ADEGIA01_clean",
+      "catboost_C": 486.7655287002637
+    },
+    {
+      "id": "OHIHUJ_clean",
+      "catboost_C": 458.7922859550761
+    },
+    {
+      "id": "SEHLEY_clean",
+      "catboost_C": 403.78217403223687
+    },
+    {
+      "id": "LODKIA_clean",
+      "catboost_C": 363.91392525255463
+    },
+    {
+      "id": "HAZGOF03_clean_h",
+      "catboost_C": 534.6404655704898
+    },
+    {
+      "id": "HAZGOF04_clean_h",
+      "catboost_C": 534.7134380106183
+    },
+    {
+      "id": "EHUCOA_clean",
+      "catboost_C": 299.28634704118053
+    },
+    {
+      "id": "HAZGOF07_clean_h",
+      "catboost_C": 534.7627452604771
+    },
+    {
+      "id": "TAMHUM_clean",
+      "catboost_C": 149.48955098477953
+    },
+    {
+      "id": "SAXLEK_clean",
+      "catboost_C": 247.1286523037744
+    },
+    {
+      "id": "KIYMEM_clean",
+      "catboost_C": 424.7014650833264
+    },
+    {
+      "id": "FIJDIM10_clean",
+      "catboost_C": 287.6893753978975
+    },
+    {
+      "id": "DOKDEN_clean",
+      "catboost_C": 275.72336275800853
+    },
+    {
+      "id": "XUYXAR_clean",
+      "catboost_C": 376.74819939871486
+    },
+    {
+      "id": "NIMPEG_clean",
+      "catboost_C": 285.17785640121406
+    },
+    {
+      "id": "MEFZUU_manual",
+      "catboost_C": 379.09326123311166
+    },
+    {
+      "id": "MIXKUB_clean",
+      "catboost_C": 269.65967278831323
+    },
+    {
+      "id": "QOSXOM_clean",
+      "catboost_C": 494.7851377196405
+    },
+    {
+      "id": "FAVZEJ_clean",
+      "catboost_C": 257.6878160749867
+    },
+    {
+      "id": "YARBAW_clean",
+      "catboost_C": 312.1637058348101
+    },
+    {
+      "id": "MUTDEM_clean",
+      "catboost_C": 428.7235645422512
+    },
+    {
+      "id": "TETZEZ_clean",
+      "catboost_C": 375.6161879790748
+    },
+    {
+      "id": "NANMAS_charged",
+      "catboost_C": 365.6133491295291
+    },
+    {
+      "id": "ARAFIJ_clean",
+      "catboost_C": 276.49765058890944
+    },
+    {
+      "id": "YIZGOF_clean",
+      "catboost_C": 382.50379160056934
+    },
+    {
+      "id": "WIDWOX_clean",
+      "catboost_C": 240.9471063732992
+    },
+    {
+      "id": "AWEZOS_clean",
+      "catboost_C": 419.00148731260526
+    },
+    {
+      "id": "YUWKIL_clean",
+      "catboost_C": 432.3719495878004
+    },
+    {
+      "id": "QOFDIA03_clean",
+      "catboost_C": 420.59634743619006
+    },
+    {
+      "id": "YOYPEJ_clean",
+      "catboost_C": 409.7802012039575
+    },
+    {
+      "id": "CIZLEE_clean",
+      "catboost_C": 363.82672704504085
+    },
+    {
+      "id": "FEYDET_clean",
+      "catboost_C": 312.2790061642779
+    },
+    {
+      "id": "ZEDQEG_clean",
+      "catboost_C": 423.14137904875554
+    },
+    {
+      "id": "XOXMED_clean",
+      "catboost_C": 398.47622226291537
+    },
+    {
+      "id": "NUNSOG_clean",
+      "catboost_C": 208.39509803080773
+    },
+    {
+      "id": "HASNOH_clean",
+      "catboost_C": 356.8284151859
+    },
+    {
+      "id": "LAFFEG02_clean",
+      "catboost_C": 303.3344270321147
+    },
+    {
+      "id": "MASZUD_clean",
+      "catboost_C": 286.62821135585966
+    },
+    {
+      "id": "NAJTEA_clean",
+      "catboost_C": 395.0226987211489
+    },
+    {
+      "id": "KAYCIY_clean",
+      "catboost_C": 402.24615602140875
+    },
+    {
+      "id": "ODODES_clean",
+      "catboost_C": 376.03219314298394
+    },
+    {
+      "id": "LICKAL_clean",
+      "catboost_C": 353.75857449673947
+    },
+    {
+      "id": "TIKMEH_clean",
+      "catboost_C": 305.6085572790827
+    },
+    {
+      "id": "WICQIJ_clean",
+      "catboost_C": 333.86160422531276
+    },
+    {
+      "id": "DEXDER_clean",
+      "catboost_C": 289.2397758905334
+    },
+    {
+      "id": "ZALMIL_clean",
+      "catboost_C": 337.33296876480114
+    },
+    {
+      "id": "GUWDUY_clean",
+      "catboost_C": 357.6680425566752
+    },
+    {
+      "id": "BEPREV_clean",
+      "catboost_C": 432.75672438255395
+    },
+    {
+      "id": "WASTUG_clean",
+      "catboost_C": 389.4648614718563
+    },
+    {
+      "id": "MITSAK_clean",
+      "catboost_C": 335.05312458405535
+    },
+    {
+      "id": "RUGPEQ_clean",
+      "catboost_C": 338.2128383247829
+    },
+    {
+      "id": "AXUHIL_clean",
+      "catboost_C": 314.1599687928969
+    },
+    {
+      "id": "WECJIZ_clean",
+      "catboost_C": 270.5923749890943
+    },
+    {
+      "id": "VOCQEJ_clean",
+      "catboost_C": 257.85978790903545
+    },
+    {
+      "id": "OYIVEY_clean",
+      "catboost_C": 292.18331238630185
+    },
+    {
+      "id": "CUKXAJ_clean",
+      "catboost_C": 348.71666168812345
+    },
+    {
+      "id": "OYERER_clean",
+      "catboost_C": 328.6585271107127
+    },
+    {
+      "id": "YAZYIJ_clean",
+      "catboost_C": 348.79204359917395
+    },
+    {
+      "id": "HEKTUO01_clean",
+      "catboost_C": 352.01777780450817
+    },
+    {
+      "id": "SUCLOT_clean",
+      "catboost_C": 528.94053144555
+    },
+    {
+      "id": "EBIHII_clean",
+      "catboost_C": 345.4244038788705
+    },
+    {
+      "id": "YOZJEE_clean",
+      "catboost_C": 319.13082331048736
+    },
+    {
+      "id": "GUPNUC01_clean",
+      "catboost_C": 155.68014908113415
+    },
+    {
+      "id": "VUWSAJ_clean",
+      "catboost_C": 470.2300332461981
+    },
+    {
+      "id": "GAXWEJ_clean",
+      "catboost_C": 421.66065985934887
+    },
+    {
+      "id": "PUQYAC_clean",
+      "catboost_C": 448.9142404994821
+    },
+    {
+      "id": "BIXYEO_clean",
+      "catboost_C": 318.38709533864466
+    },
+    {
+      "id": "FATKIV_clean",
+      "catboost_C": 272.6135863911071
+    },
+    {
+      "id": "EHAGEB_clean",
+      "catboost_C": 421.1680292789602
+    },
+    {
+      "id": "LEYLUX_clean",
+      "catboost_C": 207.03512639076496
+    },
+    {
+      "id": "BOMCOX_clean",
+      "catboost_C": 361.99056798443337
+    },
+    {
+      "id": "SABXOL_clean",
+      "catboost_C": 374.14218703731444
+    },
+    {
+      "id": "KIYQEQ_clean",
+      "catboost_C": 356.1441281075788
+    },
+    {
+      "id": "VERZEZ_clean",
+      "catboost_C": 267.09498947341945
+    },
+    {
+      "id": "WOBHEB_clean",
+      "catboost_C": 392.4528800971184
+    },
+    {
+      "id": "COWMIL_clean",
+      "catboost_C": 436.79377256676037
+    },
+    {
+      "id": "YOZJEE01_clean",
+      "catboost_C": 313.7599593657867
+    },
+    {
+      "id": "RIBTAZ_clean",
+      "catboost_C": 237.0284314389542
+    },
+    {
+      "id": "NUNCEG_clean",
+      "catboost_C": 484.41070184172224
+    },
+    {
+      "id": "LUFNAC01_clean",
+      "catboost_C": 385.10193795544313
+    },
+    {
+      "id": "VOPHUF_clean",
+      "catboost_C": 292.7987358753593
+    },
+    {
+      "id": "LUBNAZ_clean",
+      "catboost_C": 369.1061077352107
+    },
+    {
+      "id": "EBAVUB_clean",
+      "catboost_C": 377.13195656459743
+    },
+    {
+      "id": "XOMCOT_clean",
+      "catboost_C": 401.7887364722113
+    },
+    {
+      "id": "IFASOZ_clean",
+      "catboost_C": 363.19171103475577
+    },
+    {
+      "id": "BOXYIY_clean",
+      "catboost_C": 299.5758497517915
+    },
+    {
+      "id": "CEZFIY_clean",
+      "catboost_C": 352.62556545176545
+    },
+    {
+      "id": "CAWGAJ_clean",
+      "catboost_C": 305.89637986932195
+    },
+    {
+      "id": "IZENUY_clean",
+      "catboost_C": 447.8762763849742
+    },
+    {
+      "id": "COWMOR_clean",
+      "catboost_C": 461.6995301647154
+    },
+    {
+      "id": "RUWZOA_clean",
+      "catboost_C": 253.67260821612982
+    },
+    {
+      "id": "HOZTOG_clean",
+      "catboost_C": 334.28585222405525
+    },
+    {
+      "id": "OJIWAG_clean",
+      "catboost_C": 375.1023316378785
+    },
+    {
+      "id": "WANHIF_clean",
+      "catboost_C": 293.7878908211089
+    },
+    {
+      "id": "VOPCEK_clean",
+      "catboost_C": 435.1994299815773
+    },
+    {
+      "id": "OPOZEZ_clean",
+      "catboost_C": 323.0682355253308
+    },
+    {
+      "id": "HIHGIQ_clean",
+      "catboost_C": 380.4124333827323
+    },
+    {
+      "id": "KEFWAV_clean",
+      "catboost_C": 302.3923681011225
+    },
+    {
+      "id": "COWMUX_clean",
+      "catboost_C": 462.29125262849163
+    },
+    {
+      "id": "EKOPOK_clean",
+      "catboost_C": 378.0936560803036
+    },
+    {
+      "id": "VIXZUZ_clean",
+      "catboost_C": 416.886734933783
+    },
+    {
+      "id": "OCUSIP_clean",
+      "catboost_C": 453.202757710701
+    },
+    {
+      "id": "EPAVAU_clean",
+      "catboost_C": 366.4929627586809
+    },
+    {
+      "id": "DOQHIB_clean",
+      "catboost_C": 375.8480966709362
+    },
+    {
+      "id": "EKOKIA_clean",
+      "catboost_C": 311.73114461177113
+    },
+    {
+      "id": "AVIMIC_clean",
+      "catboost_C": 421.83487413869676
+    },
+    {
+      "id": "NUCYER_clean",
+      "catboost_C": 376.0453829205192
+    },
+    {
+      "id": "CUYVOI_clean",
+      "catboost_C": 302.90087263185535
+    },
+    {
+      "id": "OTAXOX_clean",
+      "catboost_C": 363.65666118447166
+    },
+    {
+      "id": "GOMREG_clean",
+      "catboost_C": 485.4666898304035
+    },
+    {
+      "id": "BAKGIF_manual",
+      "catboost_C": 290.17078850128223
+    },
+    {
+      "id": "OHAKEO_clean",
+      "catboost_C": 325.78442480453776
+    },
+    {
+      "id": "EPEWAY_clean",
+      "catboost_C": 314.7751967863994
+    },
+    {
+      "id": "BOVHEB_clean",
+      "catboost_C": 380.44474876346374
+    },
+    {
+      "id": "BUSQIQ_clean",
+      "catboost_C": 346.10079516282514
+    },
+    {
+      "id": "RUNXUV_clean",
+      "catboost_C": 328.10769606477595
+    },
+    {
+      "id": "QIHXIQ_clean",
+      "catboost_C": 391.6683994955863
+    },
+    {
+      "id": "DOZKIO_clean",
+      "catboost_C": 340.95925842013617
+    },
+    {
+      "id": "IDAGOL_clean",
+      "catboost_C": 289.54822584607336
+    },
+    {
+      "id": "OQEPUW_clean",
+      "catboost_C": 349.0739736415976
+    },
+    {
+      "id": "FUFREE_clean",
+      "catboost_C": 338.89501313674066
+    },
+    {
+      "id": "ZOZKEG_clean",
+      "catboost_C": 417.9533000567635
+    },
+    {
+      "id": "BOWDIC_clean",
+      "catboost_C": 359.8487005206218
+    },
+    {
+      "id": "HUNCUQ_clean",
+      "catboost_C": 285.287941608312
+    },
+    {
+      "id": "DIYKAZ_clean",
+      "catboost_C": 334.0868720456228
+    },
+    {
+      "id": "YOYVAL_clean",
+      "catboost_C": 314.34435572488485
+    },
+    {
+      "id": "UNEBIZ_clean",
+      "catboost_C": 412.33908893764095
+    },
+    {
+      "id": "MUPYOM_clean",
+      "catboost_C": 390.42227244531756
+    },
+    {
+      "id": "DUKNII_clean",
+      "catboost_C": 361.96647983131425
+    },
+    {
+      "id": "LAVSUY_clean",
+      "catboost_C": 468.7811673606243
+    },
+    {
+      "id": "UTOTUT01_clean",
+      "catboost_C": 283.8755677839484
+    },
+    {
+      "id": "HOWPEQ_clean",
+      "catboost_C": 280.1038000648982
+    },
+    {
+      "id": "LOFVUY01_clean",
+      "catboost_C": 178.27264531343454
+    },
+    {
+      "id": "JEXXAM_clean",
+      "catboost_C": 206.9567457441758
+    },
+    {
+      "id": "LITCUO_clean",
+      "catboost_C": 381.0722330082703
+    },
+    {
+      "id": "JUNBUR_clean",
+      "catboost_C": 336.786426656657
+    },
+    {
+      "id": "GUHPEG_clean",
+      "catboost_C": 257.53637409027283
+    },
+    {
+      "id": "KOSLUB_clean",
+      "catboost_C": 322.5164388882538
+    },
+    {
+      "id": "SIVGOV_clean",
+      "catboost_C": 310.40042786486345
+    },
+    {
+      "id": "YOYPOT_clean",
+      "catboost_C": 388.3007969777422
+    },
+    {
+      "id": "LAHYOL_clean",
+      "catboost_C": 430.1285272539746
+    },
+    {
+      "id": "ZEDRAD_clean",
+      "catboost_C": 429.4968942603099
+    },
+    {
+      "id": "JUYROM_clean",
+      "catboost_C": 315.0553599472985
+    },
+    {
+      "id": "EBOBIJ_clean",
+      "catboost_C": 293.3009000021011
+    },
+    {
+      "id": "VITZAB_clean",
+      "catboost_C": 360.34734105335673
+    },
+    {
+      "id": "KOSLAH_clean",
+      "catboost_C": 256.1101060242789
+    },
+    {
+      "id": "RUGJAG_clean",
+      "catboost_C": 322.57704240201156
+    },
+    {
+      "id": "XUNSIK_clean",
+      "catboost_C": 426.09153002351644
+    },
+    {
+      "id": "HUCXOU_clean",
+      "catboost_C": 535.416114221239
+    },
+    {
+      "id": "FAGQAI_clean",
+      "catboost_C": 280.377887604499
+    },
+    {
+      "id": "COKROL_clean",
+      "catboost_C": 400.01725480952643
+    },
+    {
+      "id": "FOMWOV_clean",
+      "catboost_C": 379.7342759513749
+    },
+    {
+      "id": "FAGVUH_clean",
+      "catboost_C": 302.32356042363386
+    },
+    {
+      "id": "NEVJEF_clean",
+      "catboost_C": 339.6391129149957
+    },
+    {
+      "id": "QODHUO13_clean",
+      "catboost_C": 420.605046697072
+    },
+    {
+      "id": "DEJCIF_clean",
+      "catboost_C": 263.53488743239654
+    },
+    {
+      "id": "REHHOD_clean",
+      "catboost_C": 386.2894537757379
+    },
+    {
+      "id": "XENMIO_SL",
+      "catboost_C": 417.91194506177857
+    },
+    {
+      "id": "HEGNUD_clean",
+      "catboost_C": 333.3215323651175
+    },
+    {
+      "id": "UVUGAV_clean",
+      "catboost_C": 421.09158329473655
+    },
+    {
+      "id": "IJEXUR_clean",
+      "catboost_C": 257.93779022893796
+    },
+    {
+      "id": "UGEPEB01_clean",
+      "catboost_C": 253.21641323654367
+    },
+    {
+      "id": "TATSIS_clean",
+      "catboost_C": 343.506809167861
+    },
+    {
+      "id": "KEFBOO_clean",
+      "catboost_C": 414.7668411780984
+    },
+    {
+      "id": "DAPXID_ion_b",
+      "catboost_C": 329.8567010821406
+    },
+    {
+      "id": "QUSRON_clean",
+      "catboost_C": 326.01908844653263
+    },
+    {
+      "id": "XOGXAU_clean",
+      "catboost_C": 356.61176317724556
+    },
+    {
+      "id": "MUJPUE_clean",
+      "catboost_C": 334.0549580585843
+    },
+    {
+      "id": "SANGEW_clean",
+      "catboost_C": 472.5158476231206
+    },
+    {
+      "id": "QOFBIY01_clean",
+      "catboost_C": 420.51321864398767
+    },
+    {
+      "id": "SABYIG_clean",
+      "catboost_C": 374.6230113956627
+    },
+    {
+      "id": "QUQFIS_clean",
+      "catboost_C": 433.5878442257898
+    },
+    {
+      "id": "FUYKER_clean",
+      "catboost_C": 338.2532387203844
+    },
+    {
+      "id": "FIFNUE_clean",
+      "catboost_C": 262.5959294203795
+    },
+    {
+      "id": "NUNSIA_clean",
+      "catboost_C": 208.19496967965296
+    },
+    {
+      "id": "QOPDEE_clean",
+      "catboost_C": 376.46503045448026
+    },
+    {
+      "id": "FOXHUX_clean",
+      "catboost_C": 342.6480826230212
+    },
+    {
+      "id": "MAKFOW_clean",
+      "catboost_C": 459.05315258356245
+    },
+    {
+      "id": "ABAYIO_clean",
+      "catboost_C": 411.6346550265418
+    },
+    {
+      "id": "UVARIT_clean",
+      "catboost_C": 390.2988072330002
+    },
+    {
+      "id": "UREVOE_clean",
+      "catboost_C": 391.75612773690085
+    },
+    {
+      "id": "LASWEJ_clean",
+      "catboost_C": 289.8674489318182
+    },
+    {
+      "id": "YOTXOW_clean",
+      "catboost_C": 357.65908148356
+    },
+    {
+      "id": "DARBUU_clean",
+      "catboost_C": 288.05831720829894
+    },
+    {
+      "id": "CUVXAT_clean",
+      "catboost_C": 391.8227860484175
+    },
+    {
+      "id": "NATHUO_clean",
+      "catboost_C": 332.7819922656609
+    },
+    {
+      "id": "NIWZIE15_clean",
+      "catboost_C": 395.64658966266245
+    },
+    {
+      "id": "LOCZIO_clean",
+      "catboost_C": 267.86521738104386
+    },
+    {
+      "id": "HEDBOJ_clean",
+      "catboost_C": 371.8228847587629
+    },
+    {
+      "id": "BAXGAK_clean",
+      "catboost_C": 254.6937144765309
+    },
+    {
+      "id": "MAHCOQ_clean",
+      "catboost_C": 377.41403956917816
+    },
+    {
+      "id": "IKOSOQ_clean",
+      "catboost_C": 240.24305919499488
+    },
+    {
+      "id": "FULQUZ_clean",
+      "catboost_C": 427.6890582281654
+    },
+    {
+      "id": "QISKIN_clean",
+      "catboost_C": 283.80858112021014
+    },
+    {
+      "id": "NIJTOR_clean",
+      "catboost_C": 287.42796034325886
+    },
+    {
+      "id": "DUGBAJ_clean",
+      "catboost_C": 411.6072474618657
+    },
+    {
+      "id": "RIPKIM01_clean",
+      "catboost_C": 248.12356236224062
+    },
+    {
+      "id": "NIRGAY_clean",
+      "catboost_C": 383.4350129214655
+    },
+    {
+      "id": "YUFLIW_clean",
+      "catboost_C": 376.98207001595637
+    },
+    {
+      "id": "KADLUZ_clean",
+      "catboost_C": 267.0067280930012
+    },
+    {
+      "id": "BAXFIR01_clean",
+      "catboost_C": 244.70036096880187
+    },
+    {
+      "id": "FEFVES_clean",
+      "catboost_C": 297.882934474475
+    },
+    {
+      "id": "XUNSEG_clean",
+      "catboost_C": 418.6428853361612
+    },
+    {
+      "id": "HUCXAG_clean",
+      "catboost_C": 525.8988271636962
+    },
+    {
+      "id": "YUBFOR_clean",
+      "catboost_C": 281.5749240990007
+    },
+    {
+      "id": "RUPVAB_clean",
+      "catboost_C": 386.12421945595526
+    },
+    {
+      "id": "CODSOF_clean",
+      "catboost_C": 396.0684042868313
+    },
+    {
+      "id": "XOVXAI_clean",
+      "catboost_C": 274.754129049318
+    },
+    {
+      "id": "FUTKEL_manual",
+      "catboost_C": 354.70557953701547
+    },
+    {
+      "id": "HICVUM_clean",
+      "catboost_C": 390.1613305443334
+    },
+    {
+      "id": "XIFHIF_clean",
+      "catboost_C": 410.6968249840137
+    },
+    {
+      "id": "UMELUU_clean",
+      "catboost_C": 338.8055739690099
+    },
+    {
+      "id": "IFUNUU_clean",
+      "catboost_C": 464.7223425979836
+    },
+    {
+      "id": "KOKKOL_clean",
+      "catboost_C": 399.2629871305736
+    },
+    {
+      "id": "YITHOA01_clean",
+      "catboost_C": 306.26807419251986
+    },
+    {
+      "id": "IZEQUB_clean",
+      "catboost_C": 392.1975458914587
+    },
+    {
+      "id": "PUVREF_clean",
+      "catboost_C": 258.68042446653834
+    },
+    {
+      "id": "BETFAJ_clean",
+      "catboost_C": 486.64196843612353
+    },
+    {
+      "id": "KINLAW_clean",
+      "catboost_C": 370.0745701274308
+    },
+    {
+      "id": "OXAMIK_clean",
+      "catboost_C": 284.0743599964469
+    },
+    {
+      "id": "ILOJEZ_clean",
+      "catboost_C": 327.76025865031676
+    },
+    {
+      "id": "SADLIU_clean",
+      "catboost_C": 490.38787244825664
+    },
+    {
+      "id": "NIYZIG_clean",
+      "catboost_C": 206.16954348917614
+    },
+    {
+      "id": "ADODAA_charged",
+      "catboost_C": 280.88414797167593
+    },
+    {
+      "id": "HAZGOF01_clean_h",
+      "catboost_C": 533.8110071701684
+    },
+    {
+      "id": "KAXFUM_clean",
+      "catboost_C": 342.27587882681223
+    },
+    {
+      "id": "QOVDEL_clean",
+      "catboost_C": 455.1798083734494
+    },
+    {
+      "id": "IMAGAG_clean",
+      "catboost_C": 311.30194789647294
+    },
+    {
+      "id": "YOYVEP01_clean",
+      "catboost_C": 381.87483036360834
+    },
+    {
+      "id": "XAGPUT_clean",
+      "catboost_C": 291.0052436838991
+    },
+    {
+      "id": "HUVHOX_clean",
+      "catboost_C": 343.8929852491634
+    },
+    {
+      "id": "FOSTUE_clean",
+      "catboost_C": 402.1662253006739
+    },
+    {
+      "id": "POHCOG_clean",
+      "catboost_C": 259.4069009221944
+    },
+    {
+      "id": "MUSSIE_clean",
+      "catboost_C": 371.45955591811133
+    },
+    {
+      "id": "LUFNAC03_clean",
+      "catboost_C": 385.10193795544313
+    },
+    {
+      "id": "IGAGAA_clean",
+      "catboost_C": 353.11000349907926
+    },
+    {
+      "id": "MAPLEX_clean",
+      "catboost_C": 355.1701253473151
+    },
+    {
+      "id": "EBAVAH_auto",
+      "catboost_C": 281.4030501862099
+    },
+    {
+      "id": "PUZKOM_clean",
+      "catboost_C": 309.63482762431335
+    },
+    {
+      "id": "XITYOP_clean",
+      "catboost_C": 288.9809252102159
+    },
+    {
+      "id": "KORNAI_clean",
+      "catboost_C": 349.0698128167005
+    },
+    {
+      "id": "CIVTEH_clean",
+      "catboost_C": 301.4562101313762
+    },
+    {
+      "id": "NANNAU_clean",
+      "catboost_C": 320.22888348394565
+    },
+    {
+      "id": "ROLCEC18_clean",
+      "catboost_C": 155.90625519191815
+    },
+    {
+      "id": "BETHIT_clean",
+      "catboost_C": 269.3801150332447
+    },
+    {
+      "id": "GUJREK_clean",
+      "catboost_C": 287.64648293033855
+    },
+    {
+      "id": "LUYSOP_clean",
+      "catboost_C": 322.37270441890655
+    },
+    {
+      "id": "TEYHIP_charged",
+      "catboost_C": 299.4045197596198
+    },
+    {
+      "id": "DAXHUH01_clean",
+      "catboost_C": 264.89708569340763
+    },
+    {
+      "id": "GUPJEG01_clean",
+      "catboost_C": 433.87424840985244
+    },
+    {
+      "id": "VOGTIV_clean_h",
+      "catboost_C": 436.6662219746003
+    },
+    {
+      "id": "IQOHUT_clean",
+      "catboost_C": 308.1711995958889
+    },
+    {
+      "id": "WEVQOD01_clean",
+      "catboost_C": 141.28170251682658
+    },
+    {
+      "id": "NUVWEH_clean",
+      "catboost_C": 328.9634247616406
+    },
+    {
+      "id": "OKELIB_clean",
+      "catboost_C": 431.94460295662793
+    },
+    {
+      "id": "BOHJOZ_auto",
+      "catboost_C": 333.9084693978684
+    },
+    {
+      "id": "WAHNIF_clean",
+      "catboost_C": 312.29673977552744
+    },
+    {
+      "id": "BEPBAB_clean",
+      "catboost_C": 330.62687423660833
+    },
+    {
+      "id": "CIZMIJ_clean",
+      "catboost_C": 319.7634627985946
+    },
+    {
+      "id": "TIVFAG_clean",
+      "catboost_C": 253.79812547248835
+    },
+    {
+      "id": "DEGPEL_charged",
+      "catboost_C": 320.79655169549414
+    },
+    {
+      "id": "ESIDOB_clean",
+      "catboost_C": 360.48961810357287
+    },
+    {
+      "id": "HOXKIP_clean",
+      "catboost_C": 432.8651619023783
+    },
+    {
+      "id": "DOTTEM_clean",
+      "catboost_C": 424.10295695870093
+    },
+    {
+      "id": "EXAXAE_clean",
+      "catboost_C": 254.2314270483979
+    },
+    {
+      "id": "UVINAP_clean",
+      "catboost_C": 296.079233169894
+    },
+    {
+      "id": "FERVIJ_clean",
+      "catboost_C": 381.6434980486779
+    },
+    {
+      "id": "LACNUB_clean",
+      "catboost_C": 228.02846241443746
+    },
+    {
+      "id": "LIFSEA_clean",
+      "catboost_C": 291.8037763608487
+    },
+    {
+      "id": "KORMOV_clean",
+      "catboost_C": 375.1664388902582
+    },
+    {
+      "id": "FALVOF_clean",
+      "catboost_C": 286.1017087099678
+    },
+    {
+      "id": "LUFNAC_clean",
+      "catboost_C": 384.56780073874467
+    },
+    {
+      "id": "KAYBIX_clean",
+      "catboost_C": 525.306473045152
+    },
+    {
+      "id": "OKIVUA_clean",
+      "catboost_C": 330.4582288085495
+    },
+    {
+      "id": "NAHNES_clean",
+      "catboost_C": 318.42827379394447
+    },
+    {
+      "id": "RUVMUR_clean",
+      "catboost_C": 357.0194431419026
+    },
+    {
+      "id": "HIYLUY_clean",
+      "catboost_C": 408.98439088527
+    },
+    {
+      "id": "KIYXUN_clean",
+      "catboost_C": 290.38027976843193
+    },
+    {
+      "id": "ASIRUR_clean",
+      "catboost_C": 418.6817653339219
+    },
+    {
+      "id": "QIQTAN_clean",
+      "catboost_C": 284.1095873276261
+    },
+    {
+      "id": "DAWCIP_clean",
+      "catboost_C": 442.9100395661991
+    },
+    {
+      "id": "APAZEY_clean",
+      "catboost_C": 472.34454341788916
+    },
+    {
+      "id": "KULZEY_clean",
+      "catboost_C": 385.4279843488195
+    },
+    {
+      "id": "HUHJAW_clean",
+      "catboost_C": 352.7106617587116
+    },
+    {
+      "id": "UQOWUU_clean",
+      "catboost_C": 303.90446820576653
+    },
+    {
+      "id": "OPOBOL_clean",
+      "catboost_C": 383.98837656328215
+    },
+    {
+      "id": "OHUMEL_clean",
+      "catboost_C": 383.82982255749573
+    },
+    {
+      "id": "AZAVOO_clean",
+      "catboost_C": 434.1488142741131
+    },
+    {
+      "id": "YEMMAF_clean",
+      "catboost_C": 457.3683617837012
+    },
+    {
+      "id": "EJUVOU_clean",
+      "catboost_C": 379.5912167618737
+    },
+    {
+      "id": "REJLIC_clean",
+      "catboost_C": 336.48469600500636
+    },
+    {
+      "id": "TIGQOR_clean",
+      "catboost_C": 468.5037943576802
+    },
+    {
+      "id": "FIPKUM_clean",
+      "catboost_C": 400.5246716243728
+    },
+    {
+      "id": "UFEXEJ_clean",
+      "catboost_C": 347.998196653867
+    }
+  ]
+}

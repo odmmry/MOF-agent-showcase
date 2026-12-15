@@ -1,0 +1,10 @@
+{
+  "ATTRIBUTION.json": "ed5a5aac112c8894f57eca06641a8f21b905feed9de493ff9e6713c193320853",
+  "README.md": "fd6a9e055ad76534c80eafb079425e077e1b1cac219e661df5d028e00d141dd0",
+  "domain.npz": "e14731a995f3e83cd818d1da069a751b494596c3e638bf89516e47f45b525413",
+  "metadata.json": "b9675fa49b1cd93132c44f4e394df97c5cb9f0507a197da0c211c1788cc5cb3e",
+  "migration_proof.json": "168694ef2381f68150aa5a2fdee6bf80dbba7daf176fb15c68fa0bf6c4ba4bce",
+  "migration_protocol.json": "46a79485cf47049daffc79bf4c12acc7bb6ad50d74086ec8f5bf8ce218a212f5",
+  "parity_protocol.json": "e425c21fbd64cc7969922095dbfb17e092c4871bd9633dee8b95cc2045790bdc",
+  "runtime_parity.json": "382811569d824048f961daab43351650ac7e01a06798c23f2fbfdeb0e46c7faa"
+}

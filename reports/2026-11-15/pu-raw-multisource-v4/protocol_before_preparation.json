@@ -1,0 +1,70 @@
+{
+  "version": "public-raw-multisource-v4",
+  "scope": "Public non-DFT CoRE MOF 2024 SI CR / JARVIS hMOF P/U source discrimination; not experimental synthesis success",
+  "seed": "raw-multisource-v4-20261115",
+  "source_selection": {
+    "P": "All public SI CR ASR/FSR/Ion metadata entries with a DOI absent from all QMOF v18 metadata and exposed P/U manifests; retain different variants but group together",
+    "U": "2500 lowest seeded source-ID hashes among JARVIS hMOF identities absent from exposed P/U manifests; do not replace preparation failures",
+    "U_drawn": 2500,
+    "excluded_after_preparation": "Exact normalized CIF overlap with exposed manifests is kept in an exclusion ledger, never replaced",
+    "preparation_failures": "Remain in frozen eligible population and all-drawn coverage denominators"
+  },
+  "sources": {
+    "core2024": {
+      "record": "https://zenodo.org/records/15055758",
+      "license": "CC-BY-4.0",
+      "archive": "CoREMOF2024DB_SI_20250204.zip",
+      "archive_md5": "240444c92c1868ee131ab7b059f45b05",
+      "metadata_md5": {
+        "ASR_data_SI_20250204.csv": "c02235ce5e3843257bb561911b07d0fa",
+        "FSR_data_SI_20250204.csv": "5a7737add7b5e01f3cbf35aa8ca6fbb4",
+        "ION_data_SI_20250204.csv": "15a86925553b95d3ac81d0c8da1f07c7"
+      },
+      "label": "P: reported experimental source; CR is database curation, not a new synthesis test"
+    },
+    "hmof": {
+      "record": "https://doi.org/10.6084/m9.figshare.15127758",
+      "license": "CC-BY-4.0",
+      "archive_sha256": "10326199ef51c557d3be0e8bf00a2bbed795814e199e29943feea91bc3677294",
+      "label": "U: hypothetical source; not an experimental failure"
+    }
+  },
+  "qmof_metadata_sha256": "fc9facd7d0f5790d9df6418d283df8c07d2a5a0525b712426b644c6fb548b56b",
+  "exposed_manifests_sha256": [
+    "d3eeadff178e8a25eeafd1b94bde9a5e479bd1118f9f9740291be8e6e038b51c",
+    "1da79c801c75bbdf2247284c65385b7b89087b439e3292f2ad3a126e742fe13b",
+    "48f2c6c888401365183c923e8134a1c8bdf347a6fd86ff3a7cf59e20e7cf4051",
+    "5ffbe24787e6fed561189a56f62133cdc10c875a4c5d95f7955cfbca66cde808"
+  ],
+  "normalization": "wrapped-sorted-p1-v1 for both sources, no optimization; no assertion of within-species/site or cell canonicalization",
+  "grouping": "Connected components of normalized positive publication DOI, recognized CSD family, nonmetal stoichiometry excluding H/halogens, and exact normalized CIF hash; deterministic 60/20/20 group-hash split",
+  "model_plan": {
+    "primary": "C=1 balanced logistic regression on train-standardized 268 pooled descriptors plus 5-decimal 100-model stable-v1 CLscore/std; legacy blend=0; max_iter=2000",
+    "ablation": "Same fixed logistic settings on pooled descriptors without legacy scores, and on elemental composition plus density; report validation/test without selecting a new primary by test",
+    "reference": "Qualified stable P/U metadata SHA256 b9675fa49b1cd93132c44f4e394df97c5cb9f0507a197da0c211c1788cc5cb3e; no refit",
+    "operating_threshold": "Freeze each model threshold on new validation U only, empirical U-selection budget 0.10",
+    "domain": "Train mean/std, scale below 1e-12 replaced by 1; mean standardized RMS to five training vectors; cutoff is 95th percentile of training leave-group-out mean-5NN distances, excluding every view/record in the connected group",
+    "test_policy": "No test prediction until train fit, validation thresholds and domain resources have been frozen and archived; no refit, alternate split seed or threshold/domain adjustment using test outcomes"
+  },
+  "deployment_gates": {
+    "minimum_P_scored": 100,
+    "minimum_U_scored": 100,
+    "minimum_test_groups": 50,
+    "minimum_P_domain_coverage": 0.80,
+    "minimum_U_domain_coverage": 0.80,
+    "maximum_U_selected_and_eligible_fraction": 0.15,
+    "minimum_P_selected_and_eligible_fraction": 0.80,
+    "new_minus_fixed_reference_source_AUC_group_bootstrap_CI95_lower": 0.0
+  },
+  "bootstrap_replicates": 2000,
+  "limits": [
+    "This follow-up is motivated by V3 raw P coverage failure; the old exposed V3 test is not used for new model or cutoff selection",
+    "Both sources are public curated or computational structures, not untreated experimental disorder or all AI-generated geometries",
+    "P/U remain source labels, not laboratory success/failure; source and preprocessing shortcuts may explain high AUC",
+    "hMOF shares its generation publication and design grammar with earlier research; new identities do not establish a new hypothetical provider or topology/linker independence",
+    "Connected chemical/publication grouping and exclusions do not establish full structural/scaffold independence; missing annotations limit duplicate detection",
+    "Input parsing and all preparation failures remain visible; source NCR entries are outside this CR-primary study, not labelled synthetic failures",
+    "Train leave-group-out distances are heuristic domain checks, not calibrated confidence",
+    "A failed gate forbids deployment and test-driven retuning; qualification also requires independent runtime and model-identity checks"
+  ]
+}

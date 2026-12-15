@@ -1,0 +1,50 @@
+{
+  "record": "https://zenodo.org/api/records/5737968",
+  "doi": "10.5281/zenodo.5737968",
+  "title": "MOFSimplify: Machine Learning Models with Extracted Stability Data of Three Thousand Metal-Organic Frameworks",
+  "authors": [
+    {
+      "name": "Aditya Nandy",
+      "affiliation": "MIT",
+      "orcid": "0000-0001-7137-5449"
+    },
+    {
+      "name": "Gianmarco Terrones",
+      "affiliation": "MIT",
+      "orcid": "0000-0001-5360-165X"
+    },
+    {
+      "name": "Naveen Arunachalam",
+      "affiliation": "MIT",
+      "orcid": "0000-0001-9318-3595"
+    },
+    {
+      "name": "Chenru Duan",
+      "affiliation": "MIT",
+      "orcid": "0000-0003-2592-4237"
+    },
+    {
+      "name": "David W. Kastner",
+      "affiliation": null,
+      "orcid": "0000-0002-7766-4249"
+    },
+    {
+      "name": "Heather J. Kulik",
+      "affiliation": null,
+      "orcid": "0000-0001-9342-0191"
+    }
+  ],
+  "license": {
+    "id": "cc-by-4.0"
+  },
+  "archive_url": "https://zenodo.org/api/records/5737968/files/SciData.zip/content",
+  "archive_sha256": "799e7b5076d07f259e579664e81f44e80f6bcecd7a6470e53d82976321d17372",
+  "files": {
+    "models/thermal/train.csv": "6ed2fe962ee29654215ec821a19be72e18794d624b54aa7521304718bbba2485",
+    "models/thermal/val.csv": "0ac91c9c2cf181eb3938651f7449e8e4db2606074087127da1f475df4844cf4f",
+    "models/thermal/test.csv": "8a4fb52515d4aeaa6dfefcb5c125ef0a628bf1362ce140f01dfd0f3b587c367d",
+    "models/thermal_stability_ANN.h5": "f3e7fa57290ed5ac48d3c0af2d454c4b0853b5bf6b46a8b286505049a4897c71",
+    "json/thermal/thermal_stability.json": "c243fb7e721e6bbfd93c4ed8c9d4ba0dc86e41ebcfb9617a52c2e6366a3d3c99",
+    "README.txt": "0cf1329ec2595a36393e264c82efa3cc9d67da459238aa2f61b646e28c3d8e16"
+  }
+}

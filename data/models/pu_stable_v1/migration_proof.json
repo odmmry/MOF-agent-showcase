@@ -1,0 +1,249 @@
+{
+  "protocol_sha256": "46a79485cf47049daffc79bf4c12acc7bb6ad50d74086ec8f5bf8ce218a212f5",
+  "manifest_sha256": "48f2c6c888401365183c923e8134a1c8bdf347a6fd86ff3a7cf59e20e7cf4051",
+  "numeric_model_sha256": "7164eb03497d7b65f1c77019b7d20b3d38a9ac520a69231653e24106ddb72205",
+  "domain_sha256": "e14731a995f3e83cd818d1da069a751b494596c3e638bf89516e47f45b525413",
+  "domain_threshold": 0.940989000319801,
+  "validation_threshold": 0.027731984071341576,
+  "backbone_assets_sha256": "32163c6de4a347a37bde60c2f3739f1f77cd25b54bcbf1bff52f643f3648ce9e",
+  "runtime_parity_protocol_sha256": "e425c21fbd64cc7969922095dbfb17e092c4871bd9633dee8b95cc2045790bdc",
+  "evaluation": {
+    "scope": "Already exposed V2 identities; no new blind-test claim",
+    "fit_sha256": "896baf5a5f1618db5e305785d0faa37d4bf9095f00867bc76012240040f7a326",
+    "comparison": {
+      "original_baseline": {
+        "source_ROC_AUC": 0.9279589882260154,
+        "source_average_precision": 0.9326974796733697,
+        "P_recall": 0.8360655737704918,
+        "U_selection_rate": 0.1134020618556701,
+        "P_recall_all_drawn_including_abstentions": 0.8360655737704918,
+        "U_selection_rate_all_drawn": 0.1134020618556701,
+        "P_scored": 305,
+        "U_scored": 291,
+        "threshold": 0.5861329436302186,
+        "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+      },
+      "original_PU": {
+        "source_ROC_AUC": 0.9951214016111769,
+        "source_average_precision": 0.997163854740008,
+        "P_recall": 0.9934426229508196,
+        "U_selection_rate": 0.12027491408934708,
+        "P_recall_all_drawn_including_abstentions": 0.9934426229508196,
+        "U_selection_rate_all_drawn": 0.12027491408934708,
+        "P_scored": 305,
+        "U_scored": 291,
+        "threshold": 0.027731984071341503,
+        "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+      },
+      "stable_PU": {
+        "source_ROC_AUC": 0.9951214016111769,
+        "source_average_precision": 0.997163854740008,
+        "P_recall": 0.9934426229508196,
+        "U_selection_rate": 0.12027491408934708,
+        "P_recall_all_drawn_including_abstentions": 0.9934426229508196,
+        "U_selection_rate_all_drawn": 0.12027491408934708,
+        "P_scored": 305,
+        "U_scored": 291,
+        "threshold": 0.027731984071341576,
+        "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+      },
+      "stable_baseline": {
+        "source_ROC_AUC": 0.9279589882260154,
+        "source_average_precision": 0.9326974796733697,
+        "P_recall": 0.8360655737704918,
+        "U_selection_rate": 0.1134020618556701,
+        "P_recall_all_drawn_including_abstentions": 0.8360655737704918,
+        "U_selection_rate_all_drawn": 0.1134020618556701,
+        "P_scored": 305,
+        "U_scored": 291,
+        "threshold": 0.5861329436302186,
+        "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+      }
+    },
+    "all_scored_test": {
+      "source_ROC_AUC": 0.9951214016111769,
+      "source_average_precision": 0.997163854740008,
+      "P_recall": 0.9934426229508196,
+      "U_selection_rate": 0.12027491408934708,
+      "P_recall_all_drawn_including_abstentions": 0.9901960784313726,
+      "U_selection_rate_all_drawn": 0.12027491408934708,
+      "P_scored": 305,
+      "U_scored": 291,
+      "threshold": 0.027731984071341576,
+      "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+    },
+    "paired_group_AUC_gain_over_original": {
+      "CI95": [
+        0.046591545924162675,
+        0.09107920282035485
+      ],
+      "valid_resamples": 2000,
+      "groups": 550
+    },
+    "coverage": {
+      "drawn_test": 597,
+      "scored_test": 596,
+      "common_test": 596,
+      "original_scored_test": 596,
+      "common_test_fraction": 1.0,
+      "P_domain_all_drawn": 0.954248366013072,
+      "U_domain_all_drawn": 0.9725085910652921,
+      "P_effective_selected_recall_all_drawn": 0.9477124183006536
+    },
+    "failures": [
+      {
+        "id": "qmof-39c8634",
+        "split": "train",
+        "observed_label": 1
+      },
+      {
+        "id": "qmof-871da53",
+        "split": "train",
+        "observed_label": 1
+      },
+      {
+        "id": "qmof-1babb8f",
+        "split": "test",
+        "observed_label": 1
+      },
+      {
+        "id": "qmof-6810890",
+        "split": "train",
+        "observed_label": 1
+      }
+    ],
+    "limits": [
+      "No hyperparameter search, blend search, test-based threshold adjustment or old artifact relabeling",
+      "Existing preparation failures remain in coverage denominators",
+      "Validation only selects the fixed U-budget cutoff; AD uses training only",
+      "Source P/U is not experimental synthesis success/failure",
+      "V3 raw-geometry failure remains unchanged; this profile is QMOF DFT-relaxed only",
+      "Both pooled descriptors and original-weight ensemble inputs use the exact same wrapped/sorted CIF; original primary CLscore behavior remains unchanged",
+      "P/U source labels are not true success/failure labels and scores are not calibrated experimental probabilities",
+      "Training inputs share QMOF DFT relaxation; unrelaxed inputs are an unvalidated extrapolation",
+      "Exact annotated linker-set/CSD groups do not prove individual scaffold, topology or DOI independence",
+      "V1 external diagnostic records, annotated linker sets and exposed CSD families excluded from every V2 split",
+      "Original pretrained inorganic-model training overlap remains incompletely auditable",
+      "Report common-metal subgroups, coverage and positive recall including abstentions",
+      "Do not select another model on the V2 test results after evaluation",
+      "Species ordering/wrapping is not proof of atom-permutation or cell-setting invariance"
+    ],
+    "common_metal_subgroups_min10_each_source": {
+      "Cu": {
+        "original_baseline": {
+          "source_ROC_AUC": 0.9730496453900709,
+          "source_average_precision": 0.9928521217638393,
+          "P_recall": 0.8723404255319149,
+          "U_selection_rate": 0.0,
+          "P_recall_all_drawn_including_abstentions": 0.8723404255319149,
+          "U_selection_rate_all_drawn": 0.0,
+          "P_scored": 47,
+          "U_scored": 15,
+          "threshold": 0.5861329436302186,
+          "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+        },
+        "original_PU": {
+          "source_ROC_AUC": 1.0,
+          "source_average_precision": 1.0000000000000002,
+          "P_recall": 1.0,
+          "U_selection_rate": 0.7333333333333333,
+          "P_recall_all_drawn_including_abstentions": 1.0,
+          "U_selection_rate_all_drawn": 0.7333333333333333,
+          "P_scored": 47,
+          "U_scored": 15,
+          "threshold": 0.027731984071341503,
+          "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+        },
+        "stable_PU": {
+          "source_ROC_AUC": 1.0,
+          "source_average_precision": 1.0000000000000002,
+          "P_recall": 1.0,
+          "U_selection_rate": 0.7333333333333333,
+          "P_recall_all_drawn_including_abstentions": 1.0,
+          "U_selection_rate_all_drawn": 0.7333333333333333,
+          "P_scored": 47,
+          "U_scored": 15,
+          "threshold": 0.027731984071341576,
+          "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+        }
+      },
+      "Zn": {
+        "original_baseline": {
+          "source_ROC_AUC": 0.8688285130002921,
+          "source_average_precision": 0.7240049981676208,
+          "P_recall": 0.6825396825396826,
+          "U_selection_rate": 0.13496932515337423,
+          "P_recall_all_drawn_including_abstentions": 0.6825396825396826,
+          "U_selection_rate_all_drawn": 0.13496932515337423,
+          "P_scored": 63,
+          "U_scored": 163,
+          "threshold": 0.5861329436302186,
+          "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+        },
+        "original_PU": {
+          "source_ROC_AUC": 0.9738046547862498,
+          "source_average_precision": 0.9756030547691308,
+          "P_recall": 0.9682539682539683,
+          "U_selection_rate": 0.13496932515337423,
+          "P_recall_all_drawn_including_abstentions": 0.9682539682539683,
+          "U_selection_rate_all_drawn": 0.13496932515337423,
+          "P_scored": 63,
+          "U_scored": 163,
+          "threshold": 0.027731984071341503,
+          "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+        },
+        "stable_PU": {
+          "source_ROC_AUC": 0.9738046547862498,
+          "source_average_precision": 0.9756030547691308,
+          "P_recall": 0.9682539682539683,
+          "U_selection_rate": 0.13496932515337423,
+          "P_recall_all_drawn_including_abstentions": 0.9682539682539683,
+          "U_selection_rate_all_drawn": 0.13496932515337423,
+          "P_scored": 63,
+          "U_scored": 163,
+          "threshold": 0.027731984071341576,
+          "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+        }
+      }
+    },
+    "gates": {
+      "minimum_AUC_gain_over_original_baseline": {
+        "value": 0.06716241338516149,
+        "bound": 0.0,
+        "passed": true
+      },
+      "paired_group_AUC_gain_CI95_lower_must_exceed": {
+        "value": 0.046591545924162675,
+        "bound": 0.0,
+        "passed": true
+      },
+      "maximum_AUC_loss_vs_original_PU": {
+        "value": 0.0,
+        "bound": 0.005,
+        "passed": true
+      },
+      "minimum_P_domain_coverage_all_drawn": {
+        "value": 0.954248366013072,
+        "bound": 0.8,
+        "passed": true
+      },
+      "minimum_U_domain_coverage_all_drawn": {
+        "value": 0.9725085910652921,
+        "bound": 0.8,
+        "passed": true
+      },
+      "minimum_P_effective_selected_recall_all_drawn": {
+        "value": 0.9477124183006536,
+        "bound": 0.8,
+        "passed": true
+      },
+      "minimum_common_test_coverage_fraction": {
+        "value": 1.0,
+        "bound": 1.0,
+        "passed": true
+      }
+    },
+    "status": "success"
+  },
+  "source_evaluation_sha256": "82406d0569a9138ace7bc37123f0174529f9147355f042587dbc3b557f348f1a"
+}

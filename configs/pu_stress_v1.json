@@ -1,0 +1,11 @@
+{
+  "version": "diagnostic-after-v1-evaluation",
+  "frozen_model": "outputs/mof-pu-benchmark-v1/models/cat_d4_bag0..4.cbm",
+  "seed": 20261110,
+  "coordinates": "add independent zero-mean Gaussian Cartesian displacement per atom, wrap into same cell",
+  "standard_deviations_A": [0.005, 0.02],
+  "population": "all common successful candidates in original test set; no training or threshold changes",
+  "purpose": "diagnose geometry/source shortcuts; not a new blind holdout",
+  "metrics": ["P_vs_U_source_ROC_AUC", "score_shift", "P_recall_at_original_validation_threshold", "coverage"],
+  "policy": "Report all levels. Never use original test/stress outcomes to select a revised model on the same test set."
+}

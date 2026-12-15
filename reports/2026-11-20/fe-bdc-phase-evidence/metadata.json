@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "path": "MIL53Fe.cif",
+      "id": "MIL-53(Fe) 文献条件对照",
+      "material_id": "MIL-53(Fe)",
+      "metal_nodes": [
+        "Fe"
+      ],
+      "linkers": [
+        "BDC"
+      ],
+      "synthesis_conditions": {
+        "hold_time_min": 10080,
+        "temperature_C": 100,
+        "metal_precursor": "FeCl3·6H2O",
+        "metal_amount_mmol": 1,
+        "linker_amount_mmol": 1,
+        "solvent": "DMF",
+        "solvent_volume_mL": 10,
+        "reaction_vessel": "Teflon-lined autoclave",
+        "modulator": "none"
+      }
+    },
+    {
+      "path": "MIL53Fe-undeclared.cif",
+      "id": "同一铁基 CIF，无材料声明"
+    },
+    {
+      "path": "../../data/smoke/zif8.cif",
+      "id": "ZIF-8 对照",
+      "material_id": "ZIF-8"
+    }
+  ]
+}

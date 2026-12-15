@@ -1,0 +1,3439 @@
+[
+  {
+    "id": "034ff19a180a4f78dd359516",
+    "source_id": "ROQFUA03_clean",
+    "attempts": [
+      {
+        "archive": "asr",
+        "member": "structure_10143/ROQFUA03_clean.cif",
+        "source_ncr": false,
+        "payload_sha256": "b0a31273f06d131cbeff181e9dd7fd724c325ea9f427217021a302a63b1eea2a",
+        "status": "basic_rejected",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "d8b24afa4607f6601218318264cb04b0a3ee020d5dd467ba4846f872897f3d83",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "K4 Fe4 N72",
+          "sites": 80,
+          "elements": [
+            "Fe",
+            "K",
+            "N"
+          ],
+          "metals": [
+            "Fe",
+            "K"
+          ],
+          "has_carbon": false,
+          "ordered": true,
+          "volume_A3": 2300.961310962859,
+          "warnings": [],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 1.1536378393947981,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      }
+    ],
+    "status": "matches_failed_checks"
+  },
+  {
+    "id": "1176ae50b6489f65caca0427",
+    "source_id": "TUYLIJ_clean",
+    "attempts": [
+      {
+        "archive": "asr",
+        "member": "structure_10143/TUYLIJ_clean.cif",
+        "source_ncr": false,
+        "payload_sha256": "70f11a854fa15085261c80b799b867e33e451ff407d456de110d6079e87e8596",
+        "status": "basic_rejected",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "c74b32a0a203c3abbb0cd4003f4c44cddfc460f5a87317ececa430d474fc7acf",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Al24 P24 O96 F16",
+          "sites": 160,
+          "elements": [
+            "Al",
+            "F",
+            "O",
+            "P"
+          ],
+          "metals": [
+            "Al"
+          ],
+          "has_carbon": false,
+          "ordered": true,
+          "volume_A3": 2877.713969700123,
+          "warnings": [],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 1.5192894883515276,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      }
+    ],
+    "status": "matches_failed_checks"
+  },
+  {
+    "id": "125b69d0a2f5a0cdd624db05",
+    "source_id": "IRAJIV_clean",
+    "attempts": [
+      {
+        "archive": "asr",
+        "member": "structure_10143/IRAJIV_clean.cif",
+        "source_ncr": false,
+        "payload_sha256": "d33b8d711f965101f16f37bd2e9ece83325ec4235102d2d53318fe9a02d260b7",
+        "status": "basic_rejected",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "f7324ef1dff3692aac8e0206a1375d9c7a113070360b9427045c3db84c5e9592",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Ga16 P28 H28 O84",
+          "sites": 156,
+          "elements": [
+            "Ga",
+            "H",
+            "O",
+            "P"
+          ],
+          "metals": [
+            "Ga"
+          ],
+          "has_carbon": false,
+          "ordered": true,
+          "volume_A3": 2754.7264695004183,
+          "warnings": [
+            "Issues encountered while parsing CIF: 16 fractional coordinates rounded to ideal values to avoid issues with finite precision."
+          ],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 0.9792047599999996,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      }
+    ],
+    "status": "matches_failed_checks"
+  },
+  {
+    "id": "22bf64caf6e8381d3b76c63b",
+    "source_id": "ROQFUA04_clean",
+    "attempts": [
+      {
+        "archive": "asr",
+        "member": "structure_10143/ROQFUA04_clean.cif",
+        "source_ncr": false,
+        "payload_sha256": "d2d642e004c50cfea9cb1c9fc849bf73cc5b0523c8f078d0e311501b9afe599a",
+        "status": "basic_rejected",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "1686f46d86c4297b9ac959e434c6b206546d02cc4080e4d23974eb0f8973aeee",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "K4 Fe4 N72",
+          "sites": 80,
+          "elements": [
+            "Fe",
+            "K",
+            "N"
+          ],
+          "metals": [
+            "Fe",
+            "K"
+          ],
+          "has_carbon": false,
+          "ordered": true,
+          "volume_A3": 2312.2738020778747,
+          "warnings": [],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 1.149241976965866,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      }
+    ],
+    "status": "matches_failed_checks"
+  },
+  {
+    "id": "34878d0cb0c8f78ccf652cfa",
+    "source_id": "YEMFOM_clean",
+    "attempts": [
+      {
+        "archive": "asr",
+        "member": "structure_10143/YEMFOM_clean.cif",
+        "source_ncr": false,
+        "payload_sha256": "f8e09dae17abf95185303f63f86b21dd0b1e5907018fd26b97be6125422c307a",
+        "status": "basic_rejected",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "926999f8093195571e5e6097767fe4e2c58f47f80e9da84cbcbec16a80ce0948",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Zn18 P24 H18 O96",
+          "sites": 156,
+          "elements": [
+            "H",
+            "O",
+            "P",
+            "Zn"
+          ],
+          "metals": [
+            "Zn"
+          ],
+          "has_carbon": false,
+          "ordered": true,
+          "volume_A3": 3356.583057011974,
+          "warnings": [
+            "Issues encountered while parsing CIF: 2 fractional coordinates rounded to ideal values to avoid issues with finite precision."
+          ],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 0.9134918147152224,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      }
+    ],
+    "status": "matches_failed_checks"
+  },
+  {
+    "id": "358d1c8a7b0c920642d56e6c",
+    "source_id": "PAQPIG_clean",
+    "attempts": [
+      {
+        "archive": "asr",
+        "member": "structure_10143/PAQPIG_clean.cif",
+        "source_ncr": false,
+        "payload_sha256": "1b45a400478bb45f446302671e603b930d10f7147142dccfe6e9e0058dda2f89",
+        "status": "basic_rejected",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "7dc46a303c275764c3a4228bb53c7aca5ef2e6e5053501d48f27bf29e108d954",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "V6 P6 O26",
+          "sites": 38,
+          "elements": [
+            "O",
+            "P",
+            "V"
+          ],
+          "metals": [
+            "V"
+          ],
+          "has_carbon": false,
+          "ordered": true,
+          "volume_A3": 755.7715261369077,
+          "warnings": [],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 1.506087362174453,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      }
+    ],
+    "status": "matches_failed_checks"
+  },
+  {
+    "id": "418b8ad1441a2330b8137229",
+    "source_id": "ja3082523_si_004_clean",
+    "attempts": [
+      {
+        "archive": "asr",
+        "member": "structure_10143/ja3082523_si_004_clean.cif",
+        "source_ncr": false,
+        "payload_sha256": "f0ccc6ae8f02feb68da3fa9b95031d4b6f52a961c6b37856bd8150f581165196",
+        "status": "unsupported_structure"
+      }
+    ],
+    "status": "matches_failed_checks"
+  },
+  {
+    "id": "49bc80055a07d0a3e261d3ab",
+    "source_id": "GARTUR_clean",
+    "attempts": [
+      {
+        "archive": "asr",
+        "member": "structure_10143/GARTUR_clean.cif",
+        "source_ncr": false,
+        "payload_sha256": "97771529a17a1e9ab2832f482569026a91d452b6c9a5c2522a48c2f8111aa178",
+        "status": "basic_rejected",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "f75009abaea5ce0df0d3b0abf7fa8632fa7534ebd3684896ad7c390902bfec5c",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Zn112 Ga16 P160 H160 O480 F16",
+          "sites": 944,
+          "elements": [
+            "F",
+            "Ga",
+            "H",
+            "O",
+            "P",
+            "Zn"
+          ],
+          "metals": [
+            "Ga",
+            "Zn"
+          ],
+          "has_carbon": false,
+          "ordered": true,
+          "volume_A3": 26542.52735726,
+          "warnings": [],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 1.0009720009601182,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      }
+    ],
+    "status": "matches_failed_checks"
+  },
+  {
+    "id": "7354cd6018055394a7286ab5",
+    "source_id": "BOQYUD_clean",
+    "attempts": [
+      {
+        "archive": "asr",
+        "member": "structure_10143/BOQYUD_clean.cif",
+        "source_ncr": false,
+        "payload_sha256": "0fc16d69e6ed168827e653b22bddf1c6cba79527af536138fd491c7f55ab33f7",
+        "status": "basic_rejected",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "3d74559145ac2aba2c1cb58d58868615cc21933beba187cc2daeb9654ac92ce2",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Fe10 P12 H12 O36",
+          "sites": 70,
+          "elements": [
+            "Fe",
+            "H",
+            "O",
+            "P"
+          ],
+          "metals": [
+            "Fe"
+          ],
+          "has_carbon": false,
+          "ordered": true,
+          "volume_A3": 860.3036216483038,
+          "warnings": [
+            "Issues encountered while parsing CIF: 8 fractional coordinates rounded to ideal values to avoid issues with finite precision."
+          ],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 1.2769834773142044,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      }
+    ],
+    "status": "matches_failed_checks"
+  },
+  {
+    "id": "8d161477cfd6a5eb298911ee",
+    "source_id": "SASKIH_clean",
+    "attempts": [
+      {
+        "archive": "asr",
+        "member": "structure_10143/SASKIH_clean.cif",
+        "source_ncr": false,
+        "payload_sha256": "53404ba1744e2cea78035093522ab359a44ac2f38415c4759d76e4fcad5f73f8",
+        "status": "basic_rejected",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "33086c6aad5d7fb945f7305622ff32c177fc9d71111dee8c1a6c23d5c6ea529d",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "V12 P16 H16 O56",
+          "sites": 100,
+          "elements": [
+            "H",
+            "O",
+            "P",
+            "V"
+          ],
+          "metals": [
+            "V"
+          ],
+          "has_carbon": false,
+          "ordered": true,
+          "volume_A3": 1822.3005238906578,
+          "warnings": [],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 1.3885382102243864,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      }
+    ],
+    "status": "matches_failed_checks"
+  },
+  {
+    "id": "9e8c0169e097144a88f81d04",
+    "source_id": "BEFLUV_clean",
+    "attempts": [
+      {
+        "archive": "asr",
+        "member": "structure_10143/BEFLUV_clean.cif",
+        "source_ncr": false,
+        "payload_sha256": "6fe078cc3972748e6504cdeb27f7bfa1e2a84753ae6d12759db8271f711dd29d",
+        "status": "basic_rejected",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "1dbc6b163811afbc7d9581680232ef73b3be1e827d3ee6d9f2e7eddb42181bee",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Al16 P16 O64",
+          "sites": 96,
+          "elements": [
+            "Al",
+            "O",
+            "P"
+          ],
+          "metals": [
+            "Al"
+          ],
+          "has_carbon": false,
+          "ordered": true,
+          "volume_A3": 2066.75039950085,
+          "warnings": [],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 1.4953002710672898,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      }
+    ],
+    "status": "matches_failed_checks"
+  },
+  {
+    "id": "a0ccaea2101d3c7abe2ae4c9",
+    "source_id": "WAVQUF_clean",
+    "attempts": [
+      {
+        "archive": "asr",
+        "member": "structure_10143/WAVQUF_clean.cif",
+        "source_ncr": false,
+        "payload_sha256": "a5bba465a0bd51f3d2b9c48bb6fec3b6c2a2d69354b84ecd6d1b24aa5b50678e",
+        "status": "basic_rejected",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "7eaf48925f0c2b1ac84d8e59ffc3487f9628227e2315d37f57b024906b776f3f",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Co16 P16 O64",
+          "sites": 96,
+          "elements": [
+            "Co",
+            "O",
+            "P"
+          ],
+          "metals": [
+            "Co"
+          ],
+          "has_carbon": false,
+          "ordered": true,
+          "volume_A3": 1994.162254520832,
+          "warnings": [],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 1.5133664012151522,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      }
+    ],
+    "status": "matches_failed_checks"
+  },
+  {
+    "id": "a3ab95d6b8b322b864a3e3af",
+    "source_id": "HITXUE_clean",
+    "attempts": [
+      {
+        "archive": "asr",
+        "member": "structure_10143/HITXUE_clean.cif",
+        "source_ncr": false,
+        "payload_sha256": "c963e5238c5cbaf1ea43a3abb7672946a45774eb566ecfe715daf9c3c1fc97da",
+        "status": "basic_rejected",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "09593dd6c10c77b1f37033f5ce67e8a6c450151281d0c162b32545e8effb2092",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Al24 P24 O96",
+          "sites": 144,
+          "elements": [
+            "Al",
+            "O",
+            "P"
+          ],
+          "metals": [
+            "Al"
+          ],
+          "has_carbon": false,
+          "ordered": true,
+          "volume_A3": 3330.063175150609,
+          "warnings": [
+            "Issues encountered while parsing CIF: 4 fractional coordinates rounded to ideal values to avoid issues with finite precision."
+          ],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 1.5084439432218133,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      }
+    ],
+    "status": "matches_failed_checks"
+  },
+  {
+    "id": "bc4eaabb6364d0c7c359c94f",
+    "source_id": "jacs.6b06759_ja6b06759_si_002_clean",
+    "attempts": [
+      {
+        "archive": "asr",
+        "member": "structure_10143/jacs.6b06759_ja6b06759_si_002_clean.cif",
+        "source_ncr": false,
+        "payload_sha256": "e04d83e808b7f88fc6d71005bd00f7e14980f25bde573b705ce402f34e00f06a",
+        "status": "unsupported_structure"
+      }
+    ],
+    "status": "matches_failed_checks"
+  },
+  {
+    "id": "c8cab28deaf8e325c79837bd",
+    "source_id": "REKCUG_clean",
+    "attempts": [
+      {
+        "archive": "asr",
+        "member": "structure_10143/REKCUG_clean.cif",
+        "source_ncr": false,
+        "payload_sha256": "93e8129d12712279d921fb7deaec0ec25a54e89f9bf95c2a74975593abe262a7",
+        "status": "basic_rejected",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "f71e5be84b28311c3f4797c19aa18283e46d24bd8cb387bd7a2431c4c825b56f",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Zn6 P8 H8 O24",
+          "sites": 46,
+          "elements": [
+            "H",
+            "O",
+            "P",
+            "Zn"
+          ],
+          "metals": [
+            "Zn"
+          ],
+          "has_carbon": false,
+          "ordered": true,
+          "volume_A3": 997.1938694008265,
+          "warnings": [],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 1.2933882479164363,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      }
+    ],
+    "status": "matches_failed_checks"
+  },
+  {
+    "id": "d0452a0e0c0dced2ee6c3570",
+    "source_id": "XACQAT_clean",
+    "attempts": [
+      {
+        "archive": "asr",
+        "member": "structure_10143/XACQAT_clean.cif",
+        "source_ncr": false,
+        "payload_sha256": "f8b9c2b0fc9e868c9e27dcb9086d46ebd386ea52c59a6ea9159b6c25df0df92a",
+        "status": "basic_rejected",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "f787f2ca07bc6d91f2a76eb48fe23f656661c1b2255536a941021371fa40556c",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Ga8 P10 O40",
+          "sites": 58,
+          "elements": [
+            "Ga",
+            "O",
+            "P"
+          ],
+          "metals": [
+            "Ga"
+          ],
+          "has_carbon": false,
+          "ordered": true,
+          "volume_A3": 1034.6550248272001,
+          "warnings": [],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 1.4769512392400863,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      }
+    ],
+    "status": "matches_failed_checks"
+  },
+  {
+    "id": "e885b1fba409c5a1f52ad182",
+    "source_id": "IXECET_clean",
+    "attempts": [
+      {
+        "archive": "asr",
+        "member": "structure_10143/IXECET_clean.cif",
+        "source_ncr": false,
+        "payload_sha256": "c7b618d99ff5f1f999120635886efff02f50616c876facac4928ab1e42840cec",
+        "status": "basic_rejected",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "255c2fa1d455826aabdcb8b0c13e1892c59b6ce052a45123a41106918256af08",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Al20 Co4 P24 O96",
+          "sites": 144,
+          "elements": [
+            "Al",
+            "Co",
+            "O",
+            "P"
+          ],
+          "metals": [
+            "Al",
+            "Co"
+          ],
+          "has_carbon": false,
+          "ordered": true,
+          "volume_A3": 3284.3264932531197,
+          "warnings": [
+            "Issues encountered while parsing CIF: 4 fractional coordinates rounded to ideal values to avoid issues with finite precision."
+          ],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 1.4923380715983248,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      }
+    ],
+    "status": "matches_failed_checks"
+  },
+  {
+    "id": "qmof-0001b0d",
+    "source_id": "OPEPAB_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-000512e",
+    "source_id": "ITUTAS_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-00052d0",
+    "source_id": "OKIHAR_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-006ae15",
+    "source_id": "FUJMUU_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-00eae8f",
+    "source_id": "IHEVAU_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-00ff964",
+    "source_id": "XOSHIY_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-01cc592",
+    "source_id": "CEJVAR_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-02fc147",
+    "source_id": "ASAKAG_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-04b3678",
+    "source_id": "BAYTEB_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-0543584",
+    "source_id": "NAXQUA_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-05d5e8e",
+    "source_id": "BUXJUB_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-05dadc1",
+    "source_id": "ROZXAH_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-069e51d",
+    "source_id": "POTRUL_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-08c77cc",
+    "source_id": "EYUKOZ_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-0a5db4d",
+    "source_id": "DALTOC_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-0b6afbc",
+    "source_id": "VAHRON_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-0c8a25d",
+    "source_id": "CIQMIA_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-0c8f66a",
+    "source_id": "MEJZOS_FSR",
+    "attempts": [
+      {
+        "archive": "fsr",
+        "member": "structure_6008/MEJZOS_freeONLY.cif",
+        "source_ncr": false,
+        "payload_sha256": "e9eae4e34651af48cd25f811f99970a797206aaf73392dd2cb89f580edd5c748",
+        "status": "geometry_or_composition_unconfirmed",
+        "composition_equal": true,
+        "cif_sha256": "ce5901db4ba61b6f1d36cdf3b21cce1b75088e2560e8dd97380e8ca67efb95bc",
+        "chemical_group": "P3C37(NO8)3",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "ce5901db4ba61b6f1d36cdf3b21cce1b75088e2560e8dd97380e8ca67efb95bc",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Pr6 P6 H94 C74 N6 O48",
+          "sites": 234,
+          "elements": [
+            "C",
+            "H",
+            "N",
+            "O",
+            "P",
+            "Pr"
+          ],
+          "metals": [
+            "Pr"
+          ],
+          "has_carbon": true,
+          "ordered": true,
+          "volume_A3": 2717.8295806463047,
+          "warnings": [
+            "Issues encountered while parsing CIF: 2 fractional coordinates rounded to ideal values to avoid issues with finite precision."
+          ],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 0.8552691798804158,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      },
+      {
+        "archive": "v2",
+        "member": "CoREMOF2019_public_v2_20241118/CR/FSR/MEJZOS_freeONLY_pacman.cif",
+        "source_ncr": false,
+        "payload_sha256": "cb0f35eec4c3c1592438f70c5abadadcaf892b15da5f45deebf530d06ae84137",
+        "status": "geometry_or_composition_unconfirmed",
+        "composition_equal": true,
+        "cif_sha256": "ce5901db4ba61b6f1d36cdf3b21cce1b75088e2560e8dd97380e8ca67efb95bc",
+        "chemical_group": "P3C37(NO8)3",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "ce5901db4ba61b6f1d36cdf3b21cce1b75088e2560e8dd97380e8ca67efb95bc",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Pr6 P6 H94 C74 N6 O48",
+          "sites": 234,
+          "elements": [
+            "C",
+            "H",
+            "N",
+            "O",
+            "P",
+            "Pr"
+          ],
+          "metals": [
+            "Pr"
+          ],
+          "has_carbon": true,
+          "ordered": true,
+          "volume_A3": 2717.8295806463047,
+          "warnings": [
+            "Issues encountered while parsing CIF: 2 fractional coordinates rounded to ideal values to avoid issues with finite precision."
+          ],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 0.8552691798804158,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      }
+    ],
+    "status": "matches_failed_checks"
+  },
+  {
+    "id": "qmof-0cbcc26",
+    "source_id": "FOHSAW01_FSR",
+    "attempts": [
+      {
+        "archive": "fsr",
+        "member": "structure_6008/FOHSAW01_freeONLY.cif",
+        "source_ncr": false,
+        "payload_sha256": "e720121d1303e494f592e4fc8ccc48283ac0d33b49f1c9f79a6c0ca07edec8ab",
+        "status": "geometry_or_composition_unconfirmed",
+        "composition_equal": true,
+        "cif_sha256": "03e62aadb0df73b5615649bcb6b1a2fba5229ad2e64bfa61dbda89b25a2ba887",
+        "chemical_group": "C6O13",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "03e62aadb0df73b5615649bcb6b1a2fba5229ad2e64bfa61dbda89b25a2ba887",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Sr4 Ni4 H56 C24 O52",
+          "sites": 140,
+          "elements": [
+            "C",
+            "H",
+            "Ni",
+            "O",
+            "Sr"
+          ],
+          "metals": [
+            "Ni",
+            "Sr"
+          ],
+          "has_carbon": true,
+          "ordered": true,
+          "volume_A3": 1477.4288891284916,
+          "warnings": [],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 0.8449888003078129,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      },
+      {
+        "archive": "v2",
+        "member": "CoREMOF2019_public_v2_20241118/NCR/FSR/Chen_Manz/FOHSAW01_freeONLY_pacman.cif",
+        "source_ncr": true,
+        "payload_sha256": "95c836886ba15261ac3557eb9e21d4f6843044f4b89a62218296845fe62194b3",
+        "status": "geometry_or_composition_unconfirmed",
+        "composition_equal": true,
+        "cif_sha256": "03e62aadb0df73b5615649bcb6b1a2fba5229ad2e64bfa61dbda89b25a2ba887",
+        "chemical_group": "C6O13",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "03e62aadb0df73b5615649bcb6b1a2fba5229ad2e64bfa61dbda89b25a2ba887",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Sr4 Ni4 H56 C24 O52",
+          "sites": 140,
+          "elements": [
+            "C",
+            "H",
+            "Ni",
+            "O",
+            "Sr"
+          ],
+          "metals": [
+            "Ni",
+            "Sr"
+          ],
+          "has_carbon": true,
+          "ordered": true,
+          "volume_A3": 1477.4288891284916,
+          "warnings": [],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 0.8449888003078129,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      }
+    ],
+    "status": "matches_failed_checks"
+  },
+  {
+    "id": "qmof-0d1d4bd",
+    "source_id": "LIYVOG_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-0d463af",
+    "source_id": "HIYZEV01_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-0e91fcd",
+    "source_id": "SOPTUN_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-1150e7f",
+    "source_id": "DAFNEG_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-1275915",
+    "source_id": "XETGIN_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-12e7e3d",
+    "source_id": "GIHKEO_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-130d8c4",
+    "source_id": "VUPSEF_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-13df431",
+    "source_id": "UDUKOV_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-14584db",
+    "source_id": "KIFCOR_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-14869a5",
+    "source_id": "NERDUM_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-159e454",
+    "source_id": "ITIBUJ_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-15c9789",
+    "source_id": "NOGVOW_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-15d1cfa",
+    "source_id": "CETMEW_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-1646be5",
+    "source_id": "CIXKEZ02_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-173f556",
+    "source_id": "MAWPUY_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-1779f6b",
+    "source_id": "YEKBAS_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-18059b1",
+    "source_id": "AYECOX_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-185a494",
+    "source_id": "NUCFIB_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-1a54c0d",
+    "source_id": "LAWNUU_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-1b1031a",
+    "source_id": "FAMZIE_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-1b9417a",
+    "source_id": "GOZMIT_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-1c5e8ac",
+    "source_id": "HUJHEA_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-1de31d5",
+    "source_id": "PIWNIU_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-213cb46",
+    "source_id": "KADHAB_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-2186c5e",
+    "source_id": "ECUGIU_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-218da26",
+    "source_id": "IFUGAT_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-21af6bf",
+    "source_id": "WABZIK_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-229058c",
+    "source_id": "MUDTOW_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-24c1355",
+    "source_id": "RIWXIF_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-24f6661",
+    "source_id": "BIYHEZ_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-268d1d4",
+    "source_id": "YEPLAJ_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-2784e60",
+    "source_id": "IROTAL_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-285b2ff",
+    "source_id": "ASAJUZ_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-29a38ad",
+    "source_id": "RUNGUE_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-29e411b",
+    "source_id": "ESOJAX_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-2a07f3f",
+    "source_id": "YUKXEJ_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-2a0e4a4",
+    "source_id": "KESJAW_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-2acb35b",
+    "source_id": "EWURAR_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-2ade4ad",
+    "source_id": "QEYWOH_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-2b0af1b",
+    "source_id": "NAGDEH_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-2b508d4",
+    "source_id": "KIWQAI_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-2c240b6",
+    "source_id": "MNGLUD_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-2c669f5",
+    "source_id": "DOCGAG_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-2ca6d90",
+    "source_id": "DURKOR_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-2ccb488",
+    "source_id": "MAQVAD_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-2e95254",
+    "source_id": "FITDUK_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-3214fca",
+    "source_id": "LAMTOL_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-324fde1",
+    "source_id": "BEBCOB_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-32f6fbe",
+    "source_id": "SIKFAU_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-336171b",
+    "source_id": "XOPWIJ_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-3367507",
+    "source_id": "BINXUS_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-3384f34",
+    "source_id": "GUDFIV_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-340d0d4",
+    "source_id": "HALMOZ_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-35152b7",
+    "source_id": "CIGYAU_FSR",
+    "attempts": [
+      {
+        "archive": "fsr",
+        "member": "structure_6008/CIGYAU_freeONLY.cif",
+        "source_ncr": false,
+        "payload_sha256": "30c96edcb5a4902f845853071058ba86d873aa7ac9987d5d5d83a787a1f3f2bc",
+        "status": "counterpart",
+        "composition_equal": true,
+        "cif_sha256": "a8cff728bdb2fd5be99d1db4f34720135865ae774608b0dd2c677f8e22925fb7",
+        "chemical_group": "C29S4(N2O)4",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "a8cff728bdb2fd5be99d1db4f34720135865ae774608b0dd2c677f8e22925fb7",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Cu8 H48 C58 S8 N16 O8",
+          "sites": 146,
+          "elements": [
+            "C",
+            "Cu",
+            "H",
+            "N",
+            "O",
+            "S"
+          ],
+          "metals": [
+            "Cu"
+          ],
+          "has_carbon": true,
+          "ordered": true,
+          "volume_A3": 1939.3960896555568,
+          "warnings": [],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 0.9300914439648287,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      },
+      {
+        "archive": "v2",
+        "member": "CoREMOF2019_public_v2_20241118/CR/FSR/CIGYAU_freeONLY_pacman.cif",
+        "source_ncr": false,
+        "payload_sha256": "87bdcf8fe933ab513ce1a27c3e2942919222828e1845917e1f009fccafd72c1f",
+        "status": "counterpart",
+        "composition_equal": true,
+        "cif_sha256": "a8cff728bdb2fd5be99d1db4f34720135865ae774608b0dd2c677f8e22925fb7",
+        "chemical_group": "C29S4(N2O)4",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "a8cff728bdb2fd5be99d1db4f34720135865ae774608b0dd2c677f8e22925fb7",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Cu8 H48 C58 S8 N16 O8",
+          "sites": 146,
+          "elements": [
+            "C",
+            "Cu",
+            "H",
+            "N",
+            "O",
+            "S"
+          ],
+          "metals": [
+            "Cu"
+          ],
+          "has_carbon": true,
+          "ordered": true,
+          "volume_A3": 1939.3960896555568,
+          "warnings": [],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 0.9300914439648287,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      }
+    ],
+    "status": "candidate",
+    "linked_frozen_splits": [
+      "validation"
+    ]
+  },
+  {
+    "id": "qmof-361fd6f",
+    "source_id": "BANHAA_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-372bc82",
+    "source_id": "BAGCOB01_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-3742f27",
+    "source_id": "IJECUV_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-3767e26",
+    "source_id": "ETETON_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-395b5e4",
+    "source_id": "FUHWUC_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-398f9ed",
+    "source_id": "VEFTAB_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-3a200d7",
+    "source_id": "OROBII_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-3a2ce24",
+    "source_id": "IRORIS_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-3b83143",
+    "source_id": "XOVYUD_FSR",
+    "attempts": [
+      {
+        "archive": "fsr",
+        "member": "structure_6008/XOVYUD_freeONLY.cif",
+        "source_ncr": false,
+        "payload_sha256": "5d5c23a8d0d01e298e26259b6ac3e6e2c489a2a4580f4aaf10ab77c06fbb8c5b",
+        "status": "geometry_or_composition_unconfirmed",
+        "composition_equal": true,
+        "cif_sha256": "776d4f6a819ceac3d7b932035ae1016818413509b5a1a19b2513bafc0552d52b",
+        "chemical_group": "PC7NO6",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "776d4f6a819ceac3d7b932035ae1016818413509b5a1a19b2513bafc0552d52b",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Cd12 P8 H112 C56 N8 Cl8 O48",
+          "sites": 252,
+          "elements": [
+            "C",
+            "Cd",
+            "Cl",
+            "H",
+            "N",
+            "O",
+            "P"
+          ],
+          "metals": [
+            "Cd"
+          ],
+          "has_carbon": true,
+          "ordered": true,
+          "volume_A3": 2969.9664391515994,
+          "warnings": [],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 0.8490863396993845,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      },
+      {
+        "archive": "v2",
+        "member": "CoREMOF2019_public_v2_20241118/CR/FSR/XOVYUD_freeONLY_pacman.cif",
+        "source_ncr": false,
+        "payload_sha256": "12f851279d15f14ff5a1c251627cff1b5a8aa02e7fd735c05dabe662d7c02590",
+        "status": "geometry_or_composition_unconfirmed",
+        "composition_equal": true,
+        "cif_sha256": "776d4f6a819ceac3d7b932035ae1016818413509b5a1a19b2513bafc0552d52b",
+        "chemical_group": "PC7NO6",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "776d4f6a819ceac3d7b932035ae1016818413509b5a1a19b2513bafc0552d52b",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Cd12 P8 H112 C56 N8 Cl8 O48",
+          "sites": 252,
+          "elements": [
+            "C",
+            "Cd",
+            "Cl",
+            "H",
+            "N",
+            "O",
+            "P"
+          ],
+          "metals": [
+            "Cd"
+          ],
+          "has_carbon": true,
+          "ordered": true,
+          "volume_A3": 2969.9664391515994,
+          "warnings": [],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 0.8490863396993845,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      }
+    ],
+    "status": "matches_failed_checks"
+  },
+  {
+    "id": "qmof-3bfaa7a",
+    "source_id": "YABPEY_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-3c10295",
+    "source_id": "WIRCEI_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-3f0a2ed",
+    "source_id": "QAXCAU_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-402d188",
+    "source_id": "QUSVOQ_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-40f5c75",
+    "source_id": "ZURLAB_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-41e2d68",
+    "source_id": "LOVTOF_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-4239c21",
+    "source_id": "COFSIB_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-4472105",
+    "source_id": "YIXKEV_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-44c1049",
+    "source_id": "OFACAB_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-44c9442",
+    "source_id": "ALIDIJ_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-45d40cb",
+    "source_id": "GOPGID_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-4748592",
+    "source_id": "EXUREV_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-494e653",
+    "source_id": "GITZOB_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-4b8b3f9",
+    "source_id": "PATSIO_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-4e4607a",
+    "source_id": "WUJFEN_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-4e6ad11",
+    "source_id": "OPUCAE_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-4e93a90",
+    "source_id": "ACOHUW01_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-4eb7b7a",
+    "source_id": "CDCACD01_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-4fa1780",
+    "source_id": "FIVJEA_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-4fb8d06",
+    "source_id": "LUPZEC_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-500d20d",
+    "source_id": "AFUKIW_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-508fff5",
+    "source_id": "CAJTOX_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-50a1922",
+    "source_id": "PATQIM_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-534ae51",
+    "source_id": "UJUJOZ_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-538a1b9",
+    "source_id": "EZEQOR_FSR",
+    "attempts": [
+      {
+        "archive": "fsr",
+        "member": "structure_6008/EZEQOR_freeONLY.cif",
+        "source_ncr": false,
+        "payload_sha256": "28248b0d541f03700b7fd4585ab5f8d84db1634e9f79127247a7754f64e32dab",
+        "status": "geometry_or_composition_unconfirmed",
+        "composition_equal": false,
+        "cif_sha256": "116a1b4b78911d261e9041f5d7d2c64d5bea82eb84ecefcbf1ca13971a11d46d",
+        "chemical_group": "C13NO5",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "116a1b4b78911d261e9041f5d7d2c64d5bea82eb84ecefcbf1ca13971a11d46d",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Mg8 H64 C104 N8 O40",
+          "sites": 224,
+          "elements": [
+            "C",
+            "H",
+            "Mg",
+            "N",
+            "O"
+          ],
+          "metals": [
+            "Mg"
+          ],
+          "has_carbon": true,
+          "ordered": true,
+          "volume_A3": 3280.263145624225,
+          "warnings": [],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 0.8817691470385822,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      },
+      {
+        "archive": "v2",
+        "member": "CoREMOF2019_public_v2_20241118/CR/FSR/EZEQOR_freeONLY_pacman.cif",
+        "source_ncr": false,
+        "payload_sha256": "86b76ed004206ffe5e774ea8006ec684ab7e3a0f51424704dad55f9ad14ec4f9",
+        "status": "geometry_or_composition_unconfirmed",
+        "composition_equal": false,
+        "cif_sha256": "116a1b4b78911d261e9041f5d7d2c64d5bea82eb84ecefcbf1ca13971a11d46d",
+        "chemical_group": "C13NO5",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "116a1b4b78911d261e9041f5d7d2c64d5bea82eb84ecefcbf1ca13971a11d46d",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Mg8 H64 C104 N8 O40",
+          "sites": 224,
+          "elements": [
+            "C",
+            "H",
+            "Mg",
+            "N",
+            "O"
+          ],
+          "metals": [
+            "Mg"
+          ],
+          "has_carbon": true,
+          "ordered": true,
+          "volume_A3": 3280.263145624225,
+          "warnings": [],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 0.8817691470385822,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      }
+    ],
+    "status": "matches_failed_checks"
+  },
+  {
+    "id": "qmof-53df3c7",
+    "source_id": "NENDAL_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-5465dee",
+    "source_id": "YERZIF_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-555ceef",
+    "source_id": "JOJKOK_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-571a5a2",
+    "source_id": "NOWMOE_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-572b289",
+    "source_id": "QIFLUO_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-579a1f8",
+    "source_id": "KIVWOD_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-585345f",
+    "source_id": "CEMWID_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-59233f6",
+    "source_id": "PAKTOL_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-5960b86",
+    "source_id": "QEKKUO_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-5bbacb7",
+    "source_id": "NURCUA_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-5c59bff",
+    "source_id": "RAHQUO_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-5cd0603",
+    "source_id": "ETCRBI_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-5e2dc9c",
+    "source_id": "CORHAS06_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-5f7c6d5",
+    "source_id": "JABYUH01_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-5fe665d",
+    "source_id": "MAKXON_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-5fe93a5",
+    "source_id": "JIZQIV_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-6111c69",
+    "source_id": "PUPMUJ_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-63e7ce0",
+    "source_id": "GIBWOE_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-641b71e",
+    "source_id": "FEVROP_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-6526591",
+    "source_id": "XOCWET_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-66c96d5",
+    "source_id": "DOJBEK_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-67a28c5",
+    "source_id": "EHOJIW_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-67dc5d7",
+    "source_id": "VURMOL_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-68f63a9",
+    "source_id": "XOBGOK_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-6971f07",
+    "source_id": "HUCMOH02_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-69a8a24",
+    "source_id": "PAMGOB_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-6a17ede",
+    "source_id": "OCEJAK01_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-6a919c5",
+    "source_id": "GUCDUF_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-6ae77da",
+    "source_id": "DIFHUY_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-6b43508",
+    "source_id": "NIBRUN_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-6b58e65",
+    "source_id": "OGAPIY_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-6d43fc9",
+    "source_id": "DENTEW01_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-6e6b22b",
+    "source_id": "LAVFAS_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-702a0a9",
+    "source_id": "ATEREY_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-733d7ee",
+    "source_id": "IVIHIF_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-74ec878",
+    "source_id": "FATGOZ_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-7576c28",
+    "source_id": "VEHMUS_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-75a8e8d",
+    "source_id": "SAMTOS_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-781d4d1",
+    "source_id": "MIJSAA_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-78bdc8c",
+    "source_id": "NUYBAL_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-78e7cf2",
+    "source_id": "TEQTAM_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-79684a4",
+    "source_id": "PAPQII_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-79ed331",
+    "source_id": "RAZYEX_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-7a4eaf0",
+    "source_id": "IJUXUG01_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-7be2f7c",
+    "source_id": "HESKEY_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-7bfb29d",
+    "source_id": "ENANIS_FSR",
+    "attempts": [
+      {
+        "archive": "fsr",
+        "member": "structure_6008/ENANIS_freeONLY.cif",
+        "source_ncr": false,
+        "payload_sha256": "7bbcfd8514dc00abd4595aa82cd22ae4a84a0a3120cd27f147857160aef7f845",
+        "status": "geometry_or_composition_unconfirmed",
+        "composition_equal": false,
+        "cif_sha256": "bf27c6803b3f8da91ce668c8a6eea96bbaac16501c0278576f9db6886dd5df18",
+        "chemical_group": "C9N3O2",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "bf27c6803b3f8da91ce668c8a6eea96bbaac16501c0278576f9db6886dd5df18",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Cu4 H48 C72 N24 O16",
+          "sites": 164,
+          "elements": [
+            "C",
+            "Cu",
+            "H",
+            "N",
+            "O"
+          ],
+          "metals": [
+            "Cu"
+          ],
+          "has_carbon": true,
+          "ordered": true,
+          "volume_A3": 2184.71686287552,
+          "warnings": [],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 0.9297437903552218,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      },
+      {
+        "archive": "v2",
+        "member": "CoREMOF2019_public_v2_20241118/CR/FSR/ENANIS_freeONLY_pacman.cif",
+        "source_ncr": false,
+        "payload_sha256": "b2221d91973990ebb1f1c154118bd32885a81efb7bf6f958873c8e7c9fd83f8e",
+        "status": "geometry_or_composition_unconfirmed",
+        "composition_equal": false,
+        "cif_sha256": "bf27c6803b3f8da91ce668c8a6eea96bbaac16501c0278576f9db6886dd5df18",
+        "chemical_group": "C9N3O2",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "bf27c6803b3f8da91ce668c8a6eea96bbaac16501c0278576f9db6886dd5df18",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Cu4 H48 C72 N24 O16",
+          "sites": 164,
+          "elements": [
+            "C",
+            "Cu",
+            "H",
+            "N",
+            "O"
+          ],
+          "metals": [
+            "Cu"
+          ],
+          "has_carbon": true,
+          "ordered": true,
+          "volume_A3": 2184.71686287552,
+          "warnings": [],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 0.9297437903552218,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      }
+    ],
+    "status": "matches_failed_checks"
+  },
+  {
+    "id": "qmof-7d6a409",
+    "source_id": "XUJCUB_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-7d8ce0e",
+    "source_id": "WURNOM_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-7e03401",
+    "source_id": "BUBZAB_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-7e67998",
+    "source_id": "CODWOK_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-7e75e9d",
+    "source_id": "OBIHIT_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-7f3735a",
+    "source_id": "CEZMUS_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-7f7d040",
+    "source_id": "YOLVOM_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-7f951dc",
+    "source_id": "TUYKUU_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-7ffe660",
+    "source_id": "OZAXOD_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-8083325",
+    "source_id": "YORKOG_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-823ca7f",
+    "source_id": "FIJXON_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-82f6d0d",
+    "source_id": "FEKDAA_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-839a32e",
+    "source_id": "FENRUM_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-83bc42a",
+    "source_id": "NENMAV_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-848fedb",
+    "source_id": "JOJHUM_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-857381b",
+    "source_id": "WEWHAI_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-862da56",
+    "source_id": "HOXSIY_FSR",
+    "attempts": [
+      {
+        "archive": "fsr",
+        "member": "structure_6008/HOXSIY_freeONLY.cif",
+        "source_ncr": false,
+        "payload_sha256": "d63b257fbfa5da84b39e4cb577579332fea4560a6eea9ce1101939528307c2a8",
+        "status": "geometry_or_composition_unconfirmed",
+        "composition_equal": false,
+        "cif_sha256": "181fae57a0ff4611cf7a1e8551bd98ac191d448f38355dbd9eb70ec30d86b712",
+        "chemical_group": "C2O",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "181fae57a0ff4611cf7a1e8551bd98ac191d448f38355dbd9eb70ec30d86b712",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Zn6 H40 C60 O30",
+          "sites": 136,
+          "elements": [
+            "C",
+            "H",
+            "O",
+            "Zn"
+          ],
+          "metals": [
+            "Zn"
+          ],
+          "has_carbon": true,
+          "ordered": true,
+          "volume_A3": 1842.7383882066722,
+          "warnings": [],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 0.8488256456920951,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      },
+      {
+        "archive": "v2",
+        "member": "CoREMOF2019_public_v2_20241118/CR/FSR/HOXSIY_freeONLY_pacman.cif",
+        "source_ncr": false,
+        "payload_sha256": "94245781f34aa3abbee0910df3defdaed22148f05a6cab543e432ccb28a55496",
+        "status": "geometry_or_composition_unconfirmed",
+        "composition_equal": false,
+        "cif_sha256": "181fae57a0ff4611cf7a1e8551bd98ac191d448f38355dbd9eb70ec30d86b712",
+        "chemical_group": "C2O",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "181fae57a0ff4611cf7a1e8551bd98ac191d448f38355dbd9eb70ec30d86b712",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Zn6 H40 C60 O30",
+          "sites": 136,
+          "elements": [
+            "C",
+            "H",
+            "O",
+            "Zn"
+          ],
+          "metals": [
+            "Zn"
+          ],
+          "has_carbon": true,
+          "ordered": true,
+          "volume_A3": 1842.7383882066722,
+          "warnings": [],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 0.8488256456920951,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      }
+    ],
+    "status": "matches_failed_checks"
+  },
+  {
+    "id": "qmof-871da53",
+    "source_id": "NOHHEY_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-8780f49",
+    "source_id": "OFEYOP_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-8929658",
+    "source_id": "VIWFOW_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-89b2572",
+    "source_id": "CEZZIR_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-8b06bb4",
+    "source_id": "FIBJEG_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-8bd360f",
+    "source_id": "JADBOI_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-8ccac7c",
+    "source_id": "EBAVAG_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-8d71a0b",
+    "source_id": "JOCGIS_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-8e9e492",
+    "source_id": "JAQQIE_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-8f0d8a7",
+    "source_id": "JAQQEA_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-8f318ef",
+    "source_id": "LIJREC_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-900340c",
+    "source_id": "FIQBOW_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-90dc7f1",
+    "source_id": "LAGTEU_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-92fd333",
+    "source_id": "GIHWOJ01_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-9443441",
+    "source_id": "WONYOO_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-945b6a5",
+    "source_id": "GUPBEZ01_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-9471807",
+    "source_id": "UYOGEV_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-96b3e9d",
+    "source_id": "QEJCAK_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-96eb05f",
+    "source_id": "EMOHEV_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-9854e37",
+    "source_id": "WUZGII_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-98f67f3",
+    "source_id": "ETUGAD_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-99d6026",
+    "source_id": "QENBAP_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-9bbd35b",
+    "source_id": "SAMSIL_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-9bef09e",
+    "source_id": "QITVOF_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-9caf6ea",
+    "source_id": "KERTUZ_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-9cc2146",
+    "source_id": "LOLGOK_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-9d1ad9e",
+    "source_id": "EJOMEW_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-a281019",
+    "source_id": "PURQAV_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-a34c45f",
+    "source_id": "LOTQAM_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-a3e1ee9",
+    "source_id": "JUSBUW_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-a42fc49",
+    "source_id": "DEHXEU01_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-a47217e",
+    "source_id": "GUVBOP_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-a4c6e04",
+    "source_id": "GOHWIL_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-a69430d",
+    "source_id": "INAMEP01_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-a6c2dc0",
+    "source_id": "QOXBUC_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-a7528b2",
+    "source_id": "EYOPOY_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-a76ffad",
+    "source_id": "RORSID01_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-a92c7de",
+    "source_id": "BUQQIP_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-ac050b9",
+    "source_id": "EXOKOR01_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-ac16c28",
+    "source_id": "MUYGOE_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-ac2a33a",
+    "source_id": "ORONOA_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-af8d1a9",
+    "source_id": "GUPDUR_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-afabea3",
+    "source_id": "KEQNOK_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-afcc0ad",
+    "source_id": "EXUHUC_FSR",
+    "attempts": [
+      {
+        "archive": "fsr",
+        "member": "structure_6008/EXUHUC_freeONLY.cif",
+        "source_ncr": false,
+        "payload_sha256": "6689cf1c6544e010aa7cab1699f0a620b3a8875f4c9393155acc62fd3f5517d4",
+        "status": "geometry_or_composition_unconfirmed",
+        "composition_equal": true,
+        "cif_sha256": "bac40466e5f4e9ec2982fb3dbfc9e30cd117ce7dfe93166bb6501cf9e00b31e5",
+        "chemical_group": "C11(NO4)2",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "bac40466e5f4e9ec2982fb3dbfc9e30cd117ce7dfe93166bb6501cf9e00b31e5",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Mn27 H198 C198 N36 O144",
+          "sites": 603,
+          "elements": [
+            "C",
+            "H",
+            "Mn",
+            "N",
+            "O"
+          ],
+          "metals": [
+            "Mn"
+          ],
+          "has_carbon": true,
+          "ordered": true,
+          "volume_A3": 8007.55598148393,
+          "warnings": [
+            "Issues encountered while parsing CIF: 12 fractional coordinates rounded to ideal values to avoid issues with finite precision."
+          ],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 0.8195094072387755,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      },
+      {
+        "archive": "v2",
+        "member": "CoREMOF2019_public_v2_20241118/CR/FSR/EXUHUC_freeONLY_pacman.cif",
+        "source_ncr": false,
+        "payload_sha256": "7a19650f3c773d430e2f82f4555d34954eb3df75e31a96a2257bc2fc97c91a84",
+        "status": "geometry_or_composition_unconfirmed",
+        "composition_equal": true,
+        "cif_sha256": "bac40466e5f4e9ec2982fb3dbfc9e30cd117ce7dfe93166bb6501cf9e00b31e5",
+        "chemical_group": "C11(NO4)2",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "bac40466e5f4e9ec2982fb3dbfc9e30cd117ce7dfe93166bb6501cf9e00b31e5",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Mn27 H198 C198 N36 O144",
+          "sites": 603,
+          "elements": [
+            "C",
+            "H",
+            "Mn",
+            "N",
+            "O"
+          ],
+          "metals": [
+            "Mn"
+          ],
+          "has_carbon": true,
+          "ordered": true,
+          "volume_A3": 8007.55598148393,
+          "warnings": [
+            "Issues encountered while parsing CIF: 12 fractional coordinates rounded to ideal values to avoid issues with finite precision."
+          ],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 0.8195094072387755,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      }
+    ],
+    "status": "matches_failed_checks"
+  },
+  {
+    "id": "qmof-b0214d8",
+    "source_id": "ODIVAZ_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-b0bfb8e",
+    "source_id": "KERVIP_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-b10652a",
+    "source_id": "QEQDEW_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-b128f29",
+    "source_id": "EDUHAP_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-b1f48a1",
+    "source_id": "CEHQOX_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-b207e1f",
+    "source_id": "DUWFEI_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-b3bca3a",
+    "source_id": "AHAKAW_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-b454284",
+    "source_id": "LEJVUR01_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-b4bcee4",
+    "source_id": "KERVOV_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-b586c9e",
+    "source_id": "GEHQIU_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-b711bf6",
+    "source_id": "XEFHAU_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-b75066b",
+    "source_id": "KOGXUA_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-b779d72",
+    "source_id": "AHAJUP_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-b78a98a",
+    "source_id": "POSZED_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-b88d90e",
+    "source_id": "EQIMEX_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-b8f1e8e",
+    "source_id": "TILZIY_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-b936542",
+    "source_id": "DABWUA_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-b961150",
+    "source_id": "TELTUC_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-b970788",
+    "source_id": "XAKRUY_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-ba27e2c",
+    "source_id": "MUDTAJ_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-ba9fbf5",
+    "source_id": "CUPSOW_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-bc0149c",
+    "source_id": "KIWTAM_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-bc36f56",
+    "source_id": "ATOXEN_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-bc9ad02",
+    "source_id": "HUDVEH_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-bca8d34",
+    "source_id": "NEYNUC_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-bcebc11",
+    "source_id": "QANDOB_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-bd95f3f",
+    "source_id": "LIZCEF_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-be80aaf",
+    "source_id": "LIHSAX_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-beeff21",
+    "source_id": "HUMPOV_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-c0e5f08",
+    "source_id": "UFONOS_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-c1c878e",
+    "source_id": "WEMJUU_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-c398d5c",
+    "source_id": "NEVJAA_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-c59d505",
+    "source_id": "CESQUP_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-c61adfd",
+    "source_id": "LUZGUI_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-c801804",
+    "source_id": "WUZFON_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-c80cf5d",
+    "source_id": "LIHFAK_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-c855c74",
+    "source_id": "XIXQAZ_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-c8756ec",
+    "source_id": "ODIJES_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-c885572",
+    "source_id": "ERIVEI_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-c8863c1",
+    "source_id": "BUXKIQ_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-c895295",
+    "source_id": "BUXKAI_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-c8da207",
+    "source_id": "ECUSOM_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-c906ab4",
+    "source_id": "MUSGEM_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-c95d8f1",
+    "source_id": "DEJNAI_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-cb3abbe",
+    "source_id": "LASPOM_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-cbdba45",
+    "source_id": "DOQRUW_FSR",
+    "attempts": [
+      {
+        "archive": "fsr",
+        "member": "structure_6008/DOQRUW_freeONLY.cif",
+        "source_ncr": false,
+        "payload_sha256": "216c5923e403d18e470c17ab9d384a4ad58bb5bf23c16f845cb160bb08135713",
+        "status": "geometry_or_composition_unconfirmed",
+        "composition_equal": false,
+        "cif_sha256": "e8eb88e80d6e316a87b17dda014c7f426c436016e36c663c4922448c62fe41b8",
+        "chemical_group": "C14N2O5",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "e8eb88e80d6e316a87b17dda014c7f426c436016e36c663c4922448c62fe41b8",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Mn4 H48 C56 N8 O20",
+          "sites": 136,
+          "elements": [
+            "C",
+            "H",
+            "Mn",
+            "N",
+            "O"
+          ],
+          "metals": [
+            "Mn"
+          ],
+          "has_carbon": true,
+          "ordered": true,
+          "volume_A3": 1823.9418209013672,
+          "warnings": [],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 0.7843165385992017,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      },
+      {
+        "archive": "v2",
+        "member": "CoREMOF2019_public_v2_20241118/CR/FSR/DOQRUW_freeONLY_pacman.cif",
+        "source_ncr": false,
+        "payload_sha256": "5a6e777a15d7cfbeaf2b484d8d250effd952e9ae53639ab07ce6273196552de5",
+        "status": "geometry_or_composition_unconfirmed",
+        "composition_equal": false,
+        "cif_sha256": "e8eb88e80d6e316a87b17dda014c7f426c436016e36c663c4922448c62fe41b8",
+        "chemical_group": "C14N2O5",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "e8eb88e80d6e316a87b17dda014c7f426c436016e36c663c4922448c62fe41b8",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Mn4 H48 C56 N8 O20",
+          "sites": 136,
+          "elements": [
+            "C",
+            "H",
+            "Mn",
+            "N",
+            "O"
+          ],
+          "metals": [
+            "Mn"
+          ],
+          "has_carbon": true,
+          "ordered": true,
+          "volume_A3": 1823.9418209013672,
+          "warnings": [],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 0.7843165385992017,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      }
+    ],
+    "status": "matches_failed_checks"
+  },
+  {
+    "id": "qmof-cc48a59",
+    "source_id": "TALKOH_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-cc77759",
+    "source_id": "BIMDEJ_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-cd300fd",
+    "source_id": "GOYLUB_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-cdc2b7e",
+    "source_id": "VIJNAF_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-ce1173f",
+    "source_id": "MEFSEY_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-ce87519",
+    "source_id": "ESEDAJ_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-ce9c9f9",
+    "source_id": "BUBSEY_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-ced477a",
+    "source_id": "QIQGEC_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-cf362bb",
+    "source_id": "EJONEX_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-d0c1d4b",
+    "source_id": "EYIYES_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-d11b670",
+    "source_id": "COMDEO_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-d4d92f8",
+    "source_id": "SOMMOY_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-d53eb5d",
+    "source_id": "GUPCUQ01_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-d5ca1d2",
+    "source_id": "OSOMEP_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-d77af39",
+    "source_id": "ENISIE01_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-d9218c8",
+    "source_id": "NAWYOA_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-d95cdc9",
+    "source_id": "TUCHEH_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-d95feec",
+    "source_id": "WELWES_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-d9b6f83",
+    "source_id": "QAWBUN_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-db77bc4",
+    "source_id": "MIPPIM_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-dbb0552",
+    "source_id": "XEBHOB_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-dbca09a",
+    "source_id": "PGALSB_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-dc65042",
+    "source_id": "IFIVOL_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-dc71bb1",
+    "source_id": "BONXIM_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-dd67326",
+    "source_id": "IQAGEN_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-dd76d21",
+    "source_id": "AQOXAG_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-de67092",
+    "source_id": "CISTAB_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-df9cac4",
+    "source_id": "XEBMUM_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-dfa9a2b",
+    "source_id": "HUJSOV_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-e03e344",
+    "source_id": "JOJJIC_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-e073388",
+    "source_id": "LARCIR01_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-e0a9631",
+    "source_id": "UZEPEV_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-e14a6bb",
+    "source_id": "AYATOL_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-e2524bf",
+    "source_id": "EQEJIU_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-e2b0729",
+    "source_id": "BAXPOG_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-e3ea821",
+    "source_id": "WUXPEK_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-e48a7ff",
+    "source_id": "IJUBUK01_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-e4c44a2",
+    "source_id": "GISKUQ_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-e4d678d",
+    "source_id": "PIFROM_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-e697da3",
+    "source_id": "INIPAY_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-e7249e1",
+    "source_id": "DIFRIU01_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-e8fa064",
+    "source_id": "UHAXUW_FSR",
+    "attempts": [
+      {
+        "archive": "fsr",
+        "member": "structure_6008/UHAXUW_freeONLY.cif",
+        "source_ncr": false,
+        "payload_sha256": "cb8c243a26fd73fb6237f30d5e696237e27bc79716327996a17763177378ba28",
+        "status": "counterpart",
+        "composition_equal": true,
+        "cif_sha256": "5dd6c8b969a9a5be8fe0b46ca8d3e0a23e1c134e5f672e5b64a8c02755fd8e47",
+        "chemical_group": "C14S2N6O",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "5dd6c8b969a9a5be8fe0b46ca8d3e0a23e1c134e5f672e5b64a8c02755fd8e47",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Cd4 H32 C56 S8 N24 O4",
+          "sites": 128,
+          "elements": [
+            "C",
+            "Cd",
+            "H",
+            "N",
+            "O",
+            "S"
+          ],
+          "metals": [
+            "Cd"
+          ],
+          "has_carbon": true,
+          "ordered": true,
+          "volume_A3": 1981.7894475651337,
+          "warnings": [],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 0.9284907621749516,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      },
+      {
+        "archive": "v2",
+        "member": "CoREMOF2019_public_v2_20241118/NCR/FSR/mofchecker/UHAXUW_freeONLY_pacman.cif",
+        "source_ncr": true,
+        "payload_sha256": "35e74e51db398a43f408a1d2a368398c8d1d0980e4a6df11926ce3d9cbcd90ed",
+        "status": "counterpart",
+        "composition_equal": true,
+        "cif_sha256": "5dd6c8b969a9a5be8fe0b46ca8d3e0a23e1c134e5f672e5b64a8c02755fd8e47",
+        "chemical_group": "C14S2N6O",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "5dd6c8b969a9a5be8fe0b46ca8d3e0a23e1c134e5f672e5b64a8c02755fd8e47",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Cd4 H32 C56 S8 N24 O4",
+          "sites": 128,
+          "elements": [
+            "C",
+            "Cd",
+            "H",
+            "N",
+            "O",
+            "S"
+          ],
+          "metals": [
+            "Cd"
+          ],
+          "has_carbon": true,
+          "ordered": true,
+          "volume_A3": 1981.7894475651337,
+          "warnings": [],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 0.9284907621749516,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      }
+    ],
+    "status": "candidate",
+    "linked_frozen_splits": [
+      "validation"
+    ]
+  },
+  {
+    "id": "qmof-e992e64",
+    "source_id": "HOYLIS_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-e9f53c2",
+    "source_id": "WELWIW_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-ea4ee42",
+    "source_id": "RAMYAF_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-eb0aaee",
+    "source_id": "BAYPUN_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-eb10122",
+    "source_id": "FAHDIC_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-eb59e39",
+    "source_id": "MASXUA_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-ec80935",
+    "source_id": "XORVAB_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-ec9d083",
+    "source_id": "APEBEE_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-ef0bed5",
+    "source_id": "QUKRIY_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-efcd220",
+    "source_id": "KEKREA_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-efeaa2d",
+    "source_id": "PAZSIT_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-f07cf64",
+    "source_id": "XILNAH_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-f07eae0",
+    "source_id": "WANXIU_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-f11cf88",
+    "source_id": "NEVBIB_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-f247770",
+    "source_id": "KERVUB_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-f2ae0a5",
+    "source_id": "AFECUM_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-f2efcc4",
+    "source_id": "KUXWEH01_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-f342182",
+    "source_id": "ROCVOX_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-f4ceca8",
+    "source_id": "BOFTIC_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-f52bc6e",
+    "source_id": "WUXCAU_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-f69b853",
+    "source_id": "JUKZOE_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-fd9f0a1",
+    "source_id": "WICWUB_FSR",
+    "attempts": [],
+    "status": "no_exact_member"
+  },
+  {
+    "id": "qmof-feeca2a",
+    "source_id": "LUFNAC_FSR",
+    "attempts": [
+      {
+        "archive": "fsr",
+        "member": "structure_6008/LUFNAC_freeONLY.cif",
+        "source_ncr": false,
+        "payload_sha256": "da6300b4a4699124fa4b6a8daa44cccc0d40a0df458944c13fdeb686e66411ff",
+        "status": "geometry_or_composition_unconfirmed",
+        "composition_equal": true,
+        "cif_sha256": "e6af2b25798ed37772523767793975f4f8828d38e98a13f0ffee534e350e3b48",
+        "chemical_group": "C14N2O5",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "e6af2b25798ed37772523767793975f4f8828d38e98a13f0ffee534e350e3b48",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Mn4 H48 C56 N8 O20",
+          "sites": 136,
+          "elements": [
+            "C",
+            "H",
+            "Mn",
+            "N",
+            "O"
+          ],
+          "metals": [
+            "Mn"
+          ],
+          "has_carbon": true,
+          "ordered": true,
+          "volume_A3": 2094.0509604006497,
+          "warnings": [],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 0.8597214889501681,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      },
+      {
+        "archive": "v2",
+        "member": "CoREMOF2019_public_v2_20241118/CR/FSR/LUFNAC_freeONLY_pacman.cif",
+        "source_ncr": false,
+        "payload_sha256": "87da869c2c0a6559a276fed8289c9e5e5c14d44d3977df561500afd55d8b9d01",
+        "status": "geometry_or_composition_unconfirmed",
+        "composition_equal": true,
+        "cif_sha256": "e6af2b25798ed37772523767793975f4f8828d38e98a13f0ffee534e350e3b48",
+        "chemical_group": "C14N2O5",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "e6af2b25798ed37772523767793975f4f8828d38e98a13f0ffee534e350e3b48",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Mn4 H48 C56 N8 O20",
+          "sites": 136,
+          "elements": [
+            "C",
+            "H",
+            "Mn",
+            "N",
+            "O"
+          ],
+          "metals": [
+            "Mn"
+          ],
+          "has_carbon": true,
+          "ordered": true,
+          "volume_A3": 2094.0509604006497,
+          "warnings": [],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 0.8597214889501681,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      }
+    ],
+    "status": "matches_failed_checks"
+  },
+  {
+    "id": "qmof-ff552fc",
+    "source_id": "COKPOJ_FSR",
+    "attempts": [
+      {
+        "archive": "fsr",
+        "member": "structure_6008/COKPOJ_freeONLY.cif",
+        "source_ncr": false,
+        "payload_sha256": "9b50ef51d571fa85203b85c4bfd632b6b0d2a9be0ce8cd8665824f3b271b94c4",
+        "status": "geometry_or_composition_unconfirmed",
+        "composition_equal": false,
+        "cif_sha256": "303a5f285714ec40991ced9c76c064eb28e974a8fa8a7a7def159a45b1f361e4",
+        "chemical_group": "CO",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "303a5f285714ec40991ced9c76c064eb28e974a8fa8a7a7def159a45b1f361e4",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Co18 H18 C90 O90",
+          "sites": 216,
+          "elements": [
+            "C",
+            "Co",
+            "H",
+            "O"
+          ],
+          "metals": [
+            "Co"
+          ],
+          "has_carbon": true,
+          "ordered": true,
+          "volume_A3": 3970.4780155766593,
+          "warnings": [],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 1.0088712118573147,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      },
+      {
+        "archive": "v2",
+        "member": "CoREMOF2019_public_v2_20241118/CR/FSR/COKPOJ_freeONLY_pacman.cif",
+        "source_ncr": false,
+        "payload_sha256": "1bc1896d5a10d2b70ece0da90710e06cf964281e7678bf8b92156508e0811af1",
+        "status": "geometry_or_composition_unconfirmed",
+        "composition_equal": false,
+        "cif_sha256": "303a5f285714ec40991ced9c76c064eb28e974a8fa8a7a7def159a45b1f361e4",
+        "chemical_group": "CO",
+        "structure": {
+          "status": "success",
+          "cif_sha256": "303a5f285714ec40991ced9c76c064eb28e974a8fa8a7a7def159a45b1f361e4",
+          "validation_scope": "CIF/basic composition checks; not certification of MOF topology or experimental synthesizability",
+          "formula": "Co18 H18 C90 O90",
+          "sites": 216,
+          "elements": [
+            "C",
+            "Co",
+            "H",
+            "O"
+          ],
+          "metals": [
+            "Co"
+          ],
+          "has_carbon": true,
+          "ordered": true,
+          "volume_A3": 3970.4780155766593,
+          "warnings": [],
+          "overlap_threshold_A": 0.5,
+          "minimum_distinct_site_distance_A": 1.0088712118573147,
+          "has_atomic_overlap": false,
+          "overlap_check": "completed"
+        }
+      }
+    ],
+    "status": "matches_failed_checks"
+  }
+]

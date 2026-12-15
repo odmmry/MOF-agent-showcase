@@ -1,0 +1,94 @@
+{
+  "profile": "qmof-stable-runtime-parity-v1",
+  "scope": "Same 21 identities as previous deployment regression, all numeric test vectors; implementation parity only",
+  "source_case_list_sha256": "4413b45651a371777b5b6e99c1dc6d58e14e12567e4fa3e46f059bded9c5523e",
+  "numeric_score_tolerance": 1e-10,
+  "raw_CIF_score_tolerance": 1e-06,
+  "domain_distance_tolerance": 1e-08,
+  "records": [
+    {
+      "id": "qmof-0001b0d",
+      "cif_sha256": "93d9040b2af2f74983ac8e22dd70aa2544056a9e52de2f6c83d297145f02b90e"
+    },
+    {
+      "id": "qmof-098601a",
+      "cif_sha256": "2e8e8f04d499af047f6e6e478b7082f1d4f44da5b999b61c035876e7e191cbee"
+    },
+    {
+      "id": "qmof-14064a5",
+      "cif_sha256": "81eed96b0947e7ceb4c6b0c4c850e3e4895195c07f777f6178fc5a81ddf29e74"
+    },
+    {
+      "id": "qmof-1ff5688",
+      "cif_sha256": "7459db8ae161c93c4e51ac3d4f5f46ae900873c7359099ab873a157c9b88dc61"
+    },
+    {
+      "id": "qmof-2e7bf46",
+      "cif_sha256": "a75b3b25b9325f8d4332492f44d4e7db9e482fcfcd00f546fe66d7980c063666"
+    },
+    {
+      "id": "qmof-39ac50b",
+      "cif_sha256": "aa423392e75550f8fbb0fc3d0932e42a0b1b08e1110d5bcfec3729a63146f1be"
+    },
+    {
+      "id": "qmof-46fd92a",
+      "cif_sha256": "f70c6cf282b32e5dcf6f318f11613c583c894984777d4c260fac0de28ae5e697"
+    },
+    {
+      "id": "qmof-56e3289",
+      "cif_sha256": "91f19934c5852a5c2086d60e8bde6b005c22d3d30e12d397cb5a815a770dee3a"
+    },
+    {
+      "id": "qmof-6460ca3",
+      "cif_sha256": "862803be4885e998536d536ddcbf564928b274359c350b1e617b52153cb19188"
+    },
+    {
+      "id": "qmof-70ee8af",
+      "cif_sha256": "f6f59d95f445d6ea8af7793cc749fe53e53f54ed108d391994a4aa3125c050b6"
+    },
+    {
+      "id": "qmof-7f5ffb4",
+      "cif_sha256": "f1b386b3860cadd4504830a026e13a5788190ca22bc1fae0ecf63b0041cf844d"
+    },
+    {
+      "id": "qmof-87f5303",
+      "cif_sha256": "5e74f4410dea75ee86c1f65e338925e97d6d13ae0dcf9b3c6872983f193f7abb"
+    },
+    {
+      "id": "qmof-920a29d",
+      "cif_sha256": "8f5ddcd3b6d9023d9fefa5a6a68be164033a37285c1355f7b5b231e8a80ab3b7"
+    },
+    {
+      "id": "qmof-9d1ad9e",
+      "cif_sha256": "ef9ff71ef6353e4710b281e8fa3c68d13cae9a101b5bc30ce42b1403391806cc"
+    },
+    {
+      "id": "qmof-abb33dd",
+      "cif_sha256": "4abcb28343afd009dff95529ad78cdeecf7767ab05f7c86327e1ca44fd2fb55d"
+    },
+    {
+      "id": "qmof-b4a544a",
+      "cif_sha256": "a95cd7ee59c5bb337edee59092c96b190902b0a13c67a8662682dcf1a043a88f"
+    },
+    {
+      "id": "qmof-bed947e",
+      "cif_sha256": "b1c75cb6cc2b9849f24d3ffbb997d5672ccf4c835da4e15e6a9d598591d75d79"
+    },
+    {
+      "id": "qmof-cc1705b",
+      "cif_sha256": "ad14862b2595e846b0bb85446536c4ccf2580605d590989980a7125a7898e284"
+    },
+    {
+      "id": "qmof-dc65042",
+      "cif_sha256": "94db3fad6f23f94051f4c952f4032dec1991306eb325fe5434ebd6a12b021f51"
+    },
+    {
+      "id": "qmof-ea6eb95",
+      "cif_sha256": "a4722d83d15bf9db55d77db6947df9b7e1cd7fb31e44672e3eb793f5af27efe1"
+    },
+    {
+      "id": "qmof-f936989",
+      "cif_sha256": "6a5cd69c4fa63a2e9cc6b7c8ce28760c6314227089ee0269db6a575f2e3fa414"
+    }
+  ]
+}

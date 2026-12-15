@@ -1,0 +1,39 @@
+{
+  "version": "raw-provider-v5-fixed-fit",
+  "data_protocol_sha256": "c643f69dcd1ff9bf9eef94c425c34dc30b89ebbd112cea1cac4dde76e1050375",
+  "population_manifest_sha256": "9695d6fc80f7fe96366608165c1482f058ea4cf63315faf979897200b6438f8d",
+  "development_manifest_sha256": "34ceee69f07eef18ecf7f5f76a004dcf7163ec32176935aaf763c259ec76cc6d",
+  "holdout_manifest_sha256": "5811c0d13df22cfcbca985f7304378917bc1bbf097300832505109ad5df38820",
+  "primary": "catboost_graph_plus_legacy",
+  "graph_policy": "stable-v1",
+  "reference_normalization": "wrapped-sorted-p1-v1",
+  "bag": 100,
+  "legacy_decimal_places": 5,
+  "provider_aliases": {
+    "CoRE": "core2019"
+  },
+  "alias_scope": "Historical CoRE and core2019 are extraction labels for the same underlying reported source, not independent providers. Merge only in weighting/calibration; original data manifests unchanged.",
+  "catboost_version": "1.2.8",
+  "validation_U_budget": 0.1,
+  "comparator_threshold_policy": "Frozen comparator weights; each model cutoff is recalibrated with the same V5 validation-provider budget as declared in the data model plan, before held-out inference. No primary choice by comparator scores.",
+  "raw_scope": "QMOF development uses public pre-DFT originals. ARC holdout uses author-released charged/source CIFs; full prior geometry histories are not verified, no universal unrelaxed-geometry claim.",
+  "deployment": "Research only until original data gates and separate runtime qualification; no default or existing package replacement",
+  "backbone_assets_sha256": "32163c6de4a347a37bde60c2f3739f1f77cd25b54bcbf1bff52f643f3648ce9e",
+  "reusable_caches": {
+    "7d9337469791b53ea036dd4745a1f402308795deb89810d6b9e63b50c0b73623": {
+      "features_sha256": "70a2d0b4d401859737fd2d38450a422e3295beb3403c2d4a2c202b7eae296aaf",
+      "legacy_predictions_sha256": "a2eb2cbab58a5a5a7bed955935948c2f8ec65965c437477a97a569b63e7a5226",
+      "scope": "Previously exposed data now retired to V5 development; reuse only exact source and normalized CIF, graph and code matches"
+    },
+    "72b8997696c1e36a335acfa1ca010c1d5f6035dc43d22c10c16e9ff13a862f8a": {
+      "features_sha256": "18db2acd70722cf9d526c3ddbd9923ef82b10dae43decaccb9e18e1485c0d23d",
+      "legacy_predictions_sha256": "dc69795014fd09a0e40fe627206563860918f01425170cae5dac9ef5daaaf2a8",
+      "scope": "Previously exposed data now retired to V5 development; reuse only exact source and normalized CIF, graph and code matches"
+    },
+    "5ffbe24787e6fed561189a56f62133cdc10c875a4c5d95f7955cfbca66cde808": {
+      "features_sha256": "5660c22fb2e9c62f8dc20d4f1cb66bd077b68c4479383ab45eb016b692eb7a07",
+      "legacy_predictions_sha256": "c7f0e3d7bb5c7f09cb94f446d74bf2be94ccdff51fa3a64acbe21e2ba1060bcd",
+      "scope": "Previously exposed data now retired to V5 development; reuse only exact source and normalized CIF, graph and code matches"
+    }
+  }
+}

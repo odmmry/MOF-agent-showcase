@@ -1,0 +1,23 @@
+{
+  "data_protocol_sha256": "c643f69dcd1ff9bf9eef94c425c34dc30b89ebbd112cea1cac4dde76e1050375",
+  "manifests_sha256": {
+    "population": "b6a4344815daa32a2d484404153cbc88d5b077b44f5d8fa9a0beb25555151da4",
+    "development": "193b0867600014454ca8f03d49fbd2625c6f497efee030d786d0f395460d6438",
+    "holdout": "0cab4bf068b79db0c4fd706bd5691d325ef5ff4cca3011648a53117e6e16c8f6"
+  },
+  "group_counts": {
+    "train": {
+      "all": 3661,
+      "successful": 2226
+    },
+    "validation": {
+      "all": 906,
+      "successful": 559
+    },
+    "test": {
+      "all": 486,
+      "successful": 479
+    }
+  },
+  "largest_test_group": 532
+}

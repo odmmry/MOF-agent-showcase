@@ -1,0 +1,375 @@
+{
+  "selected": {
+    "model": "logistic_C1.0",
+    "complexity": 0,
+    "legacy_weight": 0.0,
+    "metrics": {
+      "source_ROC_AUC": 0.9985353477107599,
+      "source_average_precision": 0.9985692439262587,
+      "P_recall": 0.996551724137931,
+      "U_selection_rate": 0.09698996655518395,
+      "P_recall_all_drawn_including_abstentions": 0.996551724137931,
+      "U_selection_rate_all_drawn": 0.09698996655518395,
+      "P_scored": 290,
+      "U_scored": 299,
+      "threshold": 0.027731984071341503,
+      "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+    }
+  },
+  "candidates": [
+    {
+      "model": "logistic_C0.1",
+      "complexity": 0,
+      "legacy_weight": 0.0,
+      "metrics": {
+        "source_ROC_AUC": 0.9977049936570177,
+        "source_average_precision": 0.9979580878287327,
+        "P_recall": 0.993103448275862,
+        "U_selection_rate": 0.09698996655518395,
+        "P_recall_all_drawn_including_abstentions": 0.993103448275862,
+        "U_selection_rate_all_drawn": 0.09698996655518395,
+        "P_scored": 290,
+        "U_scored": 299,
+        "threshold": 0.06606038928181751,
+        "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+      }
+    },
+    {
+      "model": "logistic_C0.1",
+      "complexity": 0,
+      "legacy_weight": 0.25,
+      "metrics": {
+        "source_ROC_AUC": 0.9952254641909815,
+        "source_average_precision": 0.99673834563084,
+        "P_recall": 0.9862068965517241,
+        "U_selection_rate": 0.09698996655518395,
+        "P_recall_all_drawn_including_abstentions": 0.9862068965517241,
+        "U_selection_rate_all_drawn": 0.09698996655518395,
+        "P_scored": 290,
+        "U_scored": 299,
+        "threshold": 0.19195947554273907,
+        "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+      }
+    },
+    {
+      "model": "logistic_C0.1",
+      "complexity": 0,
+      "legacy_weight": 0.5,
+      "metrics": {
+        "source_ROC_AUC": 0.9920193749279206,
+        "source_average_precision": 0.9946128244410398,
+        "P_recall": 0.9896551724137931,
+        "U_selection_rate": 0.09698996655518395,
+        "P_recall_all_drawn_including_abstentions": 0.9896551724137931,
+        "U_selection_rate_all_drawn": 0.09698996655518395,
+        "P_scored": 290,
+        "U_scored": 299,
+        "threshold": 0.3171087328643907,
+        "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+      }
+    },
+    {
+      "model": "logistic_C0.1",
+      "complexity": 0,
+      "legacy_weight": 1.0,
+      "metrics": {
+        "source_ROC_AUC": 0.9391535001729905,
+        "source_average_precision": 0.940416463421115,
+        "P_recall": 0.8379310344827586,
+        "U_selection_rate": 0.09698996655518395,
+        "P_recall_all_drawn_including_abstentions": 0.8379310344827586,
+        "U_selection_rate_all_drawn": 0.09698996655518395,
+        "P_scored": 290,
+        "U_scored": 299,
+        "threshold": 0.5861329436302186,
+        "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+      }
+    },
+    {
+      "model": "logistic_C1.0",
+      "complexity": 0,
+      "legacy_weight": 0.0,
+      "metrics": {
+        "source_ROC_AUC": 0.9985353477107599,
+        "source_average_precision": 0.9985692439262587,
+        "P_recall": 0.996551724137931,
+        "U_selection_rate": 0.09698996655518395,
+        "P_recall_all_drawn_including_abstentions": 0.996551724137931,
+        "U_selection_rate_all_drawn": 0.09698996655518395,
+        "P_scored": 290,
+        "U_scored": 299,
+        "threshold": 0.027731984071341503,
+        "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+      }
+    },
+    {
+      "model": "logistic_C1.0",
+      "complexity": 0,
+      "legacy_weight": 0.25,
+      "metrics": {
+        "source_ROC_AUC": 0.9934263637412063,
+        "source_average_precision": 0.9956564877629605,
+        "P_recall": 0.993103448275862,
+        "U_selection_rate": 0.09698996655518395,
+        "P_recall_all_drawn_including_abstentions": 0.993103448275862,
+        "U_selection_rate_all_drawn": 0.09698996655518395,
+        "P_scored": 290,
+        "U_scored": 299,
+        "threshold": 0.16277027353889686,
+        "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+      }
+    },
+    {
+      "model": "logistic_C1.0",
+      "complexity": 0,
+      "legacy_weight": 0.5,
+      "metrics": {
+        "source_ROC_AUC": 0.9913389459116596,
+        "source_average_precision": 0.9937789852732664,
+        "P_recall": 0.9896551724137931,
+        "U_selection_rate": 0.09698996655518395,
+        "P_recall_all_drawn_including_abstentions": 0.9896551724137931,
+        "U_selection_rate_all_drawn": 0.09698996655518395,
+        "P_scored": 290,
+        "U_scored": 299,
+        "threshold": 0.3040410078088435,
+        "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+      }
+    },
+    {
+      "model": "logistic_C1.0",
+      "complexity": 0,
+      "legacy_weight": 1.0,
+      "metrics": {
+        "source_ROC_AUC": 0.9391535001729905,
+        "source_average_precision": 0.940416463421115,
+        "P_recall": 0.8379310344827586,
+        "U_selection_rate": 0.09698996655518395,
+        "P_recall_all_drawn_including_abstentions": 0.8379310344827586,
+        "U_selection_rate_all_drawn": 0.09698996655518395,
+        "P_scored": 290,
+        "U_scored": 299,
+        "threshold": 0.5861329436302186,
+        "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+      }
+    },
+    {
+      "model": "cat_d4",
+      "complexity": 4,
+      "legacy_weight": 0.0,
+      "metrics": {
+        "source_ROC_AUC": 0.9969092376888479,
+        "source_average_precision": 0.9973432807339228,
+        "P_recall": 0.993103448275862,
+        "U_selection_rate": 0.09698996655518395,
+        "P_recall_all_drawn_including_abstentions": 0.993103448275862,
+        "U_selection_rate_all_drawn": 0.09698996655518395,
+        "P_scored": 290,
+        "U_scored": 299,
+        "threshold": 0.031079563916739543,
+        "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+      }
+    },
+    {
+      "model": "cat_d4",
+      "complexity": 4,
+      "legacy_weight": 0.25,
+      "metrics": {
+        "source_ROC_AUC": 0.9928843270672356,
+        "source_average_precision": 0.993487915211856,
+        "P_recall": 0.993103448275862,
+        "U_selection_rate": 0.09698996655518395,
+        "P_recall_all_drawn_including_abstentions": 0.993103448275862,
+        "U_selection_rate_all_drawn": 0.09698996655518395,
+        "P_scored": 290,
+        "U_scored": 299,
+        "threshold": 0.16320125302194796,
+        "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+      }
+    },
+    {
+      "model": "cat_d4",
+      "complexity": 4,
+      "legacy_weight": 0.5,
+      "metrics": {
+        "source_ROC_AUC": 0.9897935647560835,
+        "source_average_precision": 0.9888595358129866,
+        "P_recall": 0.9862068965517241,
+        "U_selection_rate": 0.09698996655518395,
+        "P_recall_all_drawn_including_abstentions": 0.9862068965517241,
+        "U_selection_rate_all_drawn": 0.09698996655518395,
+        "P_scored": 290,
+        "U_scored": 299,
+        "threshold": 0.30559601306372197,
+        "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+      }
+    },
+    {
+      "model": "cat_d4",
+      "complexity": 4,
+      "legacy_weight": 1.0,
+      "metrics": {
+        "source_ROC_AUC": 0.9391535001729905,
+        "source_average_precision": 0.940416463421115,
+        "P_recall": 0.8379310344827586,
+        "U_selection_rate": 0.09698996655518395,
+        "P_recall_all_drawn_including_abstentions": 0.8379310344827586,
+        "U_selection_rate_all_drawn": 0.09698996655518395,
+        "P_scored": 290,
+        "U_scored": 299,
+        "threshold": 0.5861329436302186,
+        "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+      }
+    },
+    {
+      "model": "cat_d6",
+      "complexity": 6,
+      "legacy_weight": 0.0,
+      "metrics": {
+        "source_ROC_AUC": 0.9972782839349554,
+        "source_average_precision": 0.9976113001685042,
+        "P_recall": 0.993103448275862,
+        "U_selection_rate": 0.09698996655518395,
+        "P_recall_all_drawn_including_abstentions": 0.993103448275862,
+        "U_selection_rate_all_drawn": 0.09698996655518395,
+        "P_scored": 290,
+        "U_scored": 299,
+        "threshold": 0.023719301564039973,
+        "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+      }
+    },
+    {
+      "model": "cat_d6",
+      "complexity": 6,
+      "legacy_weight": 0.25,
+      "metrics": {
+        "source_ROC_AUC": 0.9928843270672356,
+        "source_average_precision": 0.9929710174593613,
+        "P_recall": 0.993103448275862,
+        "U_selection_rate": 0.09698996655518395,
+        "P_recall_all_drawn_including_abstentions": 0.993103448275862,
+        "U_selection_rate_all_drawn": 0.09698996655518395,
+        "P_scored": 290,
+        "U_scored": 299,
+        "threshold": 0.1563965724082789,
+        "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+      }
+    },
+    {
+      "model": "cat_d6",
+      "complexity": 6,
+      "legacy_weight": 0.5,
+      "metrics": {
+        "source_ROC_AUC": 0.9900126859647099,
+        "source_average_precision": 0.9886113629843548,
+        "P_recall": 0.9827586206896551,
+        "U_selection_rate": 0.09698996655518395,
+        "P_recall_all_drawn_including_abstentions": 0.9827586206896551,
+        "U_selection_rate_all_drawn": 0.09698996655518395,
+        "P_scored": 290,
+        "U_scored": 299,
+        "threshold": 0.30251555868313823,
+        "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+      }
+    },
+    {
+      "model": "cat_d6",
+      "complexity": 6,
+      "legacy_weight": 1.0,
+      "metrics": {
+        "source_ROC_AUC": 0.9391535001729905,
+        "source_average_precision": 0.940416463421115,
+        "P_recall": 0.8379310344827586,
+        "U_selection_rate": 0.09698996655518395,
+        "P_recall_all_drawn_including_abstentions": 0.8379310344827586,
+        "U_selection_rate_all_drawn": 0.09698996655518395,
+        "P_scored": 290,
+        "U_scored": 299,
+        "threshold": 0.5861329436302186,
+        "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+      }
+    },
+    {
+      "model": "cat_d8",
+      "complexity": 8,
+      "legacy_weight": 0.0,
+      "metrics": {
+        "source_ROC_AUC": 0.9973705454964825,
+        "source_average_precision": 0.997683046041403,
+        "P_recall": 0.993103448275862,
+        "U_selection_rate": 0.09698996655518395,
+        "P_recall_all_drawn_including_abstentions": 0.993103448275862,
+        "U_selection_rate_all_drawn": 0.09698996655518395,
+        "P_scored": 290,
+        "U_scored": 299,
+        "threshold": 0.0165622717439277,
+        "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+      }
+    },
+    {
+      "model": "cat_d8",
+      "complexity": 8,
+      "legacy_weight": 0.25,
+      "metrics": {
+        "source_ROC_AUC": 0.9925152808211278,
+        "source_average_precision": 0.9921529439123109,
+        "P_recall": 0.993103448275862,
+        "U_selection_rate": 0.09698996655518395,
+        "P_recall_all_drawn_including_abstentions": 0.993103448275862,
+        "U_selection_rate_all_drawn": 0.09698996655518395,
+        "P_scored": 290,
+        "U_scored": 299,
+        "threshold": 0.15451610496806842,
+        "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+      }
+    },
+    {
+      "model": "cat_d8",
+      "complexity": 8,
+      "legacy_weight": 0.5,
+      "metrics": {
+        "source_ROC_AUC": 0.9906585168953984,
+        "source_average_precision": 0.9886467336041703,
+        "P_recall": 0.9862068965517241,
+        "U_selection_rate": 0.09698996655518395,
+        "P_recall_all_drawn_including_abstentions": 0.9862068965517241,
+        "U_selection_rate_all_drawn": 0.09698996655518395,
+        "P_scored": 290,
+        "U_scored": 299,
+        "threshold": 0.3019289655082587,
+        "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+      }
+    },
+    {
+      "model": "cat_d8",
+      "complexity": 8,
+      "legacy_weight": 1.0,
+      "metrics": {
+        "source_ROC_AUC": 0.9391535001729905,
+        "source_average_precision": 0.940416463421115,
+        "P_recall": 0.8379310344827586,
+        "U_selection_rate": 0.09698996655518395,
+        "P_recall_all_drawn_including_abstentions": 0.8379310344827586,
+        "U_selection_rate_all_drawn": 0.09698996655518395,
+        "P_scored": 290,
+        "U_scored": 299,
+        "threshold": 0.5861329436302186,
+        "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+      }
+    }
+  ],
+  "baseline_validation": {
+    "source_ROC_AUC": 0.9391535001729905,
+    "source_average_precision": 0.940416463421115,
+    "P_recall": 0.8379310344827586,
+    "U_selection_rate": 0.09698996655518395,
+    "P_recall_all_drawn_including_abstentions": 0.8379310344827586,
+    "U_selection_rate_all_drawn": 0.09698996655518395,
+    "P_scored": 290,
+    "U_scored": 299,
+    "threshold": 0.5861329436302186,
+    "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+  },
+  "test_evaluation_started": false,
+  "test_not_used_for_selection": true
+}

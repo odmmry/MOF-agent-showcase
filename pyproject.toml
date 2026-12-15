@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mof-agent"
+version = "0.1.0"
+description = "Evidence-tracked MOF synthesis-risk and thermal-stability assessment tool"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.26,<2", "pymatgen==2024.5.1", "jsonschema==4.23.0"]
+
+[project.optional-dependencies]
+pu-benchmark = ["ijson==3.4.0.post0", "catboost==1.2.8", "scikit-learn>=1.6,<2"]
+
+[project.scripts]
+mof-agent = "mof_agent.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mof_agent*"]

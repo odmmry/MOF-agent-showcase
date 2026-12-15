@@ -1,0 +1,27 @@
+{
+  "scope": "Retrieval of condition analogues only; not synthesis success prediction, expert evaluation or a new scientific test set",
+  "source_sha256": {
+    "knowledge/actmof_measured_cases.jsonl": "136ab650f034a145a200c0642f2f20361df1eaf1e60e81436d9cfc37aeb619fd",
+    "knowledge/actmof_campaign_cases.jsonl": "5efd923e249e66a2c609dfe8580e9ff6a1523088ada1a80e52289d4577f00b02"
+  },
+  "queries": 167,
+  "query_fields": "Explicit material_id and all published synthesis_conditions; observation q/intensity/FWHM not query inputs",
+  "leave_out": "Exclude the query row from the retrieval corpus; retain other independent observations",
+  "numeric_fixed_scales": {
+    "temperature_C": 10,
+    "hold_time_min": 10,
+    "linker_amount_mmol": 0.1,
+    "AlCl3_6H2O_stock_mL": 0.1,
+    "NaOH_stock_mL": 0.1,
+    "added_water_mL": 0.1,
+    "stock_concentration_mg_mL": 100
+  },
+  "metric": "Mean absolute numeric difference divided by fixed physical scales; report mean returned-case distance and whether a nearest available same-material condition is included",
+  "categorical_fields": [
+    "method",
+    "solvent"
+  ],
+  "volume_policy": "Compare stock volumes only when stock concentrations match; no assumed concentrations",
+  "selection": "Keep at most two cases per observed outcome kind; preserve same-CIF outcome/review representatives beyond default five-case display",
+  "frozen_before_condition_matching_implementation": true
+}

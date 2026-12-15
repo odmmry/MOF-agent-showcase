@@ -1,0 +1,758 @@
+[
+  {
+    "cod_id": "1573239",
+    "doi": "10.1039/d4nr03992k",
+    "year": 2025,
+    "group": "79b46529162e43609126e20c0d1f2dcc2893d455c9557e172961474ea4c8b25a",
+    "title": "Designed construction of two new atom-precise three-dimensional and two-dimensional Ag<sub>12</sub> cluster-assembled materials.",
+    "formula": "C40 H54 Ag6 F9 N5 O7 S3",
+    "sha256": "e378c422ba7fc034c5d2b997e5777bd165f7e6cbf76bfbd871049a29ad230abe",
+    "dimensions": [
+      0,
+      3
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "1573240",
+    "doi": "10.1039/d4nr03992k",
+    "year": 2025,
+    "group": "79b46529162e43609126e20c0d1f2dcc2893d455c9557e172961474ea4c8b25a",
+    "title": "Designed construction of two new atom-precise three-dimensional and two-dimensional Ag<sub>12</sub> cluster-assembled materials.",
+    "formula": "C18 H23 Ag2 F3 N O3.5 S",
+    "sha256": "28dabc8f90cb9b25e02728598aeb11f6a1127cc7880b4732a0bb8c2ea5a33112",
+    "dimensions": [
+      0,
+      2
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "1573452",
+    "doi": "10.1039/d4dt02945c",
+    "year": 2025,
+    "group": "fc452542c508da1e1e7b6364e3b895fce194ea4da4665d1d178658ac9f590cd9",
+    "title": "A series of isostructural polyoxometalate-based metal-organic frameworks of 3,5-bis(1',2',4'-triazol-1'-yl)pyridine: synthesis, structures and electrocatalytic properties.",
+    "formula": "C18 H30 Co2 Mo8 N14 O34",
+    "sha256": "dbe92e6d78ec22fa03de956da745601cd4aa01abdf80a26a6d1c5693ee02d896",
+    "dimensions": [
+      3,
+      3
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "1573454",
+    "doi": "10.1039/d4dt02945c",
+    "year": 2025,
+    "group": "fc452542c508da1e1e7b6364e3b895fce194ea4da4665d1d178658ac9f590cd9",
+    "title": "A series of isostructural polyoxometalate-based metal-organic frameworks of 3,5-bis(1',2',4'-triazol-1'-yl)pyridine: synthesis, structures and electrocatalytic properties.",
+    "formula": "C18 H30 Mo8 N14 Ni2 O34",
+    "sha256": "ec5a03a0195bb4a394364c825154882417b749008e214fd08f7eff9646edbf9f",
+    "dimensions": [
+      3,
+      3
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "1573736",
+    "doi": "10.1039/d4sc07730j",
+    "year": 2025,
+    "group": "9390a1642e8cf02878dc9fa6422f6dc8cee960fc323bf1208f0966d56a2db402",
+    "title": "Tunable structural rearrangement in Cu cluster assemblies through linker and solvent alterations.",
+    "formula": "C124 H178.5 Cu6 N18.5 O10.5 S4",
+    "sha256": "d9254e8fc3e6181331b86ec05044c0bd014e152760a45dcabba283c28a8c6402",
+    "dimensions": [
+      0,
+      3
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "1573737",
+    "doi": "10.1039/d4sc07730j",
+    "year": 2025,
+    "group": "9390a1642e8cf02878dc9fa6422f6dc8cee960fc323bf1208f0966d56a2db402",
+    "title": "Tunable structural rearrangement in Cu cluster assemblies through linker and solvent alterations.",
+    "formula": "C82 H99 Cu7 F9 N15 O15 S4",
+    "sha256": "d52fe30d3b338e84eebac695af3d3e88c26679a487b78e691b7000f45f4a0b1f",
+    "dimensions": [
+      1,
+      3
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "1573738",
+    "doi": "10.1039/d4sc07730j",
+    "year": 2025,
+    "group": "9390a1642e8cf02878dc9fa6422f6dc8cee960fc323bf1208f0966d56a2db402",
+    "title": "Tunable structural rearrangement in Cu cluster assemblies through linker and solvent alterations.",
+    "formula": "C3.21 H3.97 Cl0.49 Cu0.48 F0.57 N0.19 O0.38 S0.29",
+    "sha256": "b33804155c959c1f28fa7d9aeda67d4d43f0959f8b758fcd546fbc35c74113af",
+    "dimensions": [
+      0,
+      2
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "1573740",
+    "doi": "10.1039/d4sc07730j",
+    "year": 2025,
+    "group": "9390a1642e8cf02878dc9fa6422f6dc8cee960fc323bf1208f0966d56a2db402",
+    "title": "Tunable structural rearrangement in Cu cluster assemblies through linker and solvent alterations.",
+    "formula": "C27 H37 Cl2 Cu5 F6 N4 O4 S3",
+    "sha256": "e7a8ea5c82a76ec6032c5fa1e1748e6e6f437ba92325c56133c8e99cd7c5d77e",
+    "dimensions": [
+      0,
+      2
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "1573753",
+    "doi": "10.1039/d4nr05118a",
+    "year": 2025,
+    "group": "075999030c22fa14fe6799bb9796277941c8342c1c7cffee6397eed217c46cd0",
+    "title": "Self-assembly processes of 2D Au(I)-S(CH<sub>2</sub>)<sub>2</sub>COOH lamellae.",
+    "formula": "C3 H5 Ag O2 S",
+    "sha256": "53ab51579d4008cc1ed65bcc039ba1f827451543e57c55d6fb1772beaef5eab7",
+    "dimensions": [
+      1,
+      2
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "1574774",
+    "doi": "10.1039/d5sc03014e",
+    "year": 2025,
+    "group": "5726e5d686b7c7a606d5fc06ef24d3bc9cc17d9e1a41a794128851cda3c001ff",
+    "title": "Solvent-free construction of Cr(iii)-sulfonate coordination polymers",
+    "formula": "C12 H7 Cr O11 S2",
+    "sha256": "05c1ada6852d4c13b0b21274855fc403a9961a10ce4b2e55f26b515fd41a5a05",
+    "dimensions": [
+      3,
+      2
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "1575409",
+    "doi": "10.1039/d5dt01493j",
+    "year": 2025,
+    "group": "a063864dd2ad9956041e770ce1ca6469d8bcd93d38556621dcf6225ee8d1148c",
+    "title": "Water-stable Ni(II)-MOFs as ratiometric fluorescent probes for the detection of perfluorocarboxylic acids.",
+    "formula": "C58 H40 N8 Ni O4",
+    "sha256": "f007a637b8240b669d453e33ad76b00f9e261fa9f2d3c60f0b1746d008d0bfd4",
+    "dimensions": [
+      0,
+      3
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "1576614",
+    "doi": "10.1039/d5nr03924j",
+    "year": 2026,
+    "group": "2906eedd05f4fdf1c895e5ca6e53e006cfe14359b7870724e4e550fd77ec5c95",
+    "title": "A mesoporous two-dimensional cobalt-phosphonocarboxylate metal organic framework (Co-MOF) as an efficient and recyclable catalyst for solvent-free multicomponent reactions.",
+    "formula": "C18 H17 Co N2 O6 P",
+    "sha256": "c8e0aa36d116af2bf8b1f8686c145e2704680ccc36ef128bf7812ec93824d1ff",
+    "dimensions": [
+      1,
+      2
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "1576837",
+    "doi": "10.1039/d5nr05249a",
+    "year": 2026,
+    "group": "322acafb09a225d2af846ee4e3cec776117ce855e52bb43ed122254160b3903d",
+    "title": "Reticular assembly of 1D and 2D Cu<sub>10</sub> cluster-assembled materials as a recyclable luminescent probe for highly sensitive creatinine detection.",
+    "formula": "C30.52 H38.17 Cu5 F6 N2.13 O4.13 S4",
+    "sha256": "d1beec44c947fd78f714dde28be4824203a16d3afbb9aabdaf91306d99a5ca58",
+    "dimensions": [
+      0,
+      2
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "1576843",
+    "doi": "10.1039/d5sc08775a",
+    "year": 2026,
+    "group": "c4a88a76738cfb6fc6cf011ee822f42940dc621ad5046e6826c8588d3d7a61e4",
+    "title": "Two-dimensional Pd-C bonded organometallic framework with dynamic packing transformations.",
+    "formula": "C7 H10 O3.5 Pd S1.5",
+    "sha256": "371a9dcb6b1343f8c15eccbdacf1dee100430c131a65c58b39ae8063511fc730",
+    "dimensions": [
+      2,
+      2
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "1577388",
+    "doi": "10.1016/j.molstruc.2025.144349",
+    "year": 2026,
+    "group": "93a132c58d04466eec7aa2aab3574435489279cd25b2e71d83dff8a8c539f3b5",
+    "title": "Functional organic ligands tailored by carboxylic acid and diaminotriazinyl for metal-organic framework preparations",
+    "formula": "C27 H35 Mn N15 O7",
+    "sha256": "005afc7de216ed06184c42a369f7c7464382e7fd7cd0b3c6607a455079201302",
+    "dimensions": [
+      2,
+      2
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "2312862",
+    "doi": "10.1107/s2053229625004838",
+    "year": 2025,
+    "group": "dca48cedaefcc191c335f704d5ad544e1de58c6c2e4e8f16169204bc9d305d65",
+    "title": "A threefold interpenetrated three-dimensional cobalt(II) coordination polymer with highly sensitive sensing for nitrofurazone in aqueous medium.",
+    "formula": "C28 H21 Co N5 O6",
+    "sha256": "02b402a45c460ca1e469517dabadf8ce77abfb5f5b882078312d2ece3ef23d97",
+    "dimensions": [
+      1,
+      3
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "7134165",
+    "doi": "10.1039/d4cc05567e",
+    "year": 2025,
+    "group": "9bc924ed454333af31372951e83d2eab324e831926ba4b99939b06e3418a5c62",
+    "title": "A metal-organic framework with mixed electron donor and electron acceptor ligands for efficient lithium-ion storage.",
+    "formula": "C29 H26 N4 O8 S2 Zn",
+    "sha256": "8f86ab19fa66774d0df04cb3664fdae6c4f002c744671580551e9a6ef4d36520",
+    "dimensions": [
+      3,
+      3
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "7134545",
+    "doi": "10.1039/d5cc00680e",
+    "year": 2025,
+    "group": "40e670d6cd32e2345a657b0e3b98345f090f5b67139ab8ae375b2ff76a48970e",
+    "title": "Unlocking enhanced hydrogen evolution with a bimetal--organic framework: a synergistic approach",
+    "formula": "C26 H21 N5 Ni2 O10",
+    "sha256": "563d4d24bb8bb956f9d65bade34c2e7e77a86ca4dab569386cbbdcaee3051563",
+    "dimensions": [
+      3,
+      3
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "7134726",
+    "doi": "10.1039/d5cc02537k",
+    "year": 2025,
+    "group": "9d03c3291bb066bc78a7429e62df235bd29d0e781806fbacce13f49771a1f8fc",
+    "title": "Rare-earth-pentacene-octacarboxylate frameworks for highly efficient urinary 1-HP fluorescence sensing.",
+    "formula": "C108 H84 Eu2 N2 O20",
+    "sha256": "47d02ac3aff7db2d3b0850737ee69870e27a9824d0e5e1a5c5abc7fe6755abfb",
+    "dimensions": [
+      0,
+      3
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "7134815",
+    "doi": "10.1039/d5cc02658j",
+    "year": 2025,
+    "group": "69b5c96c2b6ebf944b757c5d3b5fa18e511608dd7f7f23ad5cc144c8760a23ba",
+    "title": "Metal-organic framework containing Co<sub>3</sub>(&#x3bc;<sub>3</sub>-OH)-based kagom&#xe9; layers showing long-range weak ferromagnetic ordering.",
+    "formula": "C11 H9 Co2 O7 P",
+    "sha256": "0f55c416b643785a22daa1a51fb2ced9ab85ba9ba1d1b15fc8e0c6cefbc18224",
+    "dimensions": [
+      3,
+      3
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "7135364",
+    "doi": "10.1039/d5cc05467b",
+    "year": 2026,
+    "group": "9a16a43cfd921bec8a589749571c4533727c778e38a108f63d468ff8f82f85f2",
+    "title": "Understanding the potential of a new zinc-triazolato-carbonate metal-organic framework for humid CO<sub>2</sub> capture processes.",
+    "formula": "C H N O Zn",
+    "sha256": "ec65ec64768dc77057dd6a6ec46bff7dc6ee5723f62ccceb61e8a0b3efd55272",
+    "dimensions": [
+      3,
+      3
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": true,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "7135365",
+    "doi": "10.1039/d5cc05467b",
+    "year": 2026,
+    "group": "9a16a43cfd921bec8a589749571c4533727c778e38a108f63d468ff8f82f85f2",
+    "title": "Understanding the potential of a new zinc-triazolato-carbonate metal-organic framework for humid CO<sub>2</sub> capture processes.",
+    "formula": "C7 H10 N8 O3 Zn2",
+    "sha256": "26313baf837ab059732f20d8f41bdb455b95da34c20d4ba4bc00c24b638bf147",
+    "dimensions": [
+      3,
+      3
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": true,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "7249656",
+    "doi": "10.1039/d4ce00952e",
+    "year": 2025,
+    "group": "7c497e7e475bde915fcfb47ec1ed972691905ca73290c07be83cab03ade3447e",
+    "title": "Tailoring the coordination microenvironment of Zn(ii) in a light-responsive coordination polymer system for molecular sensing and photodegradation performance",
+    "formula": "C31 H24 Cd2 N9 O8",
+    "sha256": "0f8de25c960f603009cbc5f51e517b053145714532bf0a6921cf98852d1b404d",
+    "dimensions": [
+      2,
+      2
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "7249869",
+    "doi": "10.1039/d4ce01201a",
+    "year": 2025,
+    "group": "abc571102be29de9dff5cf5a1c9d2c76b7fc471e5241668c74ab023cba6f86d7",
+    "title": "Exploring the formation of coordination polymers based on dicarboxylic ligands derived from fluorene and their adsorption abilities",
+    "formula": "C27 H18 Cu O5 en lv so t",
+    "sha256": "305e7c7713d1a3b2e3570aa10489cc104c508b4480ac544b02a98f9a78a66397",
+    "dimensions": [
+      0,
+      2
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "7249870",
+    "doi": "10.1039/d4ce01201a",
+    "year": 2025,
+    "group": "abc571102be29de9dff5cf5a1c9d2c76b7fc471e5241668c74ab023cba6f86d7",
+    "title": "Exploring the formation of coordination polymers based on dicarboxylic ligands derived from fluorene and their adsorption abilities",
+    "formula": "C27 H18 O5 Zn en lv so t",
+    "sha256": "092f6e4b42da1b81e6c571de39b9978c7b1ba16e6876937b96f3cca47f63f313",
+    "dimensions": [
+      0,
+      2
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "7250476",
+    "doi": "10.1039/d5ce00275c",
+    "year": 2025,
+    "group": "f02ec5a193fcf47be406b9fde78af8fcdf586cf98c4ea6500ff6cab8f2d3f57f",
+    "title": "Effect of anion variation on the iodine adsorption capacity of new silver(i)-dithione coordination polymers",
+    "formula": "C8 H9 Ag N3 O3 S",
+    "sha256": "dda4475fab9d7bd34c1d61c17e15441a3d35ac79512be8c06aca1fd2d9a9b078",
+    "dimensions": [
+      1,
+      2
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "7250542",
+    "doi": "10.1039/d5ce00382b",
+    "year": 2025,
+    "group": "0a8fb0c548880179ef9285f2872c80e38ad949ada1669195264fc7a65a7f485e",
+    "title": "Lanthanide metal--organic frameworks as multifunctional sensors for chemicals and temperature",
+    "formula": "C23 H13 N3 O11 Tb",
+    "sha256": "1bfdd708873129f73fe873568c29e546bec61e34aca7e8e263e721c0e48ccb3d",
+    "dimensions": [
+      1,
+      2
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "7250626",
+    "doi": "10.1039/d5ce00247h",
+    "year": 2025,
+    "group": "9278065325b768261af81e6b9026feefc357fceaad40a2f0af8c7c876cfa7b7e",
+    "title": "Synthesis and structural characterisation of CuII-based MOFs constructed by combining functionalised 1,4-bis(1H-imidazol-1-Yl)benzene ligands with copper sulfate",
+    "formula": "C26 H24 Cu N8 O4 S",
+    "sha256": "d03c95026939c5a8612b192acda81043c80e04b47806a723ed1d100e54847a6e",
+    "dimensions": [
+      2,
+      3
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "7250627",
+    "doi": "10.1039/d5ce00247h",
+    "year": 2025,
+    "group": "9278065325b768261af81e6b9026feefc357fceaad40a2f0af8c7c876cfa7b7e",
+    "title": "Synthesis and structural characterisation of CuII-based MOFs constructed by combining functionalised 1,4-bis(1H-imidazol-1-Yl)benzene ligands with copper sulfate",
+    "formula": "C24 H18 Cl2 Cu N8 O4 S",
+    "sha256": "c583b54dd674f6329d1cf603c083582c2ac171b29469d72e384994ea982935cf",
+    "dimensions": [
+      3,
+      3
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "7251734",
+    "doi": "10.1039/d5ra08205f",
+    "year": 2026,
+    "group": "bb125b139521ac40bac378999b5040ee042a400ab14ccd5b7912fb2188b6abac",
+    "title": "A high-copper-content metal-organic framework with potential antibacterial activities.",
+    "formula": "C5 H11 Cu N O6",
+    "sha256": "96aebbff45e9e1d4f2f737ff5c970d5ce5c2aa3b538d20de644ca0c89dbd867d",
+    "dimensions": [
+      3,
+      3
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "7717802",
+    "doi": "10.1039/d4dt03227f",
+    "year": 2025,
+    "group": "fa414b2a066203188f3a5b49177cc1fd9882fbf43cc9dac0be05a1403799818d",
+    "title": "Homochiral layered indium phosphonates: solvent modulation of morphology and chiral discrimination adsorption.",
+    "formula": "C18 H32 In2 N4 O16 P2",
+    "sha256": "3455c97284dc6639fa15e8989569bc0e0225e0924a534ee851b0b30aa66e505b",
+    "dimensions": [
+      2,
+      2
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "7719069",
+    "doi": "10.1039/d5dt00576k",
+    "year": 2025,
+    "group": "03f5b6bb8e205363ff665b474df322ef17ed7393dc795b462787f4b58b82808b",
+    "title": "A magnesium phosphite-oxalate with 16-MR channels showing ultrahigh proton conductivity.",
+    "formula": "C9 H21 Mg2 N2 O13 P",
+    "sha256": "2aba11ef7cfacf73c941db5c6508e6b15648e0d3d8ff903ef94634ff9b76a844",
+    "dimensions": [
+      3,
+      3
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "7720477",
+    "doi": "10.1039/d5dt02303c",
+    "year": 2026,
+    "group": "0a1ca510ba2d260cceaf3a176c419e3d2652b222bfaf7748e39c3d309eb2dabd",
+    "title": "Structural diversity in Zn(II)/Cu(II) complexes with salicylic/acetylsalicylic acids and bis(4-pyridylthio)methane: coordination polymers, one organic cocrystal, and one organic salt.",
+    "formula": "C27 H23 Cu N3 O6 S2",
+    "sha256": "0e4abb2699d7aa583c1375c8eabee4e140268b42a889923619a65caf33c9786a",
+    "dimensions": [
+      1,
+      2
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "7720480",
+    "doi": "10.1039/d5dt02303c",
+    "year": 2026,
+    "group": "0a1ca510ba2d260cceaf3a176c419e3d2652b222bfaf7748e39c3d309eb2dabd",
+    "title": "Structural diversity in Zn(II)/Cu(II) complexes with salicylic/acetylsalicylic acids and bis(4-pyridylthio)methane: coordination polymers, one organic cocrystal, and one organic salt.",
+    "formula": "C100 H82 Cu5 N8 O26 S8",
+    "sha256": "b7b7cfb9e481789eaff1de6bac5d9d2c585ebae6c8e7d43d78625a3bf6819732",
+    "dimensions": [
+      0,
+      3
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "7720485",
+    "doi": "10.1039/d5dt02303c",
+    "year": 2026,
+    "group": "0a1ca510ba2d260cceaf3a176c419e3d2652b222bfaf7748e39c3d309eb2dabd",
+    "title": "Structural diversity in Zn(II)/Cu(II) complexes with salicylic/acetylsalicylic acids and bis(4-pyridylthio)methane: coordination polymers, one organic cocrystal, and one organic salt.",
+    "formula": "C43 H51 Cu2 N7 O13 S4",
+    "sha256": "2c80a1a685d9dbfbfe15c11fe29588b6942d07c1de3e7a13d2168026e72a0eec",
+    "dimensions": [
+      0,
+      2
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "7720486",
+    "doi": "10.1039/d5dt01622c",
+    "year": 2026,
+    "group": "fd1982cc21cca1e4531d44bb179e39c356e23bb88e16952c6be29fe55ba05c6a",
+    "title": "From discrete to polymeric assemblies: exploring supramolecular structural diversity in transition metal phosphinates with N-donor ligands.",
+    "formula": "C36 H32 Mn N2 O4 P2",
+    "sha256": "2b28fa1fe5fffcd1b3e0d1db58963160291bc0fceed9fef213340ac7acc32eef",
+    "dimensions": [
+      1,
+      2
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "7720487",
+    "doi": "10.1039/d5dt01622c",
+    "year": 2026,
+    "group": "fd1982cc21cca1e4531d44bb179e39c356e23bb88e16952c6be29fe55ba05c6a",
+    "title": "From discrete to polymeric assemblies: exploring supramolecular structural diversity in transition metal phosphinates with N-donor ligands.",
+    "formula": "C34 H29 Cl Cu2 N2 O9 P2",
+    "sha256": "7fa904d13adca715b3596a2e6d28873c51ee55504881753393bc66bb45586ce7",
+    "dimensions": [
+      0,
+      2
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "7720491",
+    "doi": "10.1039/d5dt01622c",
+    "year": 2026,
+    "group": "fd1982cc21cca1e4531d44bb179e39c356e23bb88e16952c6be29fe55ba05c6a",
+    "title": "From discrete to polymeric assemblies: exploring supramolecular structural diversity in transition metal phosphinates with N-donor ligands.",
+    "formula": "C24 H22 Cl Cu N2 O6 P",
+    "sha256": "7f43ecda6b71d35881936a2ee7bd7d771ccc5d18a7f7226d949ea0a8c6e530ec",
+    "dimensions": [
+      1,
+      2
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "7720493",
+    "doi": "10.1039/d5dt01622c",
+    "year": 2026,
+    "group": "fd1982cc21cca1e4531d44bb179e39c356e23bb88e16952c6be29fe55ba05c6a",
+    "title": "From discrete to polymeric assemblies: exploring supramolecular structural diversity in transition metal phosphinates with N-donor ligands.",
+    "formula": "C44 H40 N5 Ni O12 P2",
+    "sha256": "cca77bf3321bb1740c64d8d3acf334e9bca5e25b3c5d4258e904e8d1dd3bccd1",
+    "dimensions": [
+      0,
+      2
+    ],
+    "graph_status": "success",
+    "prior_host_link": false,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "7721085",
+    "doi": "10.1039/d6dt00929h",
+    "year": 2026,
+    "group": "8ecd52f187828624bdf93b7c581114d4d93f263fdfd59a60f197570a5736e68a",
+    "title": "Aromatic guest-induced layer expansion and phase switching in a 2D square lattice coordination network.",
+    "formula": "C36 H32 Fe N6 S2",
+    "sha256": "fe6f35c0f5166370a03f9ff47bc8c7d6a2e196f7bab153295cee5e728c807d40",
+    "dimensions": [
+      1,
+      2
+    ],
+    "graph_status": "success",
+    "prior_host_link": true,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "7721086",
+    "doi": "10.1039/d6dt00929h",
+    "year": 2026,
+    "group": "8ecd52f187828624bdf93b7c581114d4d93f263fdfd59a60f197570a5736e68a",
+    "title": "Aromatic guest-induced layer expansion and phase switching in a 2D square lattice coordination network.",
+    "formula": "C49 H52 Co N6 S2",
+    "sha256": "c57470026876856ff678de0e2b362ac5c5c529f74a19055894eb7390237bdbbf",
+    "dimensions": [
+      2,
+      2
+    ],
+    "graph_status": "success",
+    "prior_host_link": true,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  },
+  {
+    "cod_id": "7721087",
+    "doi": "10.1039/d6dt00929h",
+    "year": 2026,
+    "group": "8ecd52f187828624bdf93b7c581114d4d93f263fdfd59a60f197570a5736e68a",
+    "title": "Aromatic guest-induced layer expansion and phase switching in a 2D square lattice coordination network.",
+    "formula": "C34 H26 Co N8 O4 S2",
+    "sha256": "370b7f95e6334673671d92543abf12f4d8264ae30cc1408e98408fdd3de3ed1c",
+    "dimensions": [
+      0,
+      2
+    ],
+    "graph_status": "success",
+    "prior_host_link": true,
+    "raw_exact_group_hint": false,
+    "raw_composition_group_hint": false,
+    "normalization_status": "normalized"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "protocol_version": "thermal-v1",
+  "seed": 20261109,
+  "primary_metric": "MAE_C",
+  "selection_fraction_of_clean_validation": 0.7,
+  "target_interval_coverage": 0.9,
+  "test_policy": "Freeze selection before evaluating test; exclude train/val CSD base-refcode families and identical feature vectors from primary test",
+  "selection_policy": "Select by MAE on the model-selection portion of validation only; calibration labels unused until selection is fixed",
+  "candidates": [
+    {"name": "extra_trees", "kind": "extra_trees", "n_estimators": 600, "min_samples_leaf": 1, "max_features": 0.8},
+    {"name": "hist_absolute", "kind": "hist", "loss": "absolute_error", "max_iter": 700, "learning_rate": 0.04, "max_leaf_nodes": 15, "min_samples_leaf": 12, "l2_regularization": 10.0},
+    {"name": "cat_rmse_d4", "kind": "catboost", "loss_function": "RMSE", "depth": 4, "iterations": 2000, "learning_rate": 0.03, "l2_leaf_reg": 5.0},
+    {"name": "cat_rmse_d6", "kind": "catboost", "loss_function": "RMSE", "depth": 6, "iterations": 2000, "learning_rate": 0.03, "l2_leaf_reg": 5.0},
+    {"name": "cat_mae_d4", "kind": "catboost", "loss_function": "MAE", "depth": 4, "iterations": 2000, "learning_rate": 0.03, "l2_leaf_reg": 5.0},
+    {"name": "cat_mae_d6", "kind": "catboost", "loss_function": "MAE", "depth": 6, "iterations": 2000, "learning_rate": 0.03, "l2_leaf_reg": 5.0}
+  ],
+  "ann_blend_weights": [0.0, 0.25, 0.5, 0.75]
+}

@@ -1,0 +1,201 @@
+{
+  "scope": "The same 21 exposed QMOF DFT cases as the frozen V2 deployment regression, not new accuracy labels",
+  "model_metadata_sha256": "b9675fa49b1cd93132c44f4e394df97c5cb9f0507a197da0c211c1788cc5cb3e",
+  "source_case_protocol_sha256": "e425c21fbd64cc7969922095dbfb17e092c4871bd9633dee8b95cc2045790bdc",
+  "tolerances": {
+    "PU_score": 1e-06,
+    "domain_distance": 1e-08,
+    "primary_CLscore": 1e-05
+  },
+  "records": [
+    {
+      "name": "qmof-0001b0d",
+      "cif_sha256": "93d9040b2af2f74983ac8e22dd70aa2544056a9e52de2f6c83d297145f02b90e",
+      "normalized_cif_sha256": "93d9040b2af2f74983ac8e22dd70aa2544056a9e52de2f6c83d297145f02b90e",
+      "primary_CLscore": 0.6255402629077434,
+      "PU_score": 0.9999872239774589,
+      "domain_distance": 0.3796103442787634,
+      "out_of_domain": false
+    },
+    {
+      "name": "qmof-098601a",
+      "cif_sha256": "2e8e8f04d499af047f6e6e478b7082f1d4f44da5b999b61c035876e7e191cbee",
+      "normalized_cif_sha256": "2e8e8f04d499af047f6e6e478b7082f1d4f44da5b999b61c035876e7e191cbee",
+      "primary_CLscore": 0.6845750638842583,
+      "PU_score": 0.9997221333054767,
+      "domain_distance": 0.35946105645066034,
+      "out_of_domain": false
+    },
+    {
+      "name": "qmof-14064a5",
+      "cif_sha256": "81eed96b0947e7ceb4c6b0c4c850e3e4895195c07f777f6178fc5a81ddf29e74",
+      "normalized_cif_sha256": "81eed96b0947e7ceb4c6b0c4c850e3e4895195c07f777f6178fc5a81ddf29e74",
+      "primary_CLscore": 0.4651819148659706,
+      "PU_score": 1.0479983240727602e-07,
+      "domain_distance": 0.68920807550348,
+      "out_of_domain": false
+    },
+    {
+      "name": "qmof-1ff5688",
+      "cif_sha256": "7459db8ae161c93c4e51ac3d4f5f46ae900873c7359099ab873a157c9b88dc61",
+      "normalized_cif_sha256": "7459db8ae161c93c4e51ac3d4f5f46ae900873c7359099ab873a157c9b88dc61",
+      "primary_CLscore": 0.2967695270823606,
+      "PU_score": 0.0009020863420105352,
+      "domain_distance": 0.36911663909670817,
+      "out_of_domain": false
+    },
+    {
+      "name": "qmof-2e7bf46",
+      "cif_sha256": "a75b3b25b9325f8d4332492f44d4e7db9e482fcfcd00f546fe66d7980c063666",
+      "normalized_cif_sha256": "a75b3b25b9325f8d4332492f44d4e7db9e482fcfcd00f546fe66d7980c063666",
+      "primary_CLscore": 0.7698782870173454,
+      "PU_score": 0.9999719973842199,
+      "domain_distance": 0.6212717707792565,
+      "out_of_domain": false
+    },
+    {
+      "name": "qmof-39ac50b",
+      "cif_sha256": "aa423392e75550f8fbb0fc3d0932e42a0b1b08e1110d5bcfec3729a63146f1be",
+      "normalized_cif_sha256": "aa423392e75550f8fbb0fc3d0932e42a0b1b08e1110d5bcfec3729a63146f1be",
+      "primary_CLscore": 0.2843385191739071,
+      "PU_score": 0.004249690012415772,
+      "domain_distance": 1.831871438553814,
+      "out_of_domain": true
+    },
+    {
+      "name": "qmof-46fd92a",
+      "cif_sha256": "f70c6cf282b32e5dcf6f318f11613c583c894984777d4c260fac0de28ae5e697",
+      "normalized_cif_sha256": "f70c6cf282b32e5dcf6f318f11613c583c894984777d4c260fac0de28ae5e697",
+      "primary_CLscore": 0.6096915975958109,
+      "PU_score": 0.9999946155438272,
+      "domain_distance": 0.700224411582994,
+      "out_of_domain": false
+    },
+    {
+      "name": "qmof-56e3289",
+      "cif_sha256": "91f19934c5852a5c2086d60e8bde6b005c22d3d30e12d397cb5a815a770dee3a",
+      "normalized_cif_sha256": "91f19934c5852a5c2086d60e8bde6b005c22d3d30e12d397cb5a815a770dee3a",
+      "primary_CLscore": 0.6373746079206467,
+      "PU_score": 0.9999999723684735,
+      "domain_distance": 0.4235124789771415,
+      "out_of_domain": false
+    },
+    {
+      "name": "qmof-6460ca3",
+      "cif_sha256": "862803be4885e998536d536ddcbf564928b274359c350b1e617b52153cb19188",
+      "normalized_cif_sha256": "862803be4885e998536d536ddcbf564928b274359c350b1e617b52153cb19188",
+      "primary_CLscore": 0.8985760676860809,
+      "PU_score": 0.999999732889585,
+      "domain_distance": 0.706222252006224,
+      "out_of_domain": false
+    },
+    {
+      "name": "qmof-70ee8af",
+      "cif_sha256": "f6f59d95f445d6ea8af7793cc749fe53e53f54ed108d391994a4aa3125c050b6",
+      "normalized_cif_sha256": "f6f59d95f445d6ea8af7793cc749fe53e53f54ed108d391994a4aa3125c050b6",
+      "primary_CLscore": 0.6767052987217903,
+      "PU_score": 0.000516688993124026,
+      "domain_distance": 0.2927521024912306,
+      "out_of_domain": false
+    },
+    {
+      "name": "qmof-7f5ffb4",
+      "cif_sha256": "f1b386b3860cadd4504830a026e13a5788190ca22bc1fae0ecf63b0041cf844d",
+      "normalized_cif_sha256": "f1b386b3860cadd4504830a026e13a5788190ca22bc1fae0ecf63b0041cf844d",
+      "primary_CLscore": 0.583130174279213,
+      "PU_score": 0.0003958993283428893,
+      "domain_distance": 0.24632928848636143,
+      "out_of_domain": false
+    },
+    {
+      "name": "qmof-87f5303",
+      "cif_sha256": "5e74f4410dea75ee86c1f65e338925e97d6d13ae0dcf9b3c6872983f193f7abb",
+      "normalized_cif_sha256": "5e74f4410dea75ee86c1f65e338925e97d6d13ae0dcf9b3c6872983f193f7abb",
+      "primary_CLscore": 0.34473889441229405,
+      "PU_score": 0.005778239379468848,
+      "domain_distance": 0.33491333289596714,
+      "out_of_domain": false
+    },
+    {
+      "name": "qmof-920a29d",
+      "cif_sha256": "8f5ddcd3b6d9023d9fefa5a6a68be164033a37285c1355f7b5b231e8a80ab3b7",
+      "normalized_cif_sha256": "8f5ddcd3b6d9023d9fefa5a6a68be164033a37285c1355f7b5b231e8a80ab3b7",
+      "primary_CLscore": 0.679313785135746,
+      "PU_score": 0.9999821006898704,
+      "domain_distance": 0.22625833563364192,
+      "out_of_domain": false
+    },
+    {
+      "name": "qmof-9d1ad9e",
+      "cif_sha256": "ef9ff71ef6353e4710b281e8fa3c68d13cae9a101b5bc30ce42b1403391806cc",
+      "normalized_cif_sha256": "ef9ff71ef6353e4710b281e8fa3c68d13cae9a101b5bc30ce42b1403391806cc",
+      "primary_CLscore": 0.6437803798913956,
+      "PU_score": 0.9999987876215105,
+      "domain_distance": 0.48673086320390857,
+      "out_of_domain": false
+    },
+    {
+      "name": "qmof-abb33dd",
+      "cif_sha256": "4abcb28343afd009dff95529ad78cdeecf7767ab05f7c86327e1ca44fd2fb55d",
+      "normalized_cif_sha256": "4abcb28343afd009dff95529ad78cdeecf7767ab05f7c86327e1ca44fd2fb55d",
+      "primary_CLscore": 0.7748151308298111,
+      "PU_score": 0.9999283500944461,
+      "domain_distance": 0.563954927907041,
+      "out_of_domain": false
+    },
+    {
+      "name": "qmof-b4a544a",
+      "cif_sha256": "a95cd7ee59c5bb337edee59092c96b190902b0a13c67a8662682dcf1a043a88f",
+      "normalized_cif_sha256": "a95cd7ee59c5bb337edee59092c96b190902b0a13c67a8662682dcf1a043a88f",
+      "primary_CLscore": 0.4289155785739422,
+      "PU_score": 0.003355038984333476,
+      "domain_distance": 0.29094607097061287,
+      "out_of_domain": false
+    },
+    {
+      "name": "qmof-bed947e",
+      "cif_sha256": "b1c75cb6cc2b9849f24d3ffbb997d5672ccf4c835da4e15e6a9d598591d75d79",
+      "normalized_cif_sha256": "b1c75cb6cc2b9849f24d3ffbb997d5672ccf4c835da4e15e6a9d598591d75d79",
+      "primary_CLscore": 0.6815259313583374,
+      "PU_score": 0.04066641449863268,
+      "domain_distance": 0.20277801547349394,
+      "out_of_domain": false
+    },
+    {
+      "name": "qmof-cc1705b",
+      "cif_sha256": "ad14862b2595e846b0bb85446536c4ccf2580605d590989980a7125a7898e284",
+      "normalized_cif_sha256": "ad14862b2595e846b0bb85446536c4ccf2580605d590989980a7125a7898e284",
+      "primary_CLscore": 0.6470418426394463,
+      "PU_score": 0.9999222564355694,
+      "domain_distance": 0.20838855702123565,
+      "out_of_domain": false
+    },
+    {
+      "name": "qmof-dc65042",
+      "cif_sha256": "94db3fad6f23f94051f4c952f4032dec1991306eb325fe5434ebd6a12b021f51",
+      "normalized_cif_sha256": "94db3fad6f23f94051f4c952f4032dec1991306eb325fe5434ebd6a12b021f51",
+      "primary_CLscore": 0.6189696638286114,
+      "PU_score": 0.9991709131400578,
+      "domain_distance": 0.5294122373195351,
+      "out_of_domain": false
+    },
+    {
+      "name": "qmof-ea6eb95",
+      "cif_sha256": "a4722d83d15bf9db55d77db6947df9b7e1cd7fb31e44672e3eb793f5af27efe1",
+      "normalized_cif_sha256": "a4722d83d15bf9db55d77db6947df9b7e1cd7fb31e44672e3eb793f5af27efe1",
+      "primary_CLscore": 0.4548625630885363,
+      "PU_score": 0.00015384140096669742,
+      "domain_distance": 0.2821296134155248,
+      "out_of_domain": false
+    },
+    {
+      "name": "qmof-f936989",
+      "cif_sha256": "6a5cd69c4fa63a2e9cc6b7c8ce28760c6314227089ee0269db6a575f2e3fa414",
+      "normalized_cif_sha256": "6a5cd69c4fa63a2e9cc6b7c8ce28760c6314227089ee0269db6a575f2e3fa414",
+      "primary_CLscore": 0.5753545223176479,
+      "PU_score": 0.9771088429226712,
+      "domain_distance": 0.2835529917901211,
+      "out_of_domain": false
+    }
+  ]
+}

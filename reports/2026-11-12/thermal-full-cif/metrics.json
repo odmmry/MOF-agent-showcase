@@ -1,0 +1,76 @@
+{
+  "protocol": {
+    "scope": "Post-result full-CIF pipeline audit of the fixed 626/592 thermal test, not a new blind holdout",
+    "fitting": "none",
+    "input_selection": "all fixed test IDs, exact ASR archive basename; no replacements",
+    "source": "https://zenodo.org/records/3528250",
+    "license": "CC-BY-4.0",
+    "archive_sha256": "9a15ac96a3c13deba532b0be2d1b9d528580578b6e33f516a8b824e1bf5e2340",
+    "test_csv_sha256": "4c96db456d64e0b51326569875435cda5ab1e2db5b50e20bb5a8a5ea189344be",
+    "selection_sha256": "e8519a2cc9494234906b1d49d35ac75c5b6538dff2813909cff1001756ac4c54",
+    "runtime_assets_sha256": "7ba101af32f2cac152affaed7ed554e7966d88a204fe4ccdaa59ee3dbd09fedd",
+    "enhancement_metadata_sha256": "70d188adcb3252b739415e080008f94d031cf67c68e1ba510a14e89b73a1c58b",
+    "program_sha256": "df7f577974efd4a5e7f3f95b625a39b17776ebfc6523237b327d4bc43a24f035",
+    "thermal_program_sha256": "610e2c9c1d0a421afe33c02935d1f12d5f5ea67cb93bbe9f4cabf00a962b3783",
+    "count": 626,
+    "primary_count": 592,
+    "limits": [
+      "Published test identities already observed; no test-based retuning",
+      "Exact ASR ID does not prove identity of original experimental sample/activation conditions",
+      "Failed structures remain in coverage denominator; scored metrics are conditional on successful descriptors",
+      "Existing DOI/topology overlap and interval calibration limitations remain"
+    ]
+  },
+  "results": {
+    "official_test": {
+      "drawn": 626,
+      "scored": 611,
+      "coverage": 0.9760383386581469,
+      "legacy": {
+        "MAE_C": 46.86644986538189,
+        "RMSE_C": 66.84186826698564,
+        "published_descriptor_same_subset_MAE_C": 45.579260473997685
+      },
+      "selected": {
+        "MAE_C": 43.706736622608496,
+        "RMSE_C": 61.21874667413906,
+        "published_descriptor_same_subset_MAE_C": 42.79122308127905
+      },
+      "out_of_domain": 43,
+      "warnings": 252,
+      "paired_structure_MAE_reduction_C": {
+        "mean": 3.1597132427733947,
+        "CI95": [
+          1.884621455852405,
+          4.564584178029881
+        ],
+        "caveat": "Per-structure bootstrap, not DOI/topology-independent"
+      }
+    },
+    "primary_test": {
+      "drawn": 592,
+      "scored": 577,
+      "coverage": 0.9746621621621622,
+      "legacy": {
+        "MAE_C": 48.729287133500094,
+        "RMSE_C": 68.54310289071005,
+        "published_descriptor_same_subset_MAE_C": 47.536702893142305
+      },
+      "selected": {
+        "MAE_C": 45.42977652313877,
+        "RMSE_C": 62.7694410071581,
+        "published_descriptor_same_subset_MAE_C": 44.549849101408256
+      },
+      "out_of_domain": 43,
+      "warnings": 240,
+      "paired_structure_MAE_reduction_C": {
+        "mean": 3.2995106103613208,
+        "CI95": [
+          1.917013111859459,
+          4.656135806574301
+        ],
+        "caveat": "Per-structure bootstrap, not DOI/topology-independent"
+      }
+    }
+  }
+}

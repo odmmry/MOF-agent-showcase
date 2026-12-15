@@ -1,0 +1,164 @@
+{
+  "scope": "Public pre-DFT or author-generated CIF source ranking across held-out hypothetical providers; not experimental synthesis success",
+  "coverage": {
+    "drawn": 1237,
+    "scored": 1230,
+    "P_drawn": 766,
+    "U_drawn": 471,
+    "P_scored": 759,
+    "U_scored": 471
+  },
+  "metrics": {
+    "catboost_graph_plus_legacy": {
+      "source_ROC_AUC": 0.9859967719286469,
+      "source_average_precision": 0.9915234004590326,
+      "P_recall": 0.9894598155467721,
+      "U_selection_rate": 0.27176220806794055,
+      "P_recall_all_drawn_including_abstentions": 0.9804177545691906,
+      "U_selection_rate_all_drawn": 0.27176220806794055,
+      "P_scored": 759,
+      "U_scored": 471,
+      "threshold": 0.034675843103350014,
+      "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+    },
+    "catboost_graph_only": {
+      "source_ROC_AUC": 0.9853953548221064,
+      "source_average_precision": 0.9914221198705591,
+      "P_recall": 0.9907773386034255,
+      "U_selection_rate": 0.28450106157112526,
+      "P_recall_all_drawn_including_abstentions": 0.9817232375979112,
+      "U_selection_rate_all_drawn": 0.28450106157112526,
+      "P_scored": 759,
+      "U_scored": 471,
+      "threshold": 0.024248610881336796,
+      "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+    },
+    "catboost_composition_density": {
+      "source_ROC_AUC": 0.8126739564014557,
+      "source_average_precision": 0.868925170898127,
+      "P_recall": 0.9380764163372859,
+      "U_selection_rate": 0.6178343949044586,
+      "P_recall_all_drawn_including_abstentions": 0.9295039164490861,
+      "U_selection_rate_all_drawn": 0.6178343949044586,
+      "P_scored": 759,
+      "U_scored": 471,
+      "threshold": 0.2893867326902002,
+      "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+    },
+    "logistic_full": {
+      "source_ROC_AUC": 0.9291614567161507,
+      "source_average_precision": 0.947339956196832,
+      "P_recall": 0.9907773386034255,
+      "U_selection_rate": 0.6518046709129511,
+      "P_recall_all_drawn_including_abstentions": 0.9817232375979112,
+      "U_selection_rate_all_drawn": 0.6518046709129511,
+      "P_scored": 759,
+      "U_scored": 471,
+      "threshold": 0.013694366295299168,
+      "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+    },
+    "fixed_DFT_reference": {
+      "source_ROC_AUC": 0.9800063778186181,
+      "source_average_precision": 0.9829123851784247,
+      "P_recall": 0.8722002635046113,
+      "U_selection_rate": 0.014861995753715499,
+      "P_recall_all_drawn_including_abstentions": 0.8642297650130548,
+      "U_selection_rate_all_drawn": 0.014861995753715499,
+      "P_scored": 759,
+      "U_scored": 471,
+      "threshold": 0.9999999998189456,
+      "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+    },
+    "fixed_V4_reference": {
+      "source_ROC_AUC": 0.8692015698385126,
+      "source_average_precision": 0.9064250976445283,
+      "P_recall": 0.5849802371541502,
+      "U_selection_rate": 0.06794055201698514,
+      "P_recall_all_drawn_including_abstentions": 0.5796344647519582,
+      "U_selection_rate_all_drawn": 0.06794055201698514,
+      "P_scored": 759,
+      "U_scored": 471,
+      "threshold": 0.999996601395161,
+      "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+    },
+    "original_CLscore": {
+      "source_ROC_AUC": 0.8958205707028748,
+      "source_average_precision": 0.9200756383678175,
+      "P_recall": 0.1673254281949934,
+      "U_selection_rate": 0.006369426751592357,
+      "P_recall_all_drawn_including_abstentions": 0.16579634464751958,
+      "U_selection_rate_all_drawn": 0.006369426751592357,
+      "P_scored": 759,
+      "U_scored": 471,
+      "threshold": 0.693716407120228,
+      "semantics": "U is an observed hypothetical-source label, not an experimentally unsynthesizable class"
+    }
+  },
+  "primary_operation": {
+    "P_domain_only_all_drawn": 0.860313315926893,
+    "P_eligible_all_drawn": 0.860313315926893,
+    "P_selected_and_eligible_all_drawn": 0.8524804177545692,
+    "U_domain_only_all_drawn": 0.7070063694267515,
+    "U_eligible_all_drawn": 0.7070063694267515,
+    "U_selected_and_eligible_all_drawn": 0.12526539278131635
+  },
+  "heldout_U_providers": {
+    "ARC-DB7": {
+      "drawn": 301,
+      "scored": 301,
+      "selected_and_eligible_all_drawn": 0.0,
+      "eligible_all_drawn": 0.7674418604651163
+    },
+    "ARC-DB15": {
+      "drawn": 170,
+      "scored": 170,
+      "selected_and_eligible_all_drawn": 0.34705882352941175,
+      "eligible_all_drawn": 0.6
+    }
+  },
+  "paired_group_AUC_difference": {
+    "fixed_DFT_reference": {
+      "groups": 479,
+      "valid": 2000,
+      "CI95": [
+        2.0878895520193298e-05,
+        0.0157993776274052
+      ]
+    },
+    "fixed_V4_reference": {
+      "groups": 479,
+      "valid": 2000,
+      "CI95": [
+        0.07912556270114735,
+        0.14722954071250172
+      ]
+    }
+  },
+  "runtime_qualified": false,
+  "tuning": "None: fixed primary, weights, validation cutoffs, input policy and domain",
+  "limits": [
+    "P/U are source classes; U is not laboratory failure",
+    "Source may contain force-field optimization and charge preprocessing; no claim of untreated experimental geometry",
+    "P publication DOIs/individual linker and topology annotations are incomplete; no full DOI/scaffold independence claim",
+    "Provider independence applies to the new head for DB7/DB15; broad pretraining overlap cannot be ruled out",
+    "Coarse formula/group exclusions are conservative and may reduce development size; unavailable raw files stay visible",
+    "Single fresh study cannot prove all possible generators or true synthesis conditions",
+    "No expert review, rule/retrieval decision gain or complete Agent/thermal deployment proof from this study"
+  ],
+  "statistical_gates": {
+    "enough_P": true,
+    "enough_U": true,
+    "enough_groups": true,
+    "P_eligible_coverage": true,
+    "U_eligible_coverage": false,
+    "P_selected_eligible": true,
+    "U_selected_eligible": true,
+    "AUC_gain_DFT": true,
+    "AUC_gain_V4": true,
+    "ARC-DB7_enough_scored": true,
+    "ARC-DB7_U_budget": true,
+    "ARC-DB15_enough_scored": true,
+    "ARC-DB15_U_budget": false
+  },
+  "statistical_passed": false
+}

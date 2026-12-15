@@ -1,0 +1,11 @@
+{
+  "resources_sha256": {
+    "request.json": "913c8e59eab49153f3caf695e71c45f9d26e3cc571d1e45ff2450443d39a6ae8",
+    "models.json": "a3523cf8dc2d4ecfdff5f0a4cfa51b0f5b60b02fc378fae9d66f14479543dd2a",
+    "domain.npz": "b8e8a99b632436e2c7ca98cfde807197fb448b316b9383e703c1f0a74665ded6",
+    "frozen_fit.json": "ded07f199b390af497f47e4a53a10bde0f647caf94ec8a1da39997cdff670eb1",
+    "catboost_graph_plus_legacy.cbm": "4db4dfd103b15e57b52d4ab6ea2afcdd91148f1615ec94e284d830c67c068db6",
+    "catboost_graph_only.cbm": "b3522f71951b291a62d08ab035a48be2614018a6d98b6d46030cc582069a9de6",
+    "catboost_composition_density.cbm": "4248b0fdf3e35666c83cd165e6105c5928e5b6eecacc578e684ab82019ec6be8"
+  }
+}

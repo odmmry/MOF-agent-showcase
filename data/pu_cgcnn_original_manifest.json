@@ -1,0 +1,509 @@
+{
+  "schema_version": 1,
+  "repository": "https://github.com/kaist-amsg/Synthesizability-PU-CGCNN",
+  "revision": "615dbdba1c3b7a02fd42484aa962061c31155bfd",
+  "paper_doi": "10.1021/jacs.0c07384",
+  "domain": "inorganic crystals; MOF predictive applicability not validated",
+  "resources": [
+    {
+      "path": "trained_models/checkpoint_bag_1.pth.tar",
+      "git_blob_sha1": "3b643807c653862c0f3120c879887fe1699a25a0",
+      "size": 1780396
+    },
+    {
+      "path": "trained_models/checkpoint_bag_10.pth.tar",
+      "git_blob_sha1": "ce196129c617b66f01f33826a11eba49d80d63a6",
+      "size": 1780395
+    },
+    {
+      "path": "trained_models/checkpoint_bag_100.pth.tar",
+      "git_blob_sha1": "1b847f7abbe9b648c12b8f64ef3a950bbb25df71",
+      "size": 1781634
+    },
+    {
+      "path": "trained_models/checkpoint_bag_11.pth.tar",
+      "git_blob_sha1": "7649d9c676322cfe161afb536d8452a462eacb37",
+      "size": 1781587
+    },
+    {
+      "path": "trained_models/checkpoint_bag_12.pth.tar",
+      "git_blob_sha1": "29cf1fda92da362dd1d219d017edf82c4ccd7332",
+      "size": 1781590
+    },
+    {
+      "path": "trained_models/checkpoint_bag_13.pth.tar",
+      "git_blob_sha1": "b2cb706c25e1c06458739c76cb17aae00da44576",
+      "size": 1781589
+    },
+    {
+      "path": "trained_models/checkpoint_bag_14.pth.tar",
+      "git_blob_sha1": "546df7a843752f0aa0944584512557c0a4f59c47",
+      "size": 1781589
+    },
+    {
+      "path": "trained_models/checkpoint_bag_15.pth.tar",
+      "git_blob_sha1": "b2e4625343b0bfbcfb786eb65ae8aa98e44c1e4b",
+      "size": 1781588
+    },
+    {
+      "path": "trained_models/checkpoint_bag_16.pth.tar",
+      "git_blob_sha1": "e508b0e08162c19c93b0ed50a7075109eac0467b",
+      "size": 1781588
+    },
+    {
+      "path": "trained_models/checkpoint_bag_17.pth.tar",
+      "git_blob_sha1": "a4083abb87757d825d922b72672338f80e366163",
+      "size": 1781590
+    },
+    {
+      "path": "trained_models/checkpoint_bag_18.pth.tar",
+      "git_blob_sha1": "217a05ec304b08483fd6f78a0c4a1563a3c793d7",
+      "size": 1781589
+    },
+    {
+      "path": "trained_models/checkpoint_bag_19.pth.tar",
+      "git_blob_sha1": "b5c5267be65b727defcd81d9434e4766be7790e3",
+      "size": 1781588
+    },
+    {
+      "path": "trained_models/checkpoint_bag_2.pth.tar",
+      "git_blob_sha1": "97456e50cda4ed62c32cbf8dceb7880a14374d2d",
+      "size": 1780394
+    },
+    {
+      "path": "trained_models/checkpoint_bag_20.pth.tar",
+      "git_blob_sha1": "67abde87613d8c70177eea323e562ef7e5e3d2d1",
+      "size": 1781588
+    },
+    {
+      "path": "trained_models/checkpoint_bag_21.pth.tar",
+      "git_blob_sha1": "a4deb029d3b40a4d02e7db255cfcc1401a773f5a",
+      "size": 1781589
+    },
+    {
+      "path": "trained_models/checkpoint_bag_22.pth.tar",
+      "git_blob_sha1": "65873f6ca895b6acb58bf1ab7aecbcc1a7cdd5df",
+      "size": 1781588
+    },
+    {
+      "path": "trained_models/checkpoint_bag_23.pth.tar",
+      "git_blob_sha1": "a4e473de6223081045910ad89ee2deac30f621f5",
+      "size": 1781591
+    },
+    {
+      "path": "trained_models/checkpoint_bag_24.pth.tar",
+      "git_blob_sha1": "4a17237632cd0908c6ff8d483322c321c8c3e90f",
+      "size": 1781589
+    },
+    {
+      "path": "trained_models/checkpoint_bag_25.pth.tar",
+      "git_blob_sha1": "3403c60cf6dde403147cce4279add5225c2188c9",
+      "size": 1781589
+    },
+    {
+      "path": "trained_models/checkpoint_bag_26.pth.tar",
+      "git_blob_sha1": "77d12252d6d20ebc99620bf620a03afa155feffe",
+      "size": 1781589
+    },
+    {
+      "path": "trained_models/checkpoint_bag_27.pth.tar",
+      "git_blob_sha1": "af1ac0325016ea30071bdda26a81b36f965b16f2",
+      "size": 1781589
+    },
+    {
+      "path": "trained_models/checkpoint_bag_28.pth.tar",
+      "git_blob_sha1": "912724675a1ec47aff62c4a613f462a6d86b725d",
+      "size": 1781589
+    },
+    {
+      "path": "trained_models/checkpoint_bag_29.pth.tar",
+      "git_blob_sha1": "965fd5ff3d11a49e198650faeb25eaff0938ba78",
+      "size": 1781589
+    },
+    {
+      "path": "trained_models/checkpoint_bag_3.pth.tar",
+      "git_blob_sha1": "d41117d17b10c3e5cd7bdbc29fa9e2ed851748a5",
+      "size": 1780395
+    },
+    {
+      "path": "trained_models/checkpoint_bag_30.pth.tar",
+      "git_blob_sha1": "6299b52f5bd5e406f55aa886ea0f6b63eb8b37ba",
+      "size": 1781590
+    },
+    {
+      "path": "trained_models/checkpoint_bag_31.pth.tar",
+      "git_blob_sha1": "3a97e413bf7ba75b8026f4c04a7999bc3be2ce02",
+      "size": 1781589
+    },
+    {
+      "path": "trained_models/checkpoint_bag_32.pth.tar",
+      "git_blob_sha1": "938ed92bccad0bdce31eb77934b1a3536eddcb4e",
+      "size": 1781591
+    },
+    {
+      "path": "trained_models/checkpoint_bag_33.pth.tar",
+      "git_blob_sha1": "e1d628e52b5cda7f6ac3cf8aca22945f632fecde",
+      "size": 1781591
+    },
+    {
+      "path": "trained_models/checkpoint_bag_34.pth.tar",
+      "git_blob_sha1": "98f6450f1bdd2b55e5bd57d760a5950cc9bc7afd",
+      "size": 1781588
+    },
+    {
+      "path": "trained_models/checkpoint_bag_35.pth.tar",
+      "git_blob_sha1": "6cc178b4ec61c6a502441ff9a88d30c6554dee02",
+      "size": 1781589
+    },
+    {
+      "path": "trained_models/checkpoint_bag_36.pth.tar",
+      "git_blob_sha1": "08493a3dcbe7c197e5d6b01beb163749e78cee24",
+      "size": 1781589
+    },
+    {
+      "path": "trained_models/checkpoint_bag_37.pth.tar",
+      "git_blob_sha1": "53d721e6188adb7fea9188d2d2734f1ff499da92",
+      "size": 1781589
+    },
+    {
+      "path": "trained_models/checkpoint_bag_38.pth.tar",
+      "git_blob_sha1": "bfde06be525d6b66cb170ce56ff2ccc54908ef1b",
+      "size": 1781592
+    },
+    {
+      "path": "trained_models/checkpoint_bag_39.pth.tar",
+      "git_blob_sha1": "2db49637845fa309595cfa88891f7ef15ddac960",
+      "size": 1781589
+    },
+    {
+      "path": "trained_models/checkpoint_bag_4.pth.tar",
+      "git_blob_sha1": "c1a8fc05683a7ecb03344cd37994bd05fc9e1c59",
+      "size": 1780395
+    },
+    {
+      "path": "trained_models/checkpoint_bag_40.pth.tar",
+      "git_blob_sha1": "f06398782d1bb8ccb4c356506ce176463237e91a",
+      "size": 1781587
+    },
+    {
+      "path": "trained_models/checkpoint_bag_41.pth.tar",
+      "git_blob_sha1": "ae9cc4ce7f7dcb5e664f25cef42f41da241dc131",
+      "size": 1781614
+    },
+    {
+      "path": "trained_models/checkpoint_bag_42.pth.tar",
+      "git_blob_sha1": "d0346ef0da2a2c396bc7b2dd68497b507c831006",
+      "size": 1781633
+    },
+    {
+      "path": "trained_models/checkpoint_bag_43.pth.tar",
+      "git_blob_sha1": "a693bc2d594ef5a9fc5b3049f17a9896f467da7f",
+      "size": 1781632
+    },
+    {
+      "path": "trained_models/checkpoint_bag_44.pth.tar",
+      "git_blob_sha1": "df0beb47c0c80a0c191e992df0321daf5d6f2db9",
+      "size": 1781635
+    },
+    {
+      "path": "trained_models/checkpoint_bag_45.pth.tar",
+      "git_blob_sha1": "8b97c8f21fcc29dab96a70d05bab11b3eb54c958",
+      "size": 1781634
+    },
+    {
+      "path": "trained_models/checkpoint_bag_46.pth.tar",
+      "git_blob_sha1": "87b10323ff391b5b2798e9d28b9f525acb32062e",
+      "size": 1781635
+    },
+    {
+      "path": "trained_models/checkpoint_bag_47.pth.tar",
+      "git_blob_sha1": "cbb1570e7de3e8a63042a92a2c2ba7bfa5ceadfa",
+      "size": 1781635
+    },
+    {
+      "path": "trained_models/checkpoint_bag_48.pth.tar",
+      "git_blob_sha1": "42e8b4476e00da8cea2494990e5a827495b01e81",
+      "size": 1781636
+    },
+    {
+      "path": "trained_models/checkpoint_bag_49.pth.tar",
+      "git_blob_sha1": "06cc3981a0d723ea1025c8f84b3abf0db759f135",
+      "size": 1781635
+    },
+    {
+      "path": "trained_models/checkpoint_bag_5.pth.tar",
+      "git_blob_sha1": "c8aa4ad126855ae27386dda2d5cb2c00f8fd5f15",
+      "size": 1780396
+    },
+    {
+      "path": "trained_models/checkpoint_bag_50.pth.tar",
+      "git_blob_sha1": "30ba44e6ccf106104084b1e7c8217e05da48b711",
+      "size": 1781632
+    },
+    {
+      "path": "trained_models/checkpoint_bag_51.pth.tar",
+      "git_blob_sha1": "487dd32a42135cdb74386041f1faa5cdd4512b8c",
+      "size": 1781633
+    },
+    {
+      "path": "trained_models/checkpoint_bag_52.pth.tar",
+      "git_blob_sha1": "8b90878761ff5a77cafe565a01f9d108404a70b0",
+      "size": 1781634
+    },
+    {
+      "path": "trained_models/checkpoint_bag_53.pth.tar",
+      "git_blob_sha1": "20edfbb9bfad1b3b61d57b7367827491706b001b",
+      "size": 1781614
+    },
+    {
+      "path": "trained_models/checkpoint_bag_54.pth.tar",
+      "git_blob_sha1": "dece155420033488b68252ac6d2da94e52e71e84",
+      "size": 1781633
+    },
+    {
+      "path": "trained_models/checkpoint_bag_55.pth.tar",
+      "git_blob_sha1": "3473ed5a3106350e0d92958948340fcac4869bca",
+      "size": 1781615
+    },
+    {
+      "path": "trained_models/checkpoint_bag_56.pth.tar",
+      "git_blob_sha1": "ca02dca13ed7156b0d276bed9a85a436543fdec8",
+      "size": 1781635
+    },
+    {
+      "path": "trained_models/checkpoint_bag_57.pth.tar",
+      "git_blob_sha1": "7bdcd7529bcc823a71f1abcb9541864574379067",
+      "size": 1781631
+    },
+    {
+      "path": "trained_models/checkpoint_bag_58.pth.tar",
+      "git_blob_sha1": "c05621c7d523cc57422c0e00bad9939444e948ed",
+      "size": 1781635
+    },
+    {
+      "path": "trained_models/checkpoint_bag_59.pth.tar",
+      "git_blob_sha1": "a71c99533970e6155870bbd77e15a71ef3264f99",
+      "size": 1781634
+    },
+    {
+      "path": "trained_models/checkpoint_bag_6.pth.tar",
+      "git_blob_sha1": "533b879dc4439e5e3a90a355cf021e168950e994",
+      "size": 1780395
+    },
+    {
+      "path": "trained_models/checkpoint_bag_60.pth.tar",
+      "git_blob_sha1": "7c7e303a832cafca769610f4688ec77cf059023b",
+      "size": 1781634
+    },
+    {
+      "path": "trained_models/checkpoint_bag_61.pth.tar",
+      "git_blob_sha1": "b841a9125e6cadbf385eca88608ae86100cffdd8",
+      "size": 1781633
+    },
+    {
+      "path": "trained_models/checkpoint_bag_62.pth.tar",
+      "git_blob_sha1": "c689889b1276912cc251c9b26f54939c4877a6e8",
+      "size": 1781633
+    },
+    {
+      "path": "trained_models/checkpoint_bag_63.pth.tar",
+      "git_blob_sha1": "eb546ccbbee61b9c346e281fa58a0f6e15191ef5",
+      "size": 1781633
+    },
+    {
+      "path": "trained_models/checkpoint_bag_64.pth.tar",
+      "git_blob_sha1": "61507dc00b417a94c9cab37c717907a282a33e53",
+      "size": 1781632
+    },
+    {
+      "path": "trained_models/checkpoint_bag_65.pth.tar",
+      "git_blob_sha1": "b73f8d524be65ca4fc110bcf697639059cc3781e",
+      "size": 1781633
+    },
+    {
+      "path": "trained_models/checkpoint_bag_66.pth.tar",
+      "git_blob_sha1": "3fd6b2b335b82fce56bbc42053a9a4ee05351009",
+      "size": 1781633
+    },
+    {
+      "path": "trained_models/checkpoint_bag_67.pth.tar",
+      "git_blob_sha1": "27f835192e223fac67f2f4424132c3b0909e2871",
+      "size": 1781633
+    },
+    {
+      "path": "trained_models/checkpoint_bag_68.pth.tar",
+      "git_blob_sha1": "abec67386fcc56d5339b015350cce2041a1aee85",
+      "size": 1781635
+    },
+    {
+      "path": "trained_models/checkpoint_bag_69.pth.tar",
+      "git_blob_sha1": "0a288427c37a3cee6962e4aedec257a146f54d66",
+      "size": 1781634
+    },
+    {
+      "path": "trained_models/checkpoint_bag_7.pth.tar",
+      "git_blob_sha1": "4f3ec56ea8f3478ea1aa4caf2ab0aac0b0d2e121",
+      "size": 1780396
+    },
+    {
+      "path": "trained_models/checkpoint_bag_70.pth.tar",
+      "git_blob_sha1": "f3f07defbed4ac968d27ea1d91e87b80fe1cd167",
+      "size": 1781634
+    },
+    {
+      "path": "trained_models/checkpoint_bag_71.pth.tar",
+      "git_blob_sha1": "adf0e675f2db06bd6491eb16364681132c7219e4",
+      "size": 1781635
+    },
+    {
+      "path": "trained_models/checkpoint_bag_72.pth.tar",
+      "git_blob_sha1": "6c4e6cbfbf58a08c28e74d1cc2ecd3c8158f837a",
+      "size": 1781635
+    },
+    {
+      "path": "trained_models/checkpoint_bag_73.pth.tar",
+      "git_blob_sha1": "ecf524a054a7d3e647854f60b0f38ccedd1be091",
+      "size": 1781633
+    },
+    {
+      "path": "trained_models/checkpoint_bag_74.pth.tar",
+      "git_blob_sha1": "2837f51d9a3e4cc0690e7616e7d2d028f125a617",
+      "size": 1781632
+    },
+    {
+      "path": "trained_models/checkpoint_bag_75.pth.tar",
+      "git_blob_sha1": "39e0efae9c6270b237b559fade3385a79784ded9",
+      "size": 1781633
+    },
+    {
+      "path": "trained_models/checkpoint_bag_76.pth.tar",
+      "git_blob_sha1": "9a5d780d1f46b0c92dac79d1cc9b7069990b5dd3",
+      "size": 1781632
+    },
+    {
+      "path": "trained_models/checkpoint_bag_77.pth.tar",
+      "git_blob_sha1": "92c0c2179f19de732db2362900ce7806caf44a77",
+      "size": 1781633
+    },
+    {
+      "path": "trained_models/checkpoint_bag_78.pth.tar",
+      "git_blob_sha1": "82388b175760e2772d2ee9bc2138422b8a86f17e",
+      "size": 1781632
+    },
+    {
+      "path": "trained_models/checkpoint_bag_79.pth.tar",
+      "git_blob_sha1": "40491f732eb21fdfc1e15e7b905081ce2c09406b",
+      "size": 1781634
+    },
+    {
+      "path": "trained_models/checkpoint_bag_8.pth.tar",
+      "git_blob_sha1": "5b80d6dcac81f6ba2370db8359728ec8af111bd9",
+      "size": 1780397
+    },
+    {
+      "path": "trained_models/checkpoint_bag_80.pth.tar",
+      "git_blob_sha1": "6fe881ed4c0652e588aacce3db15aa2a4375375c",
+      "size": 1781634
+    },
+    {
+      "path": "trained_models/checkpoint_bag_81.pth.tar",
+      "git_blob_sha1": "009f8ae4e082ce5b424838b8a840362b55a31a97",
+      "size": 1781632
+    },
+    {
+      "path": "trained_models/checkpoint_bag_82.pth.tar",
+      "git_blob_sha1": "bd5a6298966e7646485d188742e0f277118dc07f",
+      "size": 1781634
+    },
+    {
+      "path": "trained_models/checkpoint_bag_83.pth.tar",
+      "git_blob_sha1": "51a390d90cc9c2f357f139d2331882af5d9917b0",
+      "size": 1781634
+    },
+    {
+      "path": "trained_models/checkpoint_bag_84.pth.tar",
+      "git_blob_sha1": "cfd15ea98302e4a7d1986157793b8b70082c9c16",
+      "size": 1781634
+    },
+    {
+      "path": "trained_models/checkpoint_bag_85.pth.tar",
+      "git_blob_sha1": "f83838616248cfa83aca984e01da6bef009c817d",
+      "size": 1781633
+    },
+    {
+      "path": "trained_models/checkpoint_bag_86.pth.tar",
+      "git_blob_sha1": "5d393cb5a08c693a08d46966c208ae8791677626",
+      "size": 1781634
+    },
+    {
+      "path": "trained_models/checkpoint_bag_87.pth.tar",
+      "git_blob_sha1": "34b6dc8315ee453d9bb3affe003909c77d92378e",
+      "size": 1781632
+    },
+    {
+      "path": "trained_models/checkpoint_bag_88.pth.tar",
+      "git_blob_sha1": "cfc1d7f345ade728b036e1e57647f4f79353f84f",
+      "size": 1781636
+    },
+    {
+      "path": "trained_models/checkpoint_bag_89.pth.tar",
+      "git_blob_sha1": "7492a1c8f64621e8d31b8fe5112b04d301d71822",
+      "size": 1781633
+    },
+    {
+      "path": "trained_models/checkpoint_bag_9.pth.tar",
+      "git_blob_sha1": "5b3f964e2077216abb4926d4fa46e3cc86af4b90",
+      "size": 1780396
+    },
+    {
+      "path": "trained_models/checkpoint_bag_90.pth.tar",
+      "git_blob_sha1": "2d0153307b526b0d4e8d970db33cd0f44356b1dd",
+      "size": 1781633
+    },
+    {
+      "path": "trained_models/checkpoint_bag_91.pth.tar",
+      "git_blob_sha1": "5222c297c470eb0347af5f7c0392487cd6646668",
+      "size": 1781633
+    },
+    {
+      "path": "trained_models/checkpoint_bag_92.pth.tar",
+      "git_blob_sha1": "1ffbc490a7551f607704caf10ac12fb95a2b2748",
+      "size": 1781633
+    },
+    {
+      "path": "trained_models/checkpoint_bag_93.pth.tar",
+      "git_blob_sha1": "e37f9ce38eb48e8468acb3ca54f879fac938f83a",
+      "size": 1781632
+    },
+    {
+      "path": "trained_models/checkpoint_bag_94.pth.tar",
+      "git_blob_sha1": "9ca356a04d105468bbf775aa9301aa0c67d8967a",
+      "size": 1781635
+    },
+    {
+      "path": "trained_models/checkpoint_bag_95.pth.tar",
+      "git_blob_sha1": "b14f9fce263d432d83fb5a5faa29c786a7bb1eda",
+      "size": 1781633
+    },
+    {
+      "path": "trained_models/checkpoint_bag_96.pth.tar",
+      "git_blob_sha1": "dd3bba423c453d24312963d42637bd48b19a7aba",
+      "size": 1781633
+    },
+    {
+      "path": "trained_models/checkpoint_bag_97.pth.tar",
+      "git_blob_sha1": "a90470583986c1bccde497e370f8a3e34a8ea173",
+      "size": 1781633
+    },
+    {
+      "path": "trained_models/checkpoint_bag_98.pth.tar",
+      "git_blob_sha1": "b9dfa2281b83497630ac17b38b14cba42a24eaf8",
+      "size": 1781632
+    },
+    {
+      "path": "trained_models/checkpoint_bag_99.pth.tar",
+      "git_blob_sha1": "6faa97598c5748cddeb3b9aae072f67fcb2b4b73",
+      "size": 1781633
+    }
+  ]
+}

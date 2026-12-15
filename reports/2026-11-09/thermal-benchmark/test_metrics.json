@@ -1,0 +1,51 @@
+{
+  "selection_sha256": "e8519a2cc9494234906b1d49d35ac75c5b6538dff2813909cff1001756ac4c54",
+  "results": {
+    "official_test": {
+      "n": 626,
+      "baseline": {
+        "MAE_C": 45.790261115349026,
+        "RMSE_C": 65.59320497546626,
+        "R2": 0.38722403781800907,
+        "coverage": 1.0
+      },
+      "selected": {
+        "MAE_C": 42.88649752960135,
+        "RMSE_C": 60.729940529164274,
+        "R2": 0.47472137455238084,
+        "coverage": 1.0
+      },
+      "MAE_reduction_C": 2.903763585747668,
+      "paired_bootstrap_95pct_CI": [
+        1.7331249320703712,
+        4.080791822764663
+      ],
+      "empirical_interval_coverage": 0.9057507987220448
+    },
+    "primary_test": {
+      "n": 592,
+      "baseline": {
+        "MAE_C": 47.710224571367505,
+        "RMSE_C": 67.25933684849642,
+        "R2": 0.3496521957151646,
+        "coverage": 1.0
+      },
+      "selected": {
+        "MAE_C": 44.60603561213094,
+        "RMSE_C": 62.26321246221793,
+        "R2": 0.44268136487692233,
+        "coverage": 1.0
+      },
+      "MAE_reduction_C": 3.1041889592365677,
+      "paired_bootstrap_95pct_CI": [
+        1.8413063679542625,
+        4.346533404202807
+      ],
+      "empirical_interval_coverage": 0.9003378378378378
+    }
+  },
+  "calibration_n": 142,
+  "interval_radius_C": 101.56856288432624,
+  "interval_caveat": "Empirical interval; ANN early stopping used original validation, so no independence guarantee for ANN blends",
+  "test_script_sha256": "b886f8a69b622c9034894f2bb7fa037a77986aa6320b4549e304a020529640f1"
+}

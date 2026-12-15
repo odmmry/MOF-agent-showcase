@@ -1,0 +1,685 @@
+{
+  "source_assessment_sha256": "5e2bfe1b5beb982aeafaf9bfb399e019994f6e0e5e65f136ee2d146de017d1aa",
+  "candidates": [
+    {
+      "id": "c0002",
+      "display_name": "mil53fe_asymmetric",
+      "priority": {
+        "grade": "C",
+        "label": "存在风险或缺失信息，需优先核查",
+        "issues": [
+          "synth 工具报告警告"
+        ],
+        "meaning": "Experimental review priority, not a synthesis-success classification",
+        "target_temperature_C": 250.0,
+        "temperature_target": {
+          "relation": "interval_at_or_above",
+          "domain": "inside"
+        },
+        "ranking_basis": {
+          "synthesis": "stable_CLscore",
+          "thermal": "interval_lower_bound",
+          "peer_ids": [
+            "c0002",
+            "c0003"
+          ],
+          "reason": "Common predictor and scale within grade/issue-count peers; no mixed-model score comparison",
+          "caveat": "P/U source ranking and legacy cross-domain scores do not rank proven experimental synthesizability"
+        },
+        "rank": 1
+      },
+      "structure": {
+        "status": "success",
+        "ordered": true,
+        "has_atomic_overlap": false,
+        "metals": [
+          "Fe"
+        ],
+        "has_carbon": true,
+        "warnings": [],
+        "overlap_check": "completed"
+      },
+      "metadata_conflicts": false,
+      "structure_checks": {
+        "status": "success",
+        "findings": false
+      },
+      "synth": {
+        "status": "success",
+        "CLscore": 0.5051227151975035,
+        "warnings": [
+          "Tool warning present"
+        ],
+        "model_revision": "242a68b1137e1026da0f28843df5c8c25bf59ada",
+        "bag": 100,
+        "training_domain": "inorganic_crystals",
+        "graph_policy": "stable-v1"
+      },
+      "thermal": {
+        "status": "success",
+        "thermal_stability_C": 353.88142025189717,
+        "warnings": [],
+        "applicability_domain": {
+          "method": "fifth-neighbor RMS distance in standardized training features",
+          "distance": 0.15300442139674006,
+          "training_leave_one_out_95pct": 0.9385903165935501,
+          "out_of_domain": false,
+          "caveat": "Heuristic applicability flag, not calibrated prediction confidence"
+        },
+        "uncertainty": {
+          "empirical_interval_C": [
+            252.31285736757093,
+            455.4499831362234
+          ],
+          "nominal_coverage": 0.9,
+          "calibration_n": 142,
+          "caveat": "Empirical interval; ANN early stopping used original validation, so no independence guarantee for ANN blends"
+        },
+        "geometry_random_policy": {
+          "name": "platform-native",
+          "experimental": false
+        },
+        "model_revision": "242a68b1137e1026da0f28843df5c8c25bf59ada",
+        "model": "legacy-ann+catboost-v1",
+        "enhancement_provenance": {
+          "artifact_sha256": "9e015afef793fceaf2cd2e3ff8c0190e110fe20d872d2f980bb16301ddc36234",
+          "protocol_sha256": "5ce0235dc9f2eec0bf6d922b76ba5d25b4d0158b313f366d4b2848fdcae5beee",
+          "selection_sha256": "e8519a2cc9494234906b1d49d35ac75c5b6538dff2813909cff1001756ac4c54"
+        }
+      },
+      "rules": [
+        {
+          "id": "literature.activation-separate",
+          "topic": "synthesis",
+          "judgment": "draft"
+        }
+      ],
+      "retrieved_cases": [
+        {
+          "id": "thermal.DONNAW_clean",
+          "record": {
+            "topic": "thermal",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {}
+        },
+        {
+          "id": "thermal.SETRAM_clean",
+          "record": {
+            "topic": "thermal",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {}
+        },
+        {
+          "id": "thermal.SETQEP_clean",
+          "record": {
+            "topic": "thermal",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {}
+        },
+        {
+          "id": "thermal.SETQAL_clean",
+          "record": {
+            "topic": "thermal",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {}
+        },
+        {
+          "id": "thermal.SETQIT_clean",
+          "record": {
+            "topic": "thermal",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {}
+        }
+      ]
+    },
+    {
+      "id": "c0003",
+      "display_name": "mof-5_cellopt",
+      "priority": {
+        "grade": "C",
+        "label": "存在风险或缺失信息，需优先核查",
+        "issues": [
+          "synth 工具报告警告"
+        ],
+        "meaning": "Experimental review priority, not a synthesis-success classification",
+        "target_temperature_C": 250.0,
+        "temperature_target": {
+          "relation": "interval_at_or_above",
+          "domain": "inside"
+        },
+        "ranking_basis": {
+          "synthesis": "stable_CLscore",
+          "thermal": "interval_lower_bound",
+          "peer_ids": [
+            "c0002",
+            "c0003"
+          ],
+          "reason": "Common predictor and scale within grade/issue-count peers; no mixed-model score comparison",
+          "caveat": "P/U source ranking and legacy cross-domain scores do not rank proven experimental synthesizability"
+        },
+        "rank": 2
+      },
+      "structure": {
+        "status": "success",
+        "ordered": true,
+        "has_atomic_overlap": false,
+        "metals": [
+          "Zn"
+        ],
+        "has_carbon": true,
+        "warnings": [],
+        "overlap_check": "completed"
+      },
+      "metadata_conflicts": false,
+      "structure_checks": {
+        "status": "success",
+        "findings": false
+      },
+      "synth": {
+        "status": "success",
+        "CLscore": 0.4926754692196846,
+        "warnings": [
+          "Tool warning present"
+        ],
+        "model_revision": "242a68b1137e1026da0f28843df5c8c25bf59ada",
+        "bag": 100,
+        "training_domain": "inorganic_crystals",
+        "graph_policy": "stable-v1"
+      },
+      "thermal": {
+        "status": "success",
+        "thermal_stability_C": 364.1450331816045,
+        "warnings": [],
+        "applicability_domain": {
+          "method": "fifth-neighbor RMS distance in standardized training features",
+          "distance": 0.43509297938368663,
+          "training_leave_one_out_95pct": 0.9385903165935501,
+          "out_of_domain": false,
+          "caveat": "Heuristic applicability flag, not calibrated prediction confidence"
+        },
+        "uncertainty": {
+          "empirical_interval_C": [
+            262.57647029727826,
+            465.71359606593074
+          ],
+          "nominal_coverage": 0.9,
+          "calibration_n": 142,
+          "caveat": "Empirical interval; ANN early stopping used original validation, so no independence guarantee for ANN blends"
+        },
+        "geometry_random_policy": {
+          "name": "platform-native",
+          "experimental": false
+        },
+        "model_revision": "242a68b1137e1026da0f28843df5c8c25bf59ada",
+        "model": "legacy-ann+catboost-v1",
+        "enhancement_provenance": {
+          "artifact_sha256": "9e015afef793fceaf2cd2e3ff8c0190e110fe20d872d2f980bb16301ddc36234",
+          "protocol_sha256": "5ce0235dc9f2eec0bf6d922b76ba5d25b4d0158b313f366d4b2848fdcae5beee",
+          "selection_sha256": "e8519a2cc9494234906b1d49d35ac75c5b6538dff2813909cff1001756ac4c54"
+        }
+      },
+      "rules": [
+        {
+          "id": "literature.activation-separate",
+          "topic": "synthesis",
+          "judgment": "draft"
+        }
+      ],
+      "retrieved_cases": [
+        {
+          "id": "thermal.FAHPOV_clean",
+          "record": {
+            "topic": "thermal",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {}
+        },
+        {
+          "id": "thermal.HIFTOG01_clean",
+          "record": {
+            "topic": "thermal",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {}
+        },
+        {
+          "id": "thermal.PEVQIS_clean_h",
+          "record": {
+            "topic": "thermal",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {}
+        },
+        {
+          "id": "thermal.LIKDOA_clean",
+          "record": {
+            "topic": "thermal",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {}
+        },
+        {
+          "id": "thermal.NAHNES_clean",
+          "record": {
+            "topic": "thermal",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {}
+        },
+        {
+          "id": "literature.zif8.park2006",
+          "record": {
+            "topic": "synthesis",
+            "synthesis_outcome": "success",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {
+            "exact_cif_hash": false,
+            "missing_case_metals": [],
+            "condition_comparison": null
+          }
+        },
+        {
+          "id": "literature.zn_bdc.conditions.xing2019",
+          "record": {
+            "topic": "synthesis",
+            "synthesis_outcome": "unknown",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {
+            "exact_cif_hash": false,
+            "missing_case_metals": [],
+            "condition_comparison": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "c0001",
+      "display_name": "zif8",
+      "priority": {
+        "grade": "C",
+        "label": "存在风险或缺失信息，需优先核查",
+        "issues": [
+          "synth 工具报告警告",
+          "thermal 工具报告警告",
+          "温度预测或经验区间下界未达到用户目标，需验证"
+        ],
+        "meaning": "Experimental review priority, not a synthesis-success classification",
+        "target_temperature_C": 250.0,
+        "temperature_target": {
+          "relation": "interval_crosses",
+          "domain": "inside"
+        },
+        "ranking_basis": {
+          "synthesis": "stable_CLscore",
+          "thermal": "interval_lower_bound",
+          "peer_ids": [
+            "c0001"
+          ],
+          "reason": "Common predictor and scale within grade/issue-count peers; no mixed-model score comparison",
+          "caveat": "P/U source ranking and legacy cross-domain scores do not rank proven experimental synthesizability"
+        },
+        "rank": 3
+      },
+      "structure": {
+        "status": "success",
+        "ordered": true,
+        "has_atomic_overlap": false,
+        "metals": [
+          "Zn"
+        ],
+        "has_carbon": true,
+        "warnings": [],
+        "overlap_check": "completed"
+      },
+      "metadata_conflicts": false,
+      "structure_checks": {
+        "status": "success",
+        "findings": false
+      },
+      "synth": {
+        "status": "success",
+        "CLscore": 0.8331090500950813,
+        "warnings": [
+          "Tool warning present"
+        ],
+        "model_revision": "242a68b1137e1026da0f28843df5c8c25bf59ada",
+        "bag": 100,
+        "training_domain": "inorganic_crystals",
+        "graph_policy": "stable-v1"
+      },
+      "thermal": {
+        "status": "success",
+        "thermal_stability_C": 315.39469569518894,
+        "warnings": [
+          "Tool warning present",
+          "Tool warning present"
+        ],
+        "applicability_domain": {
+          "method": "fifth-neighbor RMS distance in standardized training features",
+          "distance": 0.9242437680354341,
+          "training_leave_one_out_95pct": 0.9385903165935501,
+          "out_of_domain": false,
+          "caveat": "Heuristic applicability flag, not calibrated prediction confidence"
+        },
+        "uncertainty": {
+          "empirical_interval_C": [
+            213.8261328108627,
+            416.9632585795152
+          ],
+          "nominal_coverage": 0.9,
+          "calibration_n": 142,
+          "caveat": "Empirical interval; ANN early stopping used original validation, so no independence guarantee for ANN blends"
+        },
+        "geometry_random_policy": {
+          "name": "platform-native",
+          "experimental": false
+        },
+        "model_revision": "242a68b1137e1026da0f28843df5c8c25bf59ada",
+        "model": "legacy-ann+catboost-v1",
+        "enhancement_provenance": {
+          "artifact_sha256": "9e015afef793fceaf2cd2e3ff8c0190e110fe20d872d2f980bb16301ddc36234",
+          "protocol_sha256": "5ce0235dc9f2eec0bf6d922b76ba5d25b4d0158b313f366d4b2848fdcae5beee",
+          "selection_sha256": "e8519a2cc9494234906b1d49d35ac75c5b6538dff2813909cff1001756ac4c54"
+        }
+      },
+      "rules": [
+        {
+          "id": "literature.activation-separate",
+          "topic": "synthesis",
+          "judgment": "draft"
+        }
+      ],
+      "retrieved_cases": [
+        {
+          "id": "thermal.MASZUD_clean",
+          "record": {
+            "topic": "thermal",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {}
+        },
+        {
+          "id": "thermal.RUXKUS_clean",
+          "record": {
+            "topic": "thermal",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {}
+        },
+        {
+          "id": "thermal.DEYJOI_clean",
+          "record": {
+            "topic": "thermal",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {}
+        },
+        {
+          "id": "thermal.HUYJOA_clean",
+          "record": {
+            "topic": "thermal",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {}
+        },
+        {
+          "id": "thermal.XACHOA_clean",
+          "record": {
+            "topic": "thermal",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {}
+        },
+        {
+          "id": "literature.zif8.park2006",
+          "record": {
+            "topic": "synthesis",
+            "synthesis_outcome": "success",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {
+            "exact_cif_hash": false,
+            "missing_case_metals": [],
+            "condition_comparison": null
+          }
+        },
+        {
+          "id": "literature.zn_bdc.conditions.xing2019",
+          "record": {
+            "topic": "synthesis",
+            "synthesis_outcome": "unknown",
+            "expert_review": {
+              "status": "draft"
+            }
+          },
+          "similarity": {
+            "exact_cif_hash": false,
+            "missing_case_metals": [],
+            "condition_comparison": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "c0006",
+      "display_name": "IZIKEJ_clean",
+      "priority": {
+        "grade": "C",
+        "label": "存在风险或缺失信息，需优先核查",
+        "issues": [
+          "MOFChecker 提示配位或孤立分子异常，需核对",
+          "synth 工具报告警告",
+          "thermal 结果缺失或失败",
+          "CIF 解析存在警告"
+        ],
+        "meaning": "Experimental review priority, not a synthesis-success classification",
+        "target_temperature_C": 250.0,
+        "temperature_target": {
+          "relation": "unavailable",
+          "domain": "unknown"
+        },
+        "ranking_basis": {
+          "synthesis": "stable_CLscore",
+          "thermal": "none",
+          "peer_ids": [
+            "c0006"
+          ],
+          "reason": "Common predictor and scale within grade/issue-count peers; no mixed-model score comparison",
+          "caveat": "P/U source ranking and legacy cross-domain scores do not rank proven experimental synthesizability"
+        },
+        "rank": 4
+      },
+      "structure": {
+        "status": "success",
+        "ordered": true,
+        "has_atomic_overlap": false,
+        "metals": [
+          "Fe",
+          "K"
+        ],
+        "has_carbon": true,
+        "warnings": [
+          "Tool warning present"
+        ],
+        "overlap_check": "completed"
+      },
+      "metadata_conflicts": false,
+      "structure_checks": {
+        "status": "success",
+        "findings": true
+      },
+      "synth": {
+        "status": "success",
+        "CLscore": 0.8229005397483706,
+        "warnings": [
+          "Tool warning present",
+          "Tool warning present",
+          "Tool warning present"
+        ],
+        "model_revision": "242a68b1137e1026da0f28843df5c8c25bf59ada",
+        "bag": 100,
+        "training_domain": "inorganic_crystals",
+        "graph_policy": "stable-v1"
+      },
+      "thermal": {
+        "status": "failed",
+        "geometry_random_policy": {
+          "name": "platform-native",
+          "experimental": false
+        },
+        "model_revision": "242a68b1137e1026da0f28843df5c8c25bf59ada"
+      },
+      "rules": [
+        {
+          "id": "literature.thermal-domain",
+          "topic": "thermal",
+          "judgment": "unknown"
+        }
+      ],
+      "retrieved_cases": []
+    },
+    {
+      "id": "c0004",
+      "display_name": "broken",
+      "priority": {
+        "grade": "D",
+        "label": "结构输入未通过基础检查",
+        "issues": [
+          "CIF 无法解析、无序/重叠，或缺少 MOF 基础组成信息"
+        ],
+        "meaning": "Experimental review priority, not a synthesis-success classification",
+        "target_temperature_C": 250.0,
+        "temperature_target": {
+          "relation": "unavailable",
+          "domain": "unknown"
+        },
+        "ranking_basis": {
+          "synthesis": "none",
+          "thermal": "none",
+          "peer_ids": [
+            "c0004",
+            "c0005"
+          ],
+          "reason": "Common predictor and scale within grade/issue-count peers; no mixed-model score comparison",
+          "caveat": "P/U source ranking and legacy cross-domain scores do not rank proven experimental synthesizability"
+        },
+        "rank": 5
+      },
+      "structure": {
+        "status": "failed"
+      },
+      "metadata_conflicts": false,
+      "structure_checks": {
+        "status": "not_run",
+        "findings": false
+      },
+      "synth": {
+        "status": "not_run"
+      },
+      "thermal": {
+        "status": "not_run"
+      },
+      "rules": [
+        {
+          "id": "literature.thermal-domain",
+          "topic": "thermal",
+          "judgment": "unknown"
+        }
+      ],
+      "retrieved_cases": []
+    },
+    {
+      "id": "c0005",
+      "display_name": "missing",
+      "priority": {
+        "grade": "D",
+        "label": "结构输入未通过基础检查",
+        "issues": [
+          "CIF 无法解析、无序/重叠，或缺少 MOF 基础组成信息"
+        ],
+        "meaning": "Experimental review priority, not a synthesis-success classification",
+        "target_temperature_C": 250.0,
+        "temperature_target": {
+          "relation": "unavailable",
+          "domain": "unknown"
+        },
+        "ranking_basis": {
+          "synthesis": "none",
+          "thermal": "none",
+          "peer_ids": [
+            "c0004",
+            "c0005"
+          ],
+          "reason": "Common predictor and scale within grade/issue-count peers; no mixed-model score comparison",
+          "caveat": "P/U source ranking and legacy cross-domain scores do not rank proven experimental synthesizability"
+        },
+        "rank": 6
+      },
+      "structure": {
+        "status": "failed"
+      },
+      "metadata_conflicts": false,
+      "structure_checks": {
+        "status": "not_run",
+        "findings": false
+      },
+      "synth": {
+        "status": "not_run"
+      },
+      "thermal": {
+        "status": "not_run"
+      },
+      "rules": [
+        {
+          "id": "literature.thermal-domain",
+          "topic": "thermal",
+          "judgment": "unknown"
+        }
+      ],
+      "retrieved_cases": []
+    }
+  ]
+}

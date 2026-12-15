@@ -1,0 +1,27 @@
+{
+  "protocol_version": "mof-pu-v1",
+  "task": "reported experimental MOF positive versus hypothetical unlabeled source; not experimental success/failure classification",
+  "primary_metric": "P_vs_U_source_ROC_AUC_on_common_successful_candidates",
+  "selection": "maximum validation source ROC-AUC, then lower model complexity; test once after selection is saved",
+  "secondary_metrics": ["P_vs_U_average_precision", "positive_recall_at_validation_U_selection_budget", "heldout_U_selection_rate", "coverage"],
+  "unlabeled_selection_budget": 0.1,
+  "seed": 20261109,
+  "baseline": "original 100-checkpoint inorganic PU-CGCNN, no retuning",
+  "features": "pooled-cgcnn-v1; graph atom/bond mean and std, atom/mass density; no IDs, source flags, checker outcomes or target labels",
+  "logistic_C": [0.1, 1.0],
+  "catboost_depths": [4, 6, 8],
+  "catboost_iterations": 600,
+  "catboost_learning_rate": 0.05,
+  "catboost_l2_leaf_reg": 3,
+  "pu_bags": 5,
+  "pu_sampling": "all training P; equally many training U sampled with replacement per bag; contamination remains unknown",
+  "legacy_blend_weights": [0.0, 0.25, 0.5],
+  "bootstrap": "2000 paired resamples of heldout groups; omit one-class resamples and report count",
+  "scope_limits": [
+    "U is not experimental failure; these classification metrics measure observed source labels only",
+    "chemical/CSD groups do not establish topology, linker or DOI independence",
+    "original inorganic checkpoint training overlap with individual MOFs is not fully auditable",
+    "source-specific chemistry/topology may drive performance; report common-metal subgroups",
+    "failure coverage and positive recall including abstentions must accompany common-subset scores"
+  ]
+}

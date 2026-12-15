@@ -1,0 +1,173 @@
+{
+  "development": {
+    "total": {
+      "Anderson": 7,
+      "BoydWoo": 212,
+      "GMOF": 120,
+      "P": 154,
+      "ToBaCCo": 3,
+      "hmof": 473
+    },
+    "old": {
+      "auc": 0.6876264839455025,
+      "selected": {
+        "Anderson": 0,
+        "BoydWoo": 1,
+        "GMOF": 0,
+        "P": 12,
+        "ToBaCCo": 0,
+        "hmof": 18
+      }
+    },
+    "v5": {
+      "auc": 0.9887499004063421,
+      "selected": {
+        "Anderson": 0,
+        "BoydWoo": 0,
+        "GMOF": 0,
+        "P": 145,
+        "ToBaCCo": 0,
+        "hmof": 1
+      }
+    },
+    "distance": {
+      "auc": 0.9946777149231137,
+      "selected": {
+        "Anderson": 0,
+        "BoydWoo": 0,
+        "GMOF": 0,
+        "P": 146,
+        "ToBaCCo": 0,
+        "hmof": 0
+      }
+    },
+    "fusion": {
+      "auc": 0.9915544578121266,
+      "selected": {
+        "Anderson": 0,
+        "BoydWoo": 0,
+        "GMOF": 0,
+        "P": 145,
+        "ToBaCCo": 0,
+        "hmof": 0
+      }
+    }
+  },
+  "historical": {
+    "total": {
+      "ARC-DB15": 170,
+      "ARC-DB7": 301,
+      "P": 759
+    },
+    "old": {
+      "auc": 0.8958205707028748,
+      "selected": {
+        "ARC-DB15": 0,
+        "ARC-DB7": 0,
+        "P": 55
+      }
+    },
+    "v5": {
+      "auc": 0.9859967719286469,
+      "selected": {
+        "ARC-DB15": 42,
+        "ARC-DB7": 0,
+        "P": 726
+      }
+    },
+    "distance": {
+      "auc": 0.9910598647790562,
+      "selected": {
+        "ARC-DB15": 10,
+        "ARC-DB7": 0,
+        "P": 727
+      }
+    },
+    "fusion": {
+      "auc": 0.9898402468327697,
+      "selected": {
+        "ARC-DB15": 13,
+        "ARC-DB7": 0,
+        "P": 728
+      }
+    }
+  },
+  "pilot": {
+    "total": {
+      "ARC-DB0": 48,
+      "ARC-DB5": 48,
+      "P": 15
+    },
+    "old": {
+      "auc": 0.8256944444444445,
+      "selected": {
+        "ARC-DB0": 0,
+        "ARC-DB5": 3,
+        "P": 4
+      }
+    },
+    "v5": {
+      "auc": 1.0,
+      "selected": {
+        "ARC-DB0": 3,
+        "ARC-DB5": 1,
+        "P": 15
+      }
+    },
+    "distance": {
+      "auc": 1.0,
+      "selected": {
+        "ARC-DB0": 0,
+        "ARC-DB5": 1,
+        "P": 15
+      }
+    },
+    "fusion": {
+      "auc": 1.0,
+      "selected": {
+        "ARC-DB0": 0,
+        "ARC-DB5": 1,
+        "P": 15
+      }
+    }
+  },
+  "additional": {
+    "total": {
+      "ARC-DB0": 106,
+      "ARC-DB5": 29,
+      "P": 15
+    },
+    "old": {
+      "auc": 0.851358024691358,
+      "selected": {
+        "ARC-DB0": 0,
+        "ARC-DB5": 0,
+        "P": 4
+      }
+    },
+    "v5": {
+      "auc": 1.0,
+      "selected": {
+        "ARC-DB0": 5,
+        "ARC-DB5": 0,
+        "P": 15
+      }
+    },
+    "distance": {
+      "auc": 1.0,
+      "selected": {
+        "ARC-DB0": 0,
+        "ARC-DB5": 0,
+        "P": 15
+      }
+    },
+    "fusion": {
+      "auc": 1.0,
+      "selected": {
+        "ARC-DB0": 0,
+        "ARC-DB5": 0,
+        "P": 15
+      }
+    }
+  }
+}

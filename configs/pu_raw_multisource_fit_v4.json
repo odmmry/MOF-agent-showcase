@@ -1,0 +1,39 @@
+{
+  "version": "raw-multisource-v4-fixed-fit",
+  "data_protocol_sha256": "398342f36ac5af279f7bc99bb8a6060724932b92d9d56a720fffb5af745755cc",
+  "population_manifest_sha256": "def75407c2165fda4c93b42300faa86a4ea70a480595166ddc629f10dc78fe8f",
+  "development_manifest_sha256": "7d9337469791b53ea036dd4745a1f402308795deb89810d6b9e63b50c0b73623",
+  "holdout_manifest_sha256": "72b8997696c1e36a335acfa1ca010c1d5f6035dc43d22c10c16e9ff13a862f8a",
+  "graph_policy": "stable-v1",
+  "reference_normalization": "wrapped-sorted-p1-v1",
+  "bag": 100,
+  "legacy_feature_decimal_places": 5,
+  "primary": "pooled_graph_plus_legacy",
+  "features": {
+    "pooled_graph_plus_legacy": "268 pooled graph descriptors plus quantized CLscore/ensemble_std",
+    "pooled_graph_only": "Same 268 pooled descriptors, no ensemble-score features",
+    "composition_density_only": "92 atom_mean components and atom_density/mass_density; no distance distributions or ensemble-score features"
+  },
+  "model": {
+    "C": 1.0,
+    "class_weight": "balanced",
+    "max_iter": 2000,
+    "solver": "lbfgs",
+    "random_state": 20261115
+  },
+  "standardization": "Train means/std only; std < 1e-12 set to 1",
+  "domain": {
+    "neighbors": 5,
+    "cutoff_quantile": 0.95,
+    "excluded_unit": "entire connected training group",
+    "metric": "mean standardized RMS distance to five remaining training vectors",
+    "scale": "primary train feature mean/std only"
+  },
+  "validation_U_budget": 0.10,
+  "reference_metadata_sha256": "b9675fa49b1cd93132c44f4e394df97c5cb9f0507a197da0c211c1788cc5cb3e",
+  "legacy_blend_weight": 0.0,
+  "test_policy": "Development-only cache first. Freeze fit, validation cutoffs and group-excluded domain before any holdout inference. No model choice from test, no new seed or post-test tuning.",
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 20261115,
+  "deployment": "Diagnostic until all original data-protocol gates AND separate runtime qualification pass; no changes to default production config"
+}

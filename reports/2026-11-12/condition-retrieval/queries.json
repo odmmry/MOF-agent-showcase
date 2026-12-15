@@ -1,0 +1,5132 @@
+{
+  "baseline": [
+    {
+      "query_id": "actmof.mof321.001",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.004",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.821428571428571,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 1.857142857142857,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.002",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.003",
+        "actmof.mof321.004",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 8.660714285714285,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 2.3571428571428568,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.003",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.011",
+        "actmof.mof321.013"
+      ],
+      "mean_returned_condition_distance": 6.124999999999999,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 1.4285714285714286,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.004",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.642857142857142,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 1.857142857142857,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.005",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 6.428571428571428,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 2.428571428571429,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.006",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 7.9642857142857135,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 1.1428571428571428,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.007",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.892857142857142,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 1.7857142857142856,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.008",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 6.357142857142857,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 2.0000000000000004,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.009",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 7.035714285714285,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 2.2857142857142856,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.010",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.25,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 3.0000000000000004,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.011",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.013"
+      ],
+      "mean_returned_condition_distance": 5.928571428571428,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 2.0714285714285707,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.012",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.7142857142857135,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 2.428571428571429,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.013",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 7.178571428571428,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 1.4285714285714286,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.014",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 7.678571428571428,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 1.4285714285714286,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.015",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 8.964285714285714,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 2.857142857142857,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.016",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.928571428571428,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.571428571428571,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.017",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 6.0,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.571428571428571,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.018",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.4642857142857135,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.142857142857143,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.019",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 8.071428571428571,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 1.8571428571428572,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.020",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 7.464285714285714,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 2.6428571428571423,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.021",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 7.428571428571429,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 1.7857142857142856,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.022",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 4.714285714285714,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 2.714285714285714,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.023",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 6.2142857142857135,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.7857142857142857,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.024",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.928571428571428,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 2.428571428571429,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.025",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.285714285714286,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.7857142857142856,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.026",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.285714285714286,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.35714285714285693,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.027",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.7142857142857135,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.7142857142857143,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.028",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.5,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.2142857142857144,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.029",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.5,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.35714285714285693,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.030",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 6.9642857142857135,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 1.0,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.032",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.714285714285714,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.2857142857142857,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.033",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.785714285714286,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.2857142857142857,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.034",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.464285714285714,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.142857142857143,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.035",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.999999999999999,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 1.142857142857143,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.036",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.142857142857142,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 1.0000000000000004,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.037",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 6.571428571428571,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 1.142857142857143,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.038",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.5,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.4999999999999999,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.039",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 8.214285714285714,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 2.857142857142857,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.040",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 4.857142857142857,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 1.5000000000000004,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.041",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.607142857142857,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 1.142857142857143,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.042",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.0,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 2.2142857142857144,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.043",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 6.892857142857142,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 2.8571428571428568,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.044",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 8.75,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 1.1428571428571428,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.045",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 7.107142857142857,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 1.0,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.046",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.535714285714286,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.49999999999999994,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.047",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.428571428571428,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.42857142857142866,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.048",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 6.642857142857142,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 2.3571428571428568,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.049",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.642857142857142,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.4999999999999997,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.050",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.285714285714286,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.49999999999999994,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.051",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.464285714285714,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.35714285714285726,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.052",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.5,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.4999999999999999,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.053",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.607142857142857,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.857142857142857,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.054",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 6.107142857142857,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 1.1428571428571426,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.055",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.2142857142857135,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.5000000000000001,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.056",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 4.821428571428571,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 1.7857142857142854,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.057",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.9642857142857135,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.7857142857142857,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.058",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 6.357142857142857,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.5000000000000001,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.059",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 6.7142857142857135,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.7857142857142855,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.060",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 4.714285714285714,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.8571428571428574,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.061",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.464285714285714,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.2142857142857141,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.062",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.392857142857143,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.2142857142857141,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.063",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 4.892857142857143,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.2142857142857144,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.064",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.428571428571428,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.5714285714285715,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.065",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.25,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.35714285714285693,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.066",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.25,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.4285714285714287,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.067",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 6.4642857142857135,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.5714285714285716,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.068",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.464285714285714,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.35714285714285693,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.069",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.392857142857143,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.4285714285714287,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.070",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 6.035714285714285,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.5714285714285716,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.071",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.5,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.07142857142857142,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.072",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.5,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.42857142857142855,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.073",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.571428571428571,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.4285714285714285,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.074",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.285714285714286,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.4999999999999998,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.075",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.178571428571429,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.49999999999999994,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.076",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 6.9642857142857135,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 1.2857142857142858,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.077",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 4.785714285714286,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.2142857142857144,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.078",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.714285714285714,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 1.2142857142857146,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.079",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.4642857142857135,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.07142857142857142,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.080",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.5,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.5714285714285713,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.081",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 6.4642857142857135,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.5000000000000001,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.082",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.464285714285714,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.28571428571428553,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.083",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.25,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.3571428571428571,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.084",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.5,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.21428571428571425,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.085",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.392857142857142,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.21428571428571425,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.086",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.142857142857143,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.28571428571428586,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.087",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.9642857142857135,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.7142857142857145,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.088",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 4.928571428571429,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 1.1428571428571426,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.089",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.285714285714286,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 1.4285714285714282,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.090",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.107142857142858,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.49999999999999994,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.091",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.178571428571429,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.28571428571428586,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.092",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.321428571428571,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.7857142857142858,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.093",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.214285714285714,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.6428571428571429,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.094",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.607142857142857,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.5714285714285714,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.095",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.178571428571429,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 1.0714285714285716,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.096",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.002",
+        "actmof.mof321.003",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 4.892857142857142,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.4285714285714284,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-10.r00001",
+      "material_id": "CAU-10",
+      "retrieved_ids": [
+        "actmof.campaign.cau-10.r00002",
+        "actmof.campaign.cau-10.r00003",
+        "actmof.campaign.cau-10.r00004",
+        "actmof.campaign.cau-10.r00007"
+      ],
+      "mean_returned_condition_distance": 0.6321428571428571,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.18571428571428578,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-10.r00002",
+      "material_id": "CAU-10",
+      "retrieved_ids": [
+        "actmof.campaign.cau-10.r00001",
+        "actmof.campaign.cau-10.r00003",
+        "actmof.campaign.cau-10.r00004",
+        "actmof.campaign.cau-10.r00007"
+      ],
+      "mean_returned_condition_distance": 0.65,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.18571428571428578,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-10.r00003",
+      "material_id": "CAU-10",
+      "retrieved_ids": [
+        "actmof.campaign.cau-10.r00001",
+        "actmof.campaign.cau-10.r00002",
+        "actmof.campaign.cau-10.r00004",
+        "actmof.campaign.cau-10.r00007"
+      ],
+      "mean_returned_condition_distance": 0.775,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.028571428571428557,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-10.r00004",
+      "material_id": "CAU-10",
+      "retrieved_ids": [
+        "actmof.campaign.cau-10.r00001",
+        "actmof.campaign.cau-10.r00002",
+        "actmof.campaign.cau-10.r00007",
+        "actmof.campaign.cau-10.r00008"
+      ],
+      "mean_returned_condition_distance": 1.0678571428571428,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.04285714285714286,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-10.r00005",
+      "material_id": "CAU-10",
+      "retrieved_ids": [
+        "actmof.campaign.cau-10.r00001",
+        "actmof.campaign.cau-10.r00002",
+        "actmof.campaign.cau-10.r00004",
+        "actmof.campaign.cau-10.r00007"
+      ],
+      "mean_returned_condition_distance": 0.7535714285714286,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.042857142857142816,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-10.r00006",
+      "material_id": "CAU-10",
+      "retrieved_ids": [
+        "actmof.campaign.cau-10.r00001",
+        "actmof.campaign.cau-10.r00002",
+        "actmof.campaign.cau-10.r00004",
+        "actmof.campaign.cau-10.r00007"
+      ],
+      "mean_returned_condition_distance": 0.7535714285714286,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.028571428571428557,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-10.r00007",
+      "material_id": "CAU-10",
+      "retrieved_ids": [
+        "actmof.campaign.cau-10.r00001",
+        "actmof.campaign.cau-10.r00002",
+        "actmof.campaign.cau-10.r00004",
+        "actmof.campaign.cau-10.r00008"
+      ],
+      "mean_returned_condition_distance": 0.7464285714285714,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.2,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-10.r00008",
+      "material_id": "CAU-10",
+      "retrieved_ids": [
+        "actmof.campaign.cau-10.r00001",
+        "actmof.campaign.cau-10.r00002",
+        "actmof.campaign.cau-10.r00004",
+        "actmof.campaign.cau-10.r00007"
+      ],
+      "mean_returned_condition_distance": 0.7035714285714286,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.1,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-10.r00009",
+      "material_id": "CAU-10",
+      "retrieved_ids": [
+        "actmof.campaign.cau-10.r00001",
+        "actmof.campaign.cau-10.r00002",
+        "actmof.campaign.cau-10.r00004",
+        "actmof.campaign.cau-10.r00007"
+      ],
+      "mean_returned_condition_distance": 0.7392857142857142,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.1,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-10.r00010",
+      "material_id": "CAU-10",
+      "retrieved_ids": [
+        "actmof.campaign.cau-10.r00001",
+        "actmof.campaign.cau-10.r00002",
+        "actmof.campaign.cau-10.r00004",
+        "actmof.campaign.cau-10.r00007"
+      ],
+      "mean_returned_condition_distance": 0.7321428571428571,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.0142857142857143,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-10.r00011",
+      "material_id": "CAU-10",
+      "retrieved_ids": [
+        "actmof.campaign.cau-10.r00001",
+        "actmof.campaign.cau-10.r00002",
+        "actmof.campaign.cau-10.r00004",
+        "actmof.campaign.cau-10.r00007"
+      ],
+      "mean_returned_condition_distance": 0.7535714285714286,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.028571428571428557,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-10.r00012",
+      "material_id": "CAU-10",
+      "retrieved_ids": [
+        "actmof.campaign.cau-10.r00001",
+        "actmof.campaign.cau-10.r00002",
+        "actmof.campaign.cau-10.r00004",
+        "actmof.campaign.cau-10.r00007"
+      ],
+      "mean_returned_condition_distance": 0.725,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.0142857142857143,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-23.r00001",
+      "material_id": "CAU-23",
+      "retrieved_ids": [
+        "actmof.campaign.cau-23.r00002",
+        "actmof.campaign.cau-23.r00003",
+        "actmof.campaign.cau-23.r00009"
+      ],
+      "mean_returned_condition_distance": 0.5571428571428572,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.042857142857142816,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-23.r00002",
+      "material_id": "CAU-23",
+      "retrieved_ids": [
+        "actmof.campaign.cau-23.r00001",
+        "actmof.campaign.cau-23.r00003",
+        "actmof.campaign.cau-23.r00009"
+      ],
+      "mean_returned_condition_distance": 0.5476190476190477,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.18571428571428575,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-23.r00003",
+      "material_id": "CAU-23",
+      "retrieved_ids": [
+        "actmof.campaign.cau-23.r00001",
+        "actmof.campaign.cau-23.r00002",
+        "actmof.campaign.cau-23.r00009"
+      ],
+      "mean_returned_condition_distance": 1.0142857142857142,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.7,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-23.r00004",
+      "material_id": "CAU-23",
+      "retrieved_ids": [
+        "actmof.campaign.cau-23.r00001",
+        "actmof.campaign.cau-23.r00002",
+        "actmof.campaign.cau-23.r00009"
+      ],
+      "mean_returned_condition_distance": 0.35238095238095235,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.042857142857142816,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-23.r00005",
+      "material_id": "CAU-23",
+      "retrieved_ids": [
+        "actmof.campaign.cau-23.r00001",
+        "actmof.campaign.cau-23.r00002",
+        "actmof.campaign.cau-23.r00009"
+      ],
+      "mean_returned_condition_distance": 0.3333333333333333,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.04285714285714286,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-23.r00006",
+      "material_id": "CAU-23",
+      "retrieved_ids": [
+        "actmof.campaign.cau-23.r00001",
+        "actmof.campaign.cau-23.r00002",
+        "actmof.campaign.cau-23.r00009"
+      ],
+      "mean_returned_condition_distance": 0.4095238095238095,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.08571428571428573,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-23.r00007",
+      "material_id": "CAU-23",
+      "retrieved_ids": [
+        "actmof.campaign.cau-23.r00001",
+        "actmof.campaign.cau-23.r00002",
+        "actmof.campaign.cau-23.r00009"
+      ],
+      "mean_returned_condition_distance": 0.5714285714285714,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.2,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-23.r00008",
+      "material_id": "CAU-23",
+      "retrieved_ids": [
+        "actmof.campaign.cau-23.r00001",
+        "actmof.campaign.cau-23.r00002",
+        "actmof.campaign.cau-23.r00009"
+      ],
+      "mean_returned_condition_distance": 0.4571428571428572,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.1,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-23.r00009",
+      "material_id": "CAU-23",
+      "retrieved_ids": [
+        "actmof.campaign.cau-23.r00001",
+        "actmof.campaign.cau-23.r00002"
+      ],
+      "mean_returned_condition_distance": 0.6642857142857143,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.1,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-23.r00010",
+      "material_id": "CAU-23",
+      "retrieved_ids": [
+        "actmof.campaign.cau-23.r00001",
+        "actmof.campaign.cau-23.r00002",
+        "actmof.campaign.cau-23.r00009"
+      ],
+      "mean_returned_condition_distance": 0.4238095238095238,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.09999999999999999,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-23.r00011",
+      "material_id": "CAU-23",
+      "retrieved_ids": [
+        "actmof.campaign.cau-23.r00001",
+        "actmof.campaign.cau-23.r00002",
+        "actmof.campaign.cau-23.r00009"
+      ],
+      "mean_returned_condition_distance": 0.3619047619047619,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.05714285714285711,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-23.r00012",
+      "material_id": "CAU-23",
+      "retrieved_ids": [
+        "actmof.campaign.cau-23.r00001",
+        "actmof.campaign.cau-23.r00002",
+        "actmof.campaign.cau-23.r00009"
+      ],
+      "mean_returned_condition_distance": 0.3761904761904762,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.1714285714285714,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-160.r00001",
+      "material_id": "MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mil-160.r00002",
+        "actmof.campaign.mil-160.r00003"
+      ],
+      "mean_returned_condition_distance": 0.47857142857142865,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.0571428571428572,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-160.r00002",
+      "material_id": "MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mil-160.r00001",
+        "actmof.campaign.mil-160.r00003"
+      ],
+      "mean_returned_condition_distance": 0.5428571428571429,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.04285714285714289,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-160.r00003",
+      "material_id": "MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mil-160.r00001",
+        "actmof.campaign.mil-160.r00002"
+      ],
+      "mean_returned_condition_distance": 0.8357142857142857,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.11428571428571428,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-160.r00004",
+      "material_id": "MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mil-160.r00001",
+        "actmof.campaign.mil-160.r00002"
+      ],
+      "mean_returned_condition_distance": 0.09285714285714289,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.042857142857142816,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-160.r00005",
+      "material_id": "MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mil-160.r00001",
+        "actmof.campaign.mil-160.r00002"
+      ],
+      "mean_returned_condition_distance": 0.09285714285714289,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.0571428571428572,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-160.r00006",
+      "material_id": "MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mil-160.r00001",
+        "actmof.campaign.mil-160.r00002"
+      ],
+      "mean_returned_condition_distance": 0.1642857142857143,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.08571428571428573,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-160.r00007",
+      "material_id": "MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mil-160.r00001",
+        "actmof.campaign.mil-160.r00002"
+      ],
+      "mean_returned_condition_distance": 0.1642857142857143,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.01428571428571426,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-160.r00008",
+      "material_id": "MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mil-160.r00001",
+        "actmof.campaign.mil-160.r00002"
+      ],
+      "mean_returned_condition_distance": 0.7357142857142858,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.11428571428571428,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-160.r00009",
+      "material_id": "MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mil-160.r00001",
+        "actmof.campaign.mil-160.r00002"
+      ],
+      "mean_returned_condition_distance": 0.10714285714285714,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.042857142857142816,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-160.r00010",
+      "material_id": "MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mil-160.r00001",
+        "actmof.campaign.mil-160.r00002"
+      ],
+      "mean_returned_condition_distance": 0.17857142857142858,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.0142857142857143,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-160.r00011",
+      "material_id": "MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mil-160.r00001",
+        "actmof.campaign.mil-160.r00002"
+      ],
+      "mean_returned_condition_distance": 0.1642857142857143,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.04285714285714286,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-160.r00012",
+      "material_id": "MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mil-160.r00001",
+        "actmof.campaign.mil-160.r00002"
+      ],
+      "mean_returned_condition_distance": 0.17857142857142858,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.01428571428571426,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-53-muc.r00001",
+      "material_id": "MIL-53-muc",
+      "retrieved_ids": [
+        "actmof.campaign.mil-53-muc.r00002",
+        "actmof.campaign.mil-53-muc.r00003"
+      ],
+      "mean_returned_condition_distance": 0.47857142857142865,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.057142857142857155,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-53-muc.r00002",
+      "material_id": "MIL-53-muc",
+      "retrieved_ids": [
+        "actmof.campaign.mil-53-muc.r00001",
+        "actmof.campaign.mil-53-muc.r00003"
+      ],
+      "mean_returned_condition_distance": 0.5428571428571429,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.07142857142857145,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-53-muc.r00003",
+      "material_id": "MIL-53-muc",
+      "retrieved_ids": [
+        "actmof.campaign.mil-53-muc.r00001",
+        "actmof.campaign.mil-53-muc.r00002"
+      ],
+      "mean_returned_condition_distance": 0.8357142857142857,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.6571428571428571,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-53-muc.r00004",
+      "material_id": "MIL-53-muc",
+      "retrieved_ids": [
+        "actmof.campaign.mil-53-muc.r00001",
+        "actmof.campaign.mil-53-muc.r00002"
+      ],
+      "mean_returned_condition_distance": 0.12142857142857146,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.057142857142857155,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-53-muc.r00005",
+      "material_id": "MIL-53-muc",
+      "retrieved_ids": [
+        "actmof.campaign.mil-53-muc.r00001",
+        "actmof.campaign.mil-53-muc.r00002"
+      ],
+      "mean_returned_condition_distance": 0.1642857142857143,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.08571428571428573,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-53-muc.r00006",
+      "material_id": "MIL-53-muc",
+      "retrieved_ids": [
+        "actmof.campaign.mil-53-muc.r00001",
+        "actmof.campaign.mil-53-muc.r00002"
+      ],
+      "mean_returned_condition_distance": 0.12142857142857144,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.04285714285714286,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-53-muc.r00007",
+      "material_id": "MIL-53-muc",
+      "retrieved_ids": [
+        "actmof.campaign.mil-53-muc.r00001",
+        "actmof.campaign.mil-53-muc.r00002"
+      ],
+      "mean_returned_condition_distance": 0.09285714285714289,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.04285714285714286,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-53-muc.r00008",
+      "material_id": "MIL-53-muc",
+      "retrieved_ids": [
+        "actmof.campaign.mil-53-muc.r00001",
+        "actmof.campaign.mil-53-muc.r00002"
+      ],
+      "mean_returned_condition_distance": 0.12142857142857146,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.04285714285714286,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-53-muc.r00009",
+      "material_id": "MIL-53-muc",
+      "retrieved_ids": [
+        "actmof.campaign.mil-53-muc.r00001",
+        "actmof.campaign.mil-53-muc.r00002"
+      ],
+      "mean_returned_condition_distance": 0.23571428571428577,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.08571428571428573,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-53-muc.r00010",
+      "material_id": "MIL-53-muc",
+      "retrieved_ids": [
+        "actmof.campaign.mil-53-muc.r00001",
+        "actmof.campaign.mil-53-muc.r00002"
+      ],
+      "mean_returned_condition_distance": 0.1642857142857143,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.10000000000000002,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-53-muc.r00011",
+      "material_id": "MIL-53-muc",
+      "retrieved_ids": [
+        "actmof.campaign.mil-53-muc.r00001",
+        "actmof.campaign.mil-53-muc.r00002"
+      ],
+      "mean_returned_condition_distance": 0.15,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.04285714285714286,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-53-muc.r00012",
+      "material_id": "MIL-53-muc",
+      "retrieved_ids": [
+        "actmof.campaign.mil-53-muc.r00001",
+        "actmof.campaign.mil-53-muc.r00002"
+      ],
+      "mean_returned_condition_distance": 0.1642857142857143,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.11428571428571428,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mil-160.r00001",
+      "material_id": "MTV-MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mil-160.r00002",
+        "actmof.campaign.mtv-mil-160.r00003"
+      ],
+      "mean_returned_condition_distance": 0.47857142857142865,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.057142857142857155,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mil-160.r00002",
+      "material_id": "MTV-MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mil-160.r00001",
+        "actmof.campaign.mtv-mil-160.r00003"
+      ],
+      "mean_returned_condition_distance": 0.5428571428571429,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.15714285714285714,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mil-160.r00003",
+      "material_id": "MTV-MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mil-160.r00001",
+        "actmof.campaign.mtv-mil-160.r00002"
+      ],
+      "mean_returned_condition_distance": 0.8357142857142857,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.0142857142857143,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mil-160.r00004",
+      "material_id": "MTV-MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mil-160.r00001",
+        "actmof.campaign.mtv-mil-160.r00002"
+      ],
+      "mean_returned_condition_distance": 0.8214285714285714,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.01428571428571426,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mil-160.r00005",
+      "material_id": "MTV-MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mil-160.r00001",
+        "actmof.campaign.mtv-mil-160.r00002"
+      ],
+      "mean_returned_condition_distance": 0.8071428571428572,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.028571428571428557,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mil-160.r00006",
+      "material_id": "MTV-MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mil-160.r00001",
+        "actmof.campaign.mtv-mil-160.r00002"
+      ],
+      "mean_returned_condition_distance": 0.8071428571428572,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.0142857142857143,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mil-160.r00007",
+      "material_id": "MTV-MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mil-160.r00001",
+        "actmof.campaign.mtv-mil-160.r00002"
+      ],
+      "mean_returned_condition_distance": 0.75,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.01428571428571426,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mil-160.r00008",
+      "material_id": "MTV-MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mil-160.r00001",
+        "actmof.campaign.mtv-mil-160.r00002"
+      ],
+      "mean_returned_condition_distance": 0.7357142857142858,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.01428571428571426,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mil-160.r00009",
+      "material_id": "MTV-MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mil-160.r00001",
+        "actmof.campaign.mtv-mil-160.r00002"
+      ],
+      "mean_returned_condition_distance": 0.8071428571428572,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.01428571428571426,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mil-160.r00010",
+      "material_id": "MTV-MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mil-160.r00001",
+        "actmof.campaign.mtv-mil-160.r00002"
+      ],
+      "mean_returned_condition_distance": 0.10714285714285715,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.057142857142857155,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mil-160.r00011",
+      "material_id": "MTV-MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mil-160.r00001",
+        "actmof.campaign.mtv-mil-160.r00002"
+      ],
+      "mean_returned_condition_distance": 0.8214285714285714,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.01428571428571426,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mil-160.r00012",
+      "material_id": "MTV-MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mil-160.r00001",
+        "actmof.campaign.mtv-mil-160.r00002"
+      ],
+      "mean_returned_condition_distance": 0.8214285714285714,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.01428571428571426,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mof-303.r00001",
+      "material_id": "MTV-MOF-303",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mof-303.r00002",
+        "actmof.campaign.mtv-mof-303.r00003"
+      ],
+      "mean_returned_condition_distance": 0.47857142857142865,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.09999999999999999,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mof-303.r00002",
+      "material_id": "MTV-MOF-303",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mof-303.r00001",
+        "actmof.campaign.mtv-mof-303.r00003"
+      ],
+      "mean_returned_condition_distance": 0.5428571428571429,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.18571428571428578,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mof-303.r00003",
+      "material_id": "MTV-MOF-303",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mof-303.r00001",
+        "actmof.campaign.mtv-mof-303.r00002"
+      ],
+      "mean_returned_condition_distance": 0.8357142857142857,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.09999999999999999,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mof-303.r00004",
+      "material_id": "MTV-MOF-303",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mof-303.r00001",
+        "actmof.campaign.mtv-mof-303.r00002"
+      ],
+      "mean_returned_condition_distance": 0.7357142857142858,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.028571428571428557,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mof-303.r00005",
+      "material_id": "MTV-MOF-303",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mof-303.r00001",
+        "actmof.campaign.mtv-mof-303.r00002"
+      ],
+      "mean_returned_condition_distance": 0.7357142857142858,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.028571428571428557,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mof-303.r00006",
+      "material_id": "MTV-MOF-303",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mof-303.r00001",
+        "actmof.campaign.mtv-mof-303.r00002"
+      ],
+      "mean_returned_condition_distance": 0.1642857142857143,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.01428571428571426,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mof-303.r00007",
+      "material_id": "MTV-MOF-303",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mof-303.r00001",
+        "actmof.campaign.mtv-mof-303.r00002"
+      ],
+      "mean_returned_condition_distance": 0.17857142857142858,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.01428571428571426,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mof-303.r00008",
+      "material_id": "MTV-MOF-303",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mof-303.r00001",
+        "actmof.campaign.mtv-mof-303.r00002"
+      ],
+      "mean_returned_condition_distance": 0.19285714285714284,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.01428571428571426,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mof-303.r00009",
+      "material_id": "MTV-MOF-303",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mof-303.r00001",
+        "actmof.campaign.mtv-mof-303.r00002"
+      ],
+      "mean_returned_condition_distance": 0.1642857142857143,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.0285714285714286,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mof-303.r00010",
+      "material_id": "MTV-MOF-303",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mof-303.r00001",
+        "actmof.campaign.mtv-mof-303.r00002"
+      ],
+      "mean_returned_condition_distance": 0.1642857142857143,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.0142857142857143,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mof-303.r00011",
+      "material_id": "MTV-MOF-303",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mof-303.r00001",
+        "actmof.campaign.mtv-mof-303.r00002"
+      ],
+      "mean_returned_condition_distance": 0.17857142857142858,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.01428571428571426,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mof-303.r00012",
+      "material_id": "MTV-MOF-303",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mof-303.r00001",
+        "actmof.campaign.mtv-mof-303.r00002"
+      ],
+      "mean_returned_condition_distance": 0.1642857142857143,
+      "nearest_condition_found": false,
+      "nearest_available_distance": 0.0142857142857143,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    }
+  ],
+  "condition_aware": [
+    {
+      "query_id": "actmof.mof321.001",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.004",
+        "actmof.mof321.095",
+        "actmof.mof321.008",
+        "actmof.mof321.077"
+      ],
+      "mean_returned_condition_distance": 2.4642857142857144,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 1.857142857142857,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.002",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.048",
+        "actmof.mof321.006",
+        "actmof.mof321.024",
+        "actmof.mof321.077"
+      ],
+      "mean_returned_condition_distance": 4.285714285714286,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 2.3571428571428568,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.003",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.057",
+        "actmof.mof321.066",
+        "actmof.mof321.007",
+        "actmof.mof321.014"
+      ],
+      "mean_returned_condition_distance": 1.9642857142857142,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 1.4285714285714286,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.004",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.001",
+        "actmof.mof321.008",
+        "actmof.mof321.095",
+        "actmof.mof321.078"
+      ],
+      "mean_returned_condition_distance": 2.553571428571429,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 1.857142857142857,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.005",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.048",
+        "actmof.mof321.012",
+        "actmof.mof321.024",
+        "actmof.mof321.022"
+      ],
+      "mean_returned_condition_distance": 3.2857142857142856,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 2.428571428571429,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.006",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.044",
+        "actmof.mof321.002",
+        "actmof.mof321.095",
+        "actmof.mof321.078"
+      ],
+      "mean_returned_condition_distance": 4.714285714285714,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 1.1428571428571428,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.007",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.021",
+        "actmof.mof321.023",
+        "actmof.mof321.038",
+        "actmof.mof321.032"
+      ],
+      "mean_returned_condition_distance": 2.0357142857142856,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 1.7857142857142856,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.008",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.004",
+        "actmof.mof321.001",
+        "actmof.mof321.078",
+        "actmof.mof321.095"
+      ],
+      "mean_returned_condition_distance": 2.8392857142857144,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 2.0000000000000004,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.009",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.021",
+        "actmof.mof321.007",
+        "actmof.mof321.027",
+        "actmof.mof321.023"
+      ],
+      "mean_returned_condition_distance": 2.6607142857142856,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 2.2857142857142856,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.010",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.042",
+        "actmof.mof321.024",
+        "actmof.mof321.008",
+        "actmof.mof321.022"
+      ],
+      "mean_returned_condition_distance": 3.482142857142857,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 3.0000000000000004,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.011",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.056",
+        "actmof.mof321.089",
+        "actmof.mof321.040",
+        "actmof.mof321.007"
+      ],
+      "mean_returned_condition_distance": 2.6785714285714284,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 2.0714285714285707,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.012",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.024",
+        "actmof.mof321.022",
+        "actmof.mof321.005",
+        "actmof.mof321.042"
+      ],
+      "mean_returned_condition_distance": 2.803571428571429,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 2.428571428571429,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.013",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.014",
+        "actmof.mof321.057",
+        "actmof.mof321.003",
+        "actmof.mof321.021"
+      ],
+      "mean_returned_condition_distance": 2.321428571428571,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 1.4285714285714286,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.014",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.013",
+        "actmof.mof321.021",
+        "actmof.mof321.003",
+        "actmof.mof321.009"
+      ],
+      "mean_returned_condition_distance": 2.3035714285714284,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 1.4285714285714286,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.015",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.039",
+        "actmof.mof321.043",
+        "actmof.mof321.024",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 5.125,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 2.857142857142857,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.016",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.017",
+        "actmof.mof321.094",
+        "actmof.mof321.045",
+        "actmof.mof321.030"
+      ],
+      "mean_returned_condition_distance": 1.6607142857142856,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.571428571428571,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.017",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.016",
+        "actmof.mof321.094",
+        "actmof.mof321.041",
+        "actmof.mof321.045"
+      ],
+      "mean_returned_condition_distance": 1.8035714285714282,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.571428571428571,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.018",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.034",
+        "actmof.mof321.028",
+        "actmof.mof321.032",
+        "actmof.mof321.033"
+      ],
+      "mean_returned_condition_distance": 0.48214285714285715,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.142857142857143,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.019",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.076",
+        "actmof.mof321.067",
+        "actmof.mof321.045",
+        "actmof.mof321.059"
+      ],
+      "mean_returned_condition_distance": 2.142857142857143,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 1.8571428571428572,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.020",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.002",
+        "actmof.mof321.006",
+        "actmof.mof321.078",
+        "actmof.mof321.058"
+      ],
+      "mean_returned_condition_distance": 4.214285714285714,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 2.6428571428571423,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.021",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.007",
+        "actmof.mof321.014",
+        "actmof.mof321.023",
+        "actmof.mof321.057"
+      ],
+      "mean_returned_condition_distance": 2.2142857142857144,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 1.7857142857142856,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.022",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.012",
+        "actmof.mof321.088",
+        "actmof.mof321.042",
+        "actmof.mof321.056"
+      ],
+      "mean_returned_condition_distance": 2.892857142857143,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 2.714285714285714,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.023",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.057",
+        "actmof.mof321.053",
+        "actmof.mof321.007",
+        "actmof.mof321.021"
+      ],
+      "mean_returned_condition_distance": 1.6607142857142856,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.7857142857142857,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.024",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.012",
+        "actmof.mof321.010",
+        "actmof.mof321.022",
+        "actmof.mof321.011"
+      ],
+      "mean_returned_condition_distance": 3.4821428571428568,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 2.428571428571429,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.025",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.034",
+        "actmof.mof321.018",
+        "actmof.mof321.032",
+        "actmof.mof321.033"
+      ],
+      "mean_returned_condition_distance": 1.0714285714285714,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.7857142857142856,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.026",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.065",
+        "actmof.mof321.072",
+        "actmof.mof321.032",
+        "actmof.mof321.033"
+      ],
+      "mean_returned_condition_distance": 0.9107142857142856,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.35714285714285693,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.027",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.038",
+        "actmof.mof321.029",
+        "actmof.mof321.032",
+        "actmof.mof321.033"
+      ],
+      "mean_returned_condition_distance": 0.8571428571428573,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.7142857142857143,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.028",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.018",
+        "actmof.mof321.034",
+        "actmof.mof321.032",
+        "actmof.mof321.033"
+      ],
+      "mean_returned_condition_distance": 0.5714285714285715,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.2142857142857144,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.029",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.068",
+        "actmof.mof321.018",
+        "actmof.mof321.033",
+        "actmof.mof321.032"
+      ],
+      "mean_returned_condition_distance": 0.6071428571428572,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.35714285714285693,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.030",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.045",
+        "actmof.mof321.076",
+        "actmof.mof321.037",
+        "actmof.mof321.094"
+      ],
+      "mean_returned_condition_distance": 1.5178571428571428,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 1.0,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.032",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.033",
+        "actmof.mof321.018",
+        "actmof.mof321.028",
+        "actmof.mof321.025"
+      ],
+      "mean_returned_condition_distance": 0.8035714285714285,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.2857142857142857,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.033",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.032",
+        "actmof.mof321.018",
+        "actmof.mof321.028",
+        "actmof.mof321.025"
+      ],
+      "mean_returned_condition_distance": 0.8035714285714286,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.2857142857142857,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.034",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.018",
+        "actmof.mof321.028",
+        "actmof.mof321.025",
+        "actmof.mof321.032"
+      ],
+      "mean_returned_condition_distance": 0.5535714285714286,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.142857142857143,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.035",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.037",
+        "actmof.mof321.049",
+        "actmof.mof321.025",
+        "actmof.mof321.030"
+      ],
+      "mean_returned_condition_distance": 1.6607142857142858,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 1.142857142857143,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.036",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.025",
+        "actmof.mof321.060",
+        "actmof.mof321.028",
+        "actmof.mof321.032"
+      ],
+      "mean_returned_condition_distance": 1.2321428571428572,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 1.0000000000000004,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.037",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.049",
+        "actmof.mof321.035",
+        "actmof.mof321.029",
+        "actmof.mof321.030"
+      ],
+      "mean_returned_condition_distance": 1.3392857142857142,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 1.142857142857143,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.038",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.034",
+        "actmof.mof321.018",
+        "actmof.mof321.033",
+        "actmof.mof321.032"
+      ],
+      "mean_returned_condition_distance": 0.7142857142857143,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.4999999999999999,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.039",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.015",
+        "actmof.mof321.048",
+        "actmof.mof321.024",
+        "actmof.mof321.022"
+      ],
+      "mean_returned_condition_distance": 4.357142857142857,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 2.857142857142857,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.040",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.060",
+        "actmof.mof321.077",
+        "actmof.mof321.041",
+        "actmof.mof321.042"
+      ],
+      "mean_returned_condition_distance": 1.8035714285714288,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 1.5000000000000004,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.041",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.050",
+        "actmof.mof321.062",
+        "actmof.mof321.040",
+        "actmof.mof321.025"
+      ],
+      "mean_returned_condition_distance": 1.5714285714285716,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 1.142857142857143,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.042",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.040",
+        "actmof.mof321.004",
+        "actmof.mof321.022",
+        "actmof.mof321.077"
+      ],
+      "mean_returned_condition_distance": 2.7857142857142856,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 2.2142857142857144,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.043",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.002",
+        "actmof.mof321.048",
+        "actmof.mof321.024",
+        "actmof.mof321.056"
+      ],
+      "mean_returned_condition_distance": 4.142857142857142,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 2.8571428571428568,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.044",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.006",
+        "actmof.mof321.002",
+        "actmof.mof321.095",
+        "actmof.mof321.078"
+      ],
+      "mean_returned_condition_distance": 5.357142857142858,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 1.1428571428571428,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.045",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.030",
+        "actmof.mof321.076",
+        "actmof.mof321.037",
+        "actmof.mof321.094"
+      ],
+      "mean_returned_condition_distance": 1.4821428571428572,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 1.0,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.046",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.050",
+        "actmof.mof321.085",
+        "actmof.mof321.041",
+        "actmof.mof321.076"
+      ],
+      "mean_returned_condition_distance": 1.125,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.49999999999999994,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.047",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.028",
+        "actmof.mof321.018",
+        "actmof.mof321.025",
+        "actmof.mof321.032"
+      ],
+      "mean_returned_condition_distance": 0.8750000000000001,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.42857142857142866,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.048",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.002",
+        "actmof.mof321.005",
+        "actmof.mof321.024",
+        "actmof.mof321.022"
+      ],
+      "mean_returned_condition_distance": 3.553571428571429,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 2.3571428571428568,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.049",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.068",
+        "actmof.mof321.052",
+        "actmof.mof321.035",
+        "actmof.mof321.032"
+      ],
+      "mean_returned_condition_distance": 0.9821428571428571,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.4999999999999997,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.050",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.046",
+        "actmof.mof321.062",
+        "actmof.mof321.041",
+        "actmof.mof321.025"
+      ],
+      "mean_returned_condition_distance": 1.0,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.49999999999999994,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.051",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.068",
+        "actmof.mof321.073",
+        "actmof.mof321.032",
+        "actmof.mof321.033"
+      ],
+      "mean_returned_condition_distance": 0.8392857142857142,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.35714285714285726,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.052",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.068",
+        "actmof.mof321.026",
+        "actmof.mof321.032",
+        "actmof.mof321.035"
+      ],
+      "mean_returned_condition_distance": 0.9821428571428571,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.4999999999999999,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.053",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.075",
+        "actmof.mof321.093",
+        "actmof.mof321.007",
+        "actmof.mof321.032"
+      ],
+      "mean_returned_condition_distance": 1.5714285714285714,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.857142857142857,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.054",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.081",
+        "actmof.mof321.058",
+        "actmof.mof321.025",
+        "actmof.mof321.041"
+      ],
+      "mean_returned_condition_distance": 2.2142857142857144,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 1.1428571428571426,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.055",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.079",
+        "actmof.mof321.083",
+        "actmof.mof321.033",
+        "actmof.mof321.032"
+      ],
+      "mean_returned_condition_distance": 0.892857142857143,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.5000000000000001,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.056",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.088",
+        "actmof.mof321.093",
+        "actmof.mof321.040",
+        "actmof.mof321.007"
+      ],
+      "mean_returned_condition_distance": 2.946428571428571,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 1.7857142857142854,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.057",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.023",
+        "actmof.mof321.053",
+        "actmof.mof321.007",
+        "actmof.mof321.021"
+      ],
+      "mean_returned_condition_distance": 1.7142857142857142,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.7857142857142857,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.058",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.081",
+        "actmof.mof321.059",
+        "actmof.mof321.040",
+        "actmof.mof321.041"
+      ],
+      "mean_returned_condition_distance": 2.196428571428571,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.5000000000000001,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.059",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.058",
+        "actmof.mof321.081",
+        "actmof.mof321.041",
+        "actmof.mof321.025"
+      ],
+      "mean_returned_condition_distance": 2.392857142857143,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.7857142857142855,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.060",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.063",
+        "actmof.mof321.077",
+        "actmof.mof321.040",
+        "actmof.mof321.025"
+      ],
+      "mean_returned_condition_distance": 1.2321428571428574,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.8571428571428574,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.061",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.062",
+        "actmof.mof321.050",
+        "actmof.mof321.041",
+        "actmof.mof321.076"
+      ],
+      "mean_returned_condition_distance": 1.0714285714285712,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.2142857142857141,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.062",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.061",
+        "actmof.mof321.050",
+        "actmof.mof321.041",
+        "actmof.mof321.025"
+      ],
+      "mean_returned_condition_distance": 0.9642857142857143,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.2142857142857141,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.063",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.077",
+        "actmof.mof321.096",
+        "actmof.mof321.040",
+        "actmof.mof321.041"
+      ],
+      "mean_returned_condition_distance": 1.2321428571428572,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.2142857142857144,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.064",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.026",
+        "actmof.mof321.046",
+        "actmof.mof321.041",
+        "actmof.mof321.025"
+      ],
+      "mean_returned_condition_distance": 1.1964285714285716,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.5714285714285715,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.065",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.026",
+        "actmof.mof321.028",
+        "actmof.mof321.032",
+        "actmof.mof321.033"
+      ],
+      "mean_returned_condition_distance": 0.8928571428571428,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.35714285714285693,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.066",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.069",
+        "actmof.mof321.055",
+        "actmof.mof321.032",
+        "actmof.mof321.033"
+      ],
+      "mean_returned_condition_distance": 1.142857142857143,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.4285714285714287,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.067",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.070",
+        "actmof.mof321.054",
+        "actmof.mof321.045",
+        "actmof.mof321.076"
+      ],
+      "mean_returned_condition_distance": 1.642857142857143,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.5714285714285716,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.068",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.029",
+        "actmof.mof321.051",
+        "actmof.mof321.032",
+        "actmof.mof321.033"
+      ],
+      "mean_returned_condition_distance": 0.7857142857142858,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.35714285714285693,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.069",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.066",
+        "actmof.mof321.055",
+        "actmof.mof321.032",
+        "actmof.mof321.033"
+      ],
+      "mean_returned_condition_distance": 1.035714285714286,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.4285714285714287,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.070",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.067",
+        "actmof.mof321.061",
+        "actmof.mof321.045",
+        "actmof.mof321.041"
+      ],
+      "mean_returned_condition_distance": 1.5178571428571426,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.5714285714285716,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.071",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.079",
+        "actmof.mof321.055",
+        "actmof.mof321.032",
+        "actmof.mof321.033"
+      ],
+      "mean_returned_condition_distance": 0.8035714285714285,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.07142857142857142,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.072",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.026",
+        "actmof.mof321.028",
+        "actmof.mof321.032",
+        "actmof.mof321.033"
+      ],
+      "mean_returned_condition_distance": 0.8928571428571427,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.42857142857142855,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.073",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.051",
+        "actmof.mof321.068",
+        "actmof.mof321.032",
+        "actmof.mof321.033"
+      ],
+      "mean_returned_condition_distance": 0.875,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.4285714285714285,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.074",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.083",
+        "actmof.mof321.080",
+        "actmof.mof321.032",
+        "actmof.mof321.025"
+      ],
+      "mean_returned_condition_distance": 0.8035714285714284,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.4999999999999998,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.075",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.090",
+        "actmof.mof321.093",
+        "actmof.mof321.007",
+        "actmof.mof321.025"
+      ],
+      "mean_returned_condition_distance": 1.5178571428571428,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.49999999999999994,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.076",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.045",
+        "actmof.mof321.030",
+        "actmof.mof321.087",
+        "actmof.mof321.037"
+      ],
+      "mean_returned_condition_distance": 1.5357142857142856,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 1.2857142857142858,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.077",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.063",
+        "actmof.mof321.096",
+        "actmof.mof321.040",
+        "actmof.mof321.041"
+      ],
+      "mean_returned_condition_distance": 1.1785714285714286,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.2142857142857144,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.078",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.058",
+        "actmof.mof321.081",
+        "actmof.mof321.001",
+        "actmof.mof321.008"
+      ],
+      "mean_returned_condition_distance": 2.232142857142857,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 1.2142857142857146,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.079",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.071",
+        "actmof.mof321.055",
+        "actmof.mof321.032",
+        "actmof.mof321.033"
+      ],
+      "mean_returned_condition_distance": 0.75,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.07142857142857142,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.080",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.074",
+        "actmof.mof321.029",
+        "actmof.mof321.032",
+        "actmof.mof321.033"
+      ],
+      "mean_returned_condition_distance": 0.7857142857142858,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.5714285714285713,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.081",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.058",
+        "actmof.mof321.054",
+        "actmof.mof321.001",
+        "actmof.mof321.040"
+      ],
+      "mean_returned_condition_distance": 2.3035714285714284,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.5000000000000001,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.082",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.085",
+        "actmof.mof321.084",
+        "actmof.mof321.041",
+        "actmof.mof321.035"
+      ],
+      "mean_returned_condition_distance": 1.0,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.28571428571428553,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.083",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.091",
+        "actmof.mof321.074",
+        "actmof.mof321.032",
+        "actmof.mof321.033"
+      ],
+      "mean_returned_condition_distance": 0.8214285714285715,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.3571428571428571,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.084",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.085",
+        "actmof.mof321.082",
+        "actmof.mof321.041",
+        "actmof.mof321.032"
+      ],
+      "mean_returned_condition_distance": 1.0178571428571428,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.21428571428571425,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.085",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.084",
+        "actmof.mof321.082",
+        "actmof.mof321.041",
+        "actmof.mof321.035"
+      ],
+      "mean_returned_condition_distance": 1.0,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.21428571428571425,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.086",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.091",
+        "actmof.mof321.083",
+        "actmof.mof321.025",
+        "actmof.mof321.032"
+      ],
+      "mean_returned_condition_distance": 0.8035714285714286,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.28571428571428586,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.087",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.049",
+        "actmof.mof321.052",
+        "actmof.mof321.035",
+        "actmof.mof321.076"
+      ],
+      "mean_returned_condition_distance": 1.1607142857142858,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.7142857142857145,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.088",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.093",
+        "actmof.mof321.075",
+        "actmof.mof321.007",
+        "actmof.mof321.025"
+      ],
+      "mean_returned_condition_distance": 1.7857142857142856,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 1.1428571428571426,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.089",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.088",
+        "actmof.mof321.093",
+        "actmof.mof321.007",
+        "actmof.mof321.025"
+      ],
+      "mean_returned_condition_distance": 1.9107142857142856,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 1.4285714285714282,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.090",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.075",
+        "actmof.mof321.093",
+        "actmof.mof321.025",
+        "actmof.mof321.032"
+      ],
+      "mean_returned_condition_distance": 1.4464285714285714,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.49999999999999994,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.091",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.086",
+        "actmof.mof321.083",
+        "actmof.mof321.032",
+        "actmof.mof321.033"
+      ],
+      "mean_returned_condition_distance": 0.8035714285714285,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.28571428571428586,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.092",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.066",
+        "actmof.mof321.055",
+        "actmof.mof321.032",
+        "actmof.mof321.033"
+      ],
+      "mean_returned_condition_distance": 1.392857142857143,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.7857142857142858,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.093",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.075",
+        "actmof.mof321.090",
+        "actmof.mof321.007",
+        "actmof.mof321.025"
+      ],
+      "mean_returned_condition_distance": 1.7142857142857144,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.6428571428571429,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.094",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.062",
+        "actmof.mof321.061",
+        "actmof.mof321.041",
+        "actmof.mof321.025"
+      ],
+      "mean_returned_condition_distance": 1.25,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.5714285714285714,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.095",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.063",
+        "actmof.mof321.077",
+        "actmof.mof321.001",
+        "actmof.mof321.040"
+      ],
+      "mean_returned_condition_distance": 1.767857142857143,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 1.0714285714285716,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.mof321.096",
+      "material_id": "MOF-321",
+      "retrieved_ids": [
+        "actmof.mof321.077",
+        "actmof.mof321.063",
+        "actmof.mof321.040",
+        "actmof.mof321.041"
+      ],
+      "mean_returned_condition_distance": 1.4642857142857142,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.4285714285714284,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-10.r00001",
+      "material_id": "CAU-10",
+      "retrieved_ids": [
+        "actmof.campaign.cau-10.r00002",
+        "actmof.campaign.cau-10.r00010",
+        "actmof.campaign.cau-10.r00008",
+        "actmof.campaign.cau-10.r00009"
+      ],
+      "mean_returned_condition_distance": 0.5750000000000001,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.18571428571428578,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-10.r00002",
+      "material_id": "CAU-10",
+      "retrieved_ids": [
+        "actmof.campaign.cau-10.r00001",
+        "actmof.campaign.cau-10.r00008",
+        "actmof.campaign.cau-10.r00009",
+        "actmof.campaign.cau-10.r00012"
+      ],
+      "mean_returned_condition_distance": 0.5392857142857143,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.18571428571428578,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-10.r00003",
+      "material_id": "CAU-10",
+      "retrieved_ids": [
+        "actmof.campaign.cau-10.r00006",
+        "actmof.campaign.cau-10.r00005",
+        "actmof.campaign.cau-10.r00004",
+        "actmof.campaign.cau-10.r00007"
+      ],
+      "mean_returned_condition_distance": 0.375,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.028571428571428557,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-10.r00004",
+      "material_id": "CAU-10",
+      "retrieved_ids": [
+        "actmof.campaign.cau-10.r00006",
+        "actmof.campaign.cau-10.r00005",
+        "actmof.campaign.cau-10.r00007",
+        "actmof.campaign.cau-10.r00008"
+      ],
+      "mean_returned_condition_distance": 0.6892857142857143,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.04285714285714286,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-10.r00005",
+      "material_id": "CAU-10",
+      "retrieved_ids": [
+        "actmof.campaign.cau-10.r00006",
+        "actmof.campaign.cau-10.r00003",
+        "actmof.campaign.cau-10.r00004",
+        "actmof.campaign.cau-10.r00007"
+      ],
+      "mean_returned_condition_distance": 0.37142857142857144,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.042857142857142816,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-10.r00006",
+      "material_id": "CAU-10",
+      "retrieved_ids": [
+        "actmof.campaign.cau-10.r00003",
+        "actmof.campaign.cau-10.r00005",
+        "actmof.campaign.cau-10.r00004",
+        "actmof.campaign.cau-10.r00007"
+      ],
+      "mean_returned_condition_distance": 0.3607142857142857,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.028571428571428557,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-10.r00007",
+      "material_id": "CAU-10",
+      "retrieved_ids": [
+        "actmof.campaign.cau-10.r00008",
+        "actmof.campaign.cau-10.r00009",
+        "actmof.campaign.cau-10.r00002",
+        "actmof.campaign.cau-10.r00001"
+      ],
+      "mean_returned_condition_distance": 0.47857142857142854,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.2,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-10.r00008",
+      "material_id": "CAU-10",
+      "retrieved_ids": [
+        "actmof.campaign.cau-10.r00009",
+        "actmof.campaign.cau-10.r00007",
+        "actmof.campaign.cau-10.r00002",
+        "actmof.campaign.cau-10.r00001"
+      ],
+      "mean_returned_condition_distance": 0.39285714285714285,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.1,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-10.r00009",
+      "material_id": "CAU-10",
+      "retrieved_ids": [
+        "actmof.campaign.cau-10.r00008",
+        "actmof.campaign.cau-10.r00007",
+        "actmof.campaign.cau-10.r00002",
+        "actmof.campaign.cau-10.r00001"
+      ],
+      "mean_returned_condition_distance": 0.4178571428571428,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.1,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-10.r00010",
+      "material_id": "CAU-10",
+      "retrieved_ids": [
+        "actmof.campaign.cau-10.r00012",
+        "actmof.campaign.cau-10.r00011",
+        "actmof.campaign.cau-10.r00004",
+        "actmof.campaign.cau-10.r00007"
+      ],
+      "mean_returned_condition_distance": 0.3678571428571428,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.0142857142857143,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-10.r00011",
+      "material_id": "CAU-10",
+      "retrieved_ids": [
+        "actmof.campaign.cau-10.r00010",
+        "actmof.campaign.cau-10.r00012",
+        "actmof.campaign.cau-10.r00004",
+        "actmof.campaign.cau-10.r00007"
+      ],
+      "mean_returned_condition_distance": 0.3892857142857143,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.028571428571428557,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-10.r00012",
+      "material_id": "CAU-10",
+      "retrieved_ids": [
+        "actmof.campaign.cau-10.r00010",
+        "actmof.campaign.cau-10.r00011",
+        "actmof.campaign.cau-10.r00004",
+        "actmof.campaign.cau-10.r00007"
+      ],
+      "mean_returned_condition_distance": 0.36428571428571427,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.0142857142857143,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-23.r00001",
+      "material_id": "CAU-23",
+      "retrieved_ids": [
+        "actmof.campaign.cau-23.r00004",
+        "actmof.campaign.cau-23.r00005",
+        "actmof.campaign.cau-23.r00009"
+      ],
+      "mean_returned_condition_distance": 0.2761904761904762,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.042857142857142816,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-23.r00002",
+      "material_id": "CAU-23",
+      "retrieved_ids": [
+        "actmof.campaign.cau-23.r00012",
+        "actmof.campaign.cau-23.r00001",
+        "actmof.campaign.cau-23.r00009"
+      ],
+      "mean_returned_condition_distance": 0.319047619047619,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.18571428571428575,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-23.r00003",
+      "material_id": "CAU-23",
+      "retrieved_ids": [
+        "actmof.campaign.cau-23.r00006",
+        "actmof.campaign.cau-23.r00001",
+        "actmof.campaign.cau-23.r00009"
+      ],
+      "mean_returned_condition_distance": 0.9571428571428572,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.7,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-23.r00004",
+      "material_id": "CAU-23",
+      "retrieved_ids": [
+        "actmof.campaign.cau-23.r00001",
+        "actmof.campaign.cau-23.r00011",
+        "actmof.campaign.cau-23.r00009"
+      ],
+      "mean_returned_condition_distance": 0.2952380952380952,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.042857142857142816,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-23.r00005",
+      "material_id": "CAU-23",
+      "retrieved_ids": [
+        "actmof.campaign.cau-23.r00001",
+        "actmof.campaign.cau-23.r00004",
+        "actmof.campaign.cau-23.r00009"
+      ],
+      "mean_returned_condition_distance": 0.2857142857142857,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.04285714285714286,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-23.r00006",
+      "material_id": "CAU-23",
+      "retrieved_ids": [
+        "actmof.campaign.cau-23.r00005",
+        "actmof.campaign.cau-23.r00001",
+        "actmof.campaign.cau-23.r00009"
+      ],
+      "mean_returned_condition_distance": 0.34285714285714286,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.08571428571428573,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-23.r00007",
+      "material_id": "CAU-23",
+      "retrieved_ids": [
+        "actmof.campaign.cau-23.r00008",
+        "actmof.campaign.cau-23.r00009",
+        "actmof.campaign.cau-23.r00012"
+      ],
+      "mean_returned_condition_distance": 0.37142857142857144,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.2,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-23.r00008",
+      "material_id": "CAU-23",
+      "retrieved_ids": [
+        "actmof.campaign.cau-23.r00009",
+        "actmof.campaign.cau-23.r00007",
+        "actmof.campaign.cau-23.r00002"
+      ],
+      "mean_returned_condition_distance": 0.29047619047619044,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.1,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-23.r00009",
+      "material_id": "CAU-23",
+      "retrieved_ids": [
+        "actmof.campaign.cau-23.r00008",
+        "actmof.campaign.cau-23.r00007"
+      ],
+      "mean_returned_condition_distance": 0.17142857142857143,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.1,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-23.r00010",
+      "material_id": "CAU-23",
+      "retrieved_ids": [
+        "actmof.campaign.cau-23.r00011",
+        "actmof.campaign.cau-23.r00006",
+        "actmof.campaign.cau-23.r00009"
+      ],
+      "mean_returned_condition_distance": 0.35238095238095235,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.09999999999999999,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-23.r00011",
+      "material_id": "CAU-23",
+      "retrieved_ids": [
+        "actmof.campaign.cau-23.r00004",
+        "actmof.campaign.cau-23.r00001",
+        "actmof.campaign.cau-23.r00009"
+      ],
+      "mean_returned_condition_distance": 0.30476190476190473,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.05714285714285711,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.cau-23.r00012",
+      "material_id": "CAU-23",
+      "retrieved_ids": [
+        "actmof.campaign.cau-23.r00001",
+        "actmof.campaign.cau-23.r00004",
+        "actmof.campaign.cau-23.r00009"
+      ],
+      "mean_returned_condition_distance": 0.3761904761904762,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.1714285714285714,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-160.r00001",
+      "material_id": "MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mil-160.r00005",
+        "actmof.campaign.mil-160.r00006"
+      ],
+      "mean_returned_condition_distance": 0.07857142857142861,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.0571428571428572,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-160.r00002",
+      "material_id": "MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mil-160.r00004",
+        "actmof.campaign.mil-160.r00009"
+      ],
+      "mean_returned_condition_distance": 0.05,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.04285714285714289,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-160.r00003",
+      "material_id": "MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mil-160.r00008",
+        "actmof.campaign.mil-160.r00006"
+      ],
+      "mean_returned_condition_distance": 0.40714285714285714,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.11428571428571428,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-160.r00004",
+      "material_id": "MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mil-160.r00009",
+        "actmof.campaign.mil-160.r00002"
+      ],
+      "mean_returned_condition_distance": 0.04285714285714286,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.042857142857142816,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-160.r00005",
+      "material_id": "MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mil-160.r00001",
+        "actmof.campaign.mil-160.r00004"
+      ],
+      "mean_returned_condition_distance": 0.07142857142857144,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.0571428571428572,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-160.r00006",
+      "material_id": "MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mil-160.r00011",
+        "actmof.campaign.mil-160.r00001"
+      ],
+      "mean_returned_condition_distance": 0.09285714285714287,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.08571428571428573,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-160.r00007",
+      "material_id": "MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mil-160.r00012",
+        "actmof.campaign.mil-160.r00010"
+      ],
+      "mean_returned_condition_distance": 0.021428571428571408,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.01428571428571426,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-160.r00008",
+      "material_id": "MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mil-160.r00003",
+        "actmof.campaign.mil-160.r00006"
+      ],
+      "mean_returned_condition_distance": 0.3642857142857143,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.11428571428571428,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-160.r00009",
+      "material_id": "MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mil-160.r00004",
+        "actmof.campaign.mil-160.r00002"
+      ],
+      "mean_returned_condition_distance": 0.04999999999999996,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.042857142857142816,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-160.r00010",
+      "material_id": "MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mil-160.r00012",
+        "actmof.campaign.mil-160.r00007"
+      ],
+      "mean_returned_condition_distance": 0.02142857142857143,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.0142857142857143,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-160.r00011",
+      "material_id": "MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mil-160.r00010",
+        "actmof.campaign.mil-160.r00007"
+      ],
+      "mean_returned_condition_distance": 0.04285714285714287,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.04285714285714286,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-160.r00012",
+      "material_id": "MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mil-160.r00007",
+        "actmof.campaign.mil-160.r00010"
+      ],
+      "mean_returned_condition_distance": 0.01428571428571428,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.01428571428571426,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-53-muc.r00001",
+      "material_id": "MIL-53-muc",
+      "retrieved_ids": [
+        "actmof.campaign.mil-53-muc.r00004",
+        "actmof.campaign.mil-53-muc.r00008"
+      ],
+      "mean_returned_condition_distance": 0.057142857142857155,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.057142857142857155,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-53-muc.r00002",
+      "material_id": "MIL-53-muc",
+      "retrieved_ids": [
+        "actmof.campaign.mil-53-muc.r00007",
+        "actmof.campaign.mil-53-muc.r00006"
+      ],
+      "mean_returned_condition_distance": 0.09285714285714289,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.07142857142857145,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-53-muc.r00003",
+      "material_id": "MIL-53-muc",
+      "retrieved_ids": [
+        "actmof.campaign.mil-53-muc.r00009",
+        "actmof.campaign.mil-53-muc.r00012"
+      ],
+      "mean_returned_condition_distance": 0.6928571428571428,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.6571428571428571,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-53-muc.r00004",
+      "material_id": "MIL-53-muc",
+      "retrieved_ids": [
+        "actmof.campaign.mil-53-muc.r00001",
+        "actmof.campaign.mil-53-muc.r00008"
+      ],
+      "mean_returned_condition_distance": 0.07142857142857144,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.057142857142857155,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-53-muc.r00005",
+      "material_id": "MIL-53-muc",
+      "retrieved_ids": [
+        "actmof.campaign.mil-53-muc.r00009",
+        "actmof.campaign.mil-53-muc.r00008"
+      ],
+      "mean_returned_condition_distance": 0.1,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.08571428571428573,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-53-muc.r00006",
+      "material_id": "MIL-53-muc",
+      "retrieved_ids": [
+        "actmof.campaign.mil-53-muc.r00007",
+        "actmof.campaign.mil-53-muc.r00008"
+      ],
+      "mean_returned_condition_distance": 0.05714285714285714,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.04285714285714286,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-53-muc.r00007",
+      "material_id": "MIL-53-muc",
+      "retrieved_ids": [
+        "actmof.campaign.mil-53-muc.r00006",
+        "actmof.campaign.mil-53-muc.r00002"
+      ],
+      "mean_returned_condition_distance": 0.057142857142857155,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.04285714285714286,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-53-muc.r00008",
+      "material_id": "MIL-53-muc",
+      "retrieved_ids": [
+        "actmof.campaign.mil-53-muc.r00011",
+        "actmof.campaign.mil-53-muc.r00001"
+      ],
+      "mean_returned_condition_distance": 0.05,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.04285714285714286,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-53-muc.r00009",
+      "material_id": "MIL-53-muc",
+      "retrieved_ids": [
+        "actmof.campaign.mil-53-muc.r00005",
+        "actmof.campaign.mil-53-muc.r00012"
+      ],
+      "mean_returned_condition_distance": 0.10714285714285715,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.08571428571428573,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-53-muc.r00010",
+      "material_id": "MIL-53-muc",
+      "retrieved_ids": [
+        "actmof.campaign.mil-53-muc.r00007",
+        "actmof.campaign.mil-53-muc.r00012"
+      ],
+      "mean_returned_condition_distance": 0.10714285714285715,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.10000000000000002,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-53-muc.r00011",
+      "material_id": "MIL-53-muc",
+      "retrieved_ids": [
+        "actmof.campaign.mil-53-muc.r00008",
+        "actmof.campaign.mil-53-muc.r00001"
+      ],
+      "mean_returned_condition_distance": 0.057142857142857134,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.04285714285714286,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mil-53-muc.r00012",
+      "material_id": "MIL-53-muc",
+      "retrieved_ids": [
+        "actmof.campaign.mil-53-muc.r00010",
+        "actmof.campaign.mil-53-muc.r00009"
+      ],
+      "mean_returned_condition_distance": 0.12142857142857144,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.11428571428571428,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mil-160.r00001",
+      "material_id": "MTV-MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mil-160.r00010",
+        "actmof.campaign.mtv-mil-160.r00002"
+      ],
+      "mean_returned_condition_distance": 0.12142857142857147,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.057142857142857155,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mil-160.r00002",
+      "material_id": "MTV-MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mil-160.r00010",
+        "actmof.campaign.mtv-mil-160.r00001"
+      ],
+      "mean_returned_condition_distance": 0.17142857142857146,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.15714285714285714,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mil-160.r00003",
+      "material_id": "MTV-MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mil-160.r00011",
+        "actmof.campaign.mtv-mil-160.r00004"
+      ],
+      "mean_returned_condition_distance": 0.02142857142857143,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.0142857142857143,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mil-160.r00004",
+      "material_id": "MTV-MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mil-160.r00011",
+        "actmof.campaign.mtv-mil-160.r00012"
+      ],
+      "mean_returned_condition_distance": 0.01428571428571428,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.01428571428571426,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mil-160.r00005",
+      "material_id": "MTV-MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mil-160.r00011",
+        "actmof.campaign.mtv-mil-160.r00004"
+      ],
+      "mean_returned_condition_distance": 0.035714285714285685,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.028571428571428557,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mil-160.r00006",
+      "material_id": "MTV-MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mil-160.r00009",
+        "actmof.campaign.mtv-mil-160.r00012"
+      ],
+      "mean_returned_condition_distance": 0.02142857142857143,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.0142857142857143,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mil-160.r00007",
+      "material_id": "MTV-MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mil-160.r00008",
+        "actmof.campaign.mtv-mil-160.r00011"
+      ],
+      "mean_returned_condition_distance": 0.042857142857142844,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.01428571428571426,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mil-160.r00008",
+      "material_id": "MTV-MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mil-160.r00007",
+        "actmof.campaign.mtv-mil-160.r00011"
+      ],
+      "mean_returned_condition_distance": 0.049999999999999975,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.01428571428571426,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mil-160.r00009",
+      "material_id": "MTV-MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mil-160.r00012",
+        "actmof.campaign.mtv-mil-160.r00006"
+      ],
+      "mean_returned_condition_distance": 0.01428571428571428,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.01428571428571426,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mil-160.r00010",
+      "material_id": "MTV-MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mil-160.r00001",
+        "actmof.campaign.mtv-mil-160.r00002"
+      ],
+      "mean_returned_condition_distance": 0.10714285714285715,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.057142857142857155,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mil-160.r00011",
+      "material_id": "MTV-MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mil-160.r00004",
+        "actmof.campaign.mtv-mil-160.r00003"
+      ],
+      "mean_returned_condition_distance": 0.01428571428571428,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.01428571428571426,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mil-160.r00012",
+      "material_id": "MTV-MIL-160",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mil-160.r00009",
+        "actmof.campaign.mtv-mil-160.r00004"
+      ],
+      "mean_returned_condition_distance": 0.01428571428571428,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.01428571428571426,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mof-303.r00001",
+      "material_id": "MTV-MOF-303",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mof-303.r00007",
+        "actmof.campaign.mtv-mof-303.r00010"
+      ],
+      "mean_returned_condition_distance": 0.1,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.09999999999999999,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mof-303.r00002",
+      "material_id": "MTV-MOF-303",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mof-303.r00001",
+        "actmof.campaign.mtv-mof-303.r00006"
+      ],
+      "mean_returned_condition_distance": 0.20000000000000004,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.18571428571428578,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mof-303.r00003",
+      "material_id": "MTV-MOF-303",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mof-303.r00005",
+        "actmof.campaign.mtv-mof-303.r00004"
+      ],
+      "mean_returned_condition_distance": 0.11428571428571427,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.09999999999999999,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mof-303.r00004",
+      "material_id": "MTV-MOF-303",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mof-303.r00005",
+        "actmof.campaign.mtv-mof-303.r00003"
+      ],
+      "mean_returned_condition_distance": 0.07857142857142854,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.028571428571428557,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mof-303.r00005",
+      "material_id": "MTV-MOF-303",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mof-303.r00004",
+        "actmof.campaign.mtv-mof-303.r00003"
+      ],
+      "mean_returned_condition_distance": 0.06428571428571428,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.028571428571428557,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mof-303.r00006",
+      "material_id": "MTV-MOF-303",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mof-303.r00011",
+        "actmof.campaign.mtv-mof-303.r00009"
+      ],
+      "mean_returned_condition_distance": 0.02142857142857143,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.01428571428571426,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mof-303.r00007",
+      "material_id": "MTV-MOF-303",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mof-303.r00008",
+        "actmof.campaign.mtv-mof-303.r00011"
+      ],
+      "mean_returned_condition_distance": 0.02142857142857143,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.01428571428571426,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mof-303.r00008",
+      "material_id": "MTV-MOF-303",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mof-303.r00007",
+        "actmof.campaign.mtv-mof-303.r00011"
+      ],
+      "mean_returned_condition_distance": 0.02857142857142856,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.01428571428571426,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mof-303.r00009",
+      "material_id": "MTV-MOF-303",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mof-303.r00006",
+        "actmof.campaign.mtv-mof-303.r00007"
+      ],
+      "mean_returned_condition_distance": 0.035714285714285726,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.0285714285714286,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mof-303.r00010",
+      "material_id": "MTV-MOF-303",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mof-303.r00012",
+        "actmof.campaign.mtv-mof-303.r00001"
+      ],
+      "mean_returned_condition_distance": 0.05714285714285716,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.0142857142857143,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mof-303.r00011",
+      "material_id": "MTV-MOF-303",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mof-303.r00006",
+        "actmof.campaign.mtv-mof-303.r00007"
+      ],
+      "mean_returned_condition_distance": 0.02142857142857143,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.01428571428571426,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    },
+    {
+      "query_id": "actmof.campaign.mtv-mof-303.r00012",
+      "material_id": "MTV-MOF-303",
+      "retrieved_ids": [
+        "actmof.campaign.mtv-mof-303.r00010",
+        "actmof.campaign.mtv-mof-303.r00001"
+      ],
+      "mean_returned_condition_distance": 0.06428571428571431,
+      "nearest_condition_found": true,
+      "nearest_available_distance": 0.0142857142857143,
+      "irrelevant_material_cases": 0,
+      "query_self_matches": 0,
+      "observation_diversity_when_available": true
+    }
+  ]
+}

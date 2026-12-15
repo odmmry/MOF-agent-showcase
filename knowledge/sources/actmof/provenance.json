@@ -1,0 +1,38 @@
+{
+  "repository": "https://github.com/deep-synthesis/ActMOF",
+  "commit": "f1733f05bf8f18a585d50088b8aae3f86a2c5078",
+  "retrieved_on": "2026-11-12",
+  "files": {
+    "LICENSE": "e9d1369f0ca6df7359478877ffadcd07e7968413c75364081b71b6444418a08f",
+    "README.md": "b92ee7d2dd58d3151ed92ada46136d2e527c0e4117d5d3b6740a80b80aa72d2f",
+    "anchors_mof321.csv": "9e8425cbf565db070e2bb2e46d34ddfe0405a09eeefd7c4942691c8dd4e35c5f",
+    "campaigns/CAU-10.csv": "6b0fdf6199ac4df670393a6c75ca8e37ea704da87910d29fda005a3768c494a4",
+    "campaigns/CAU-23.csv": "66c399099e345bc07ae1a0ffd23024f7fc333ea45421fcb30ee2fab24ce563ae",
+    "campaigns/MIL-160.csv": "6b1ada165f624c8d7c77d8a4a759f004ecc09475e6407f66d494968461bfe4ab",
+    "campaigns/MIL-53-muc.csv": "9b056d6f7670dcd873302a6a88b77d36119ba61ba3ee9931540cbd9973e35d79",
+    "campaigns/MTV-MIL-160.csv": "302e1ba1ce81953a2af00fcaa4c56c64b00dc1d25e230bb9fbfebfafce92c00c",
+    "campaigns/MTV-MOF-303.csv": "15125d63163a1c8323f8e42bde0abfd6e18d0ceb3297003f22abb1138a97418c",
+    "data_dictionary.md": "dfc42179dbd7007fe630762800cf7550586f43b5b84665a497204f5dad4dbfc4",
+    "wetlab_README.md": "fc32a937fad32765e2752a4306edb442f8eee324ad797d99fa6167b694a602b0"
+  },
+  "measured_unique_conditions": 95,
+  "recorded_rows": 96,
+  "excluded_duplicate_entry": 31,
+  "no_product_q0": 28,
+  "positive_q": 67,
+  "emulated_rows_imported": 0,
+  "validation_campaigns": {
+    "materials": 6,
+    "completed_measurements": 72,
+    "no_product_q0": 5,
+    "positive_q": 67,
+    "quantity_scale_relative_to_anchors": 0.1
+  },
+  "combined": {
+    "materials": 7,
+    "condition_observations": 167,
+    "no_product_q0": 33,
+    "positive_q": 134,
+    "emulated_rows_imported": 0
+  }
+}
